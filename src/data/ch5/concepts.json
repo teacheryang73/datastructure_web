@@ -1,0 +1,51 @@
+[
+  {
+    "id": "ch5-c1",
+    "standardId": "ch5-1",
+    "title": "선형 구조 기반 탐색: 순차 탐색과 이진 탐색",
+    "summary": "탐색(Search)은 많은 자료 속에서 원하는 값을 찾는 과정입니다. 순차 탐색은 처음부터 차례로 확인하고(O(n)), 이진 탐색은 정렬된 자료에서 탐색 범위를 절반씩 줄입니다(O(log n)).",
+    "keyPoints": [
+      "순차 탐색(Sequential Search): 정렬 불필요, 최대 n번 비교 — O(n)",
+      "이진 탐색(Binary Search): 반드시 정렬된 상태 필요, 최대 log₂(n)번 비교 — O(log n)"
+    ],
+    "exampleTitle": "순차 탐색과 이진 탐색 비교 횟수",
+    "exampleCode": "import math\nfor n in [10, 100, 1000, 1000000]:\n    print(f'데이터 {n:>7}개 -> 순차 최악: {n:>7}회, 이진 최악: {math.ceil(math.log2(n)):>2}회')"
+  },
+  {
+    "id": "ch5-c2",
+    "standardId": "ch5-2",
+    "title": "이진 탐색 알고리즘 구현",
+    "summary": "low, high 포인터를 두고 중간 인덱스 mid = (low + high) // 2의 값과 target을 비교하며 범위를 절반씩 좁혀 나갑니다.",
+    "keyPoints": [
+      "arr[mid] == target이면 mid 반환",
+      "arr[mid] < target이면 low = mid + 1 (오른쪽 탐색)",
+      "arr[mid] > target이면 high = mid - 1 (왼쪽 탐색)"
+    ],
+    "exampleTitle": "이진 탐색 함수 구현",
+    "exampleCode": "def binary_search(arr, target):\n    low, high = 0, len(arr) - 1\n    while low <= high:\n        mid = (low + high) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return -1\n\ndata = [2, 5, 8, 12, 16, 23, 38, 56]\nprint('23의 인덱스:', binary_search(data, 23))"
+  },
+  {
+    "id": "ch5-c3",
+    "standardId": "ch5-3",
+    "title": "비선형 구조 기반 탐색 (이진 탐색 트리 & 해시)",
+    "summary": "이진 탐색 트리(BST)는 왼쪽 서브트리에 작은 값, 오른쪽 서브트리에 큰 값을 저장해 삽입·삭제와 탐색을 모두 평균 O(log n)에 수행할 수 있는 비선형 자료 구조입니다.",
+    "keyPoints": [
+      "BST 규칙: 왼쪽 자식 < 부모 < 오른쪽 자식",
+      "중위 순회(Inorder)를 수행하면 오름차순으로 정렬된 결과를 얻을 수 있습니다.",
+      "해시(dict/set)는 키를 해시 함수로 변환해 평균 O(1)에 탐색합니다."
+    ],
+    "exampleTitle": "이진 탐색 트리 탐색 개념",
+    "exampleCode": "class Node:\n    def __init__(self, val, left=None, right=None):\n        self.val, self.left, self.right = val, left, right\n\ndef search_bst(node, target):\n    if node is None:\n        return False\n    if node.val == target:\n        return True\n    return search_bst(node.left, target) if target < node.val else search_bst(node.right, target)\n\nroot = Node(10, Node(5), Node(15, Node(12), Node(20)))\nprint('12 탐색:', search_bst(root, 12))\nprint('7 탐색:', search_bst(root, 7))"
+  },
+  {
+    "id": "ch5-c4",
+    "standardId": "ch5-4",
+    "title": "비선형 구조를 이용한 탐색 구현",
+    "summary": "딕셔너리 기반의 해시 탐색과 이진 탐색 트리의 삽입·검색을 파이썬으로 직접 구현해 응용할 수 있습니다.",
+    "keyPoints": [
+      "BST가 한쪽으로 치우치면 최악 O(n)이 될 수 있으므로 균형 유지가 중요합니다."
+    ],
+    "exampleTitle": "BST 삽입 및 중위 순회",
+    "exampleCode": "class BSTNode:\n    def __init__(self, val):\n        self.val = val\n        self.left = None\n        self.right = None\n\ndef insert(root, val):\n    if root is None:\n        return BSTNode(val)\n    if val < root.val:\n        root.left = insert(root.left, val)\n    elif val > root.val:\n        root.right = insert(root.right, val)\n    return root\n\ndef inorder(root, out):\n    if root:\n        inorder(root.left, out)\n        out.append(root.val)\n        inorder(root.right, out)\n\nroot = None\nfor x in [7, 3, 9, 1, 5]:\n    root = insert(root, x)\nres = []\ninorder(root, res)\nprint('정렬 결과:', res)"
+  }
+]

@@ -1,0 +1,3940 @@
+[
+  {
+    "id": "ch2-1-c01",
+    "standardId": "ch2-1",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "선형 자료 구조의 원소 간 관계는?",
+    "options": [
+      "무관계",
+      "N:M",
+      "1:1",
+      "1:N",
+      "N:1"
+    ],
+    "answer": "1:1",
+    "hints": [],
+    "explanation": "선형 구조는 앞뒤 원소가 1:1 관계를 가집니다."
+  },
+  {
+    "id": "ch2-1-c02",
+    "standardId": "ch2-1",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "다음 중 선형 자료 구조가 아닌 것은?",
+    "options": [
+      "큐",
+      "연결 리스트",
+      "배열",
+      "그래프",
+      "스택"
+    ],
+    "answer": "그래프",
+    "hints": [],
+    "explanation": "그래프는 비선형 구조입니다."
+  },
+  {
+    "id": "ch2-1-c03",
+    "standardId": "ch2-1",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "삽입·삭제가 한쪽 끝에서만 일어나는 선형 구조는?",
+    "options": [
+      "스택",
+      "트리",
+      "큐",
+      "그래프",
+      "배열"
+    ],
+    "answer": "스택",
+    "hints": [],
+    "explanation": "스택은 LIFO 구조입니다."
+  },
+  {
+    "id": "ch2-1-c04",
+    "standardId": "ch2-1",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "뒤에서 넣고 앞에서 꺼내는 선형 구조는?",
+    "options": [
+      "해시",
+      "큐",
+      "트리",
+      "스택",
+      "그래프"
+    ],
+    "answer": "큐",
+    "hints": [],
+    "explanation": "큐는 FIFO 구조입니다."
+  },
+  {
+    "id": "ch2-1-p01",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "양쪽 끝에서 삽입·삭제가 모두 가능한 선형 구조는?",
+    "options": [
+      "그래프",
+      "트리",
+      "힙",
+      "스택",
+      "덱(Deque)"
+    ],
+    "answer": "덱(Deque)",
+    "hints": [
+      "Double-Ended Queue입니다."
+    ],
+    "explanation": "덱은 양 끝 삽입/삭제를 모두 지원합니다."
+  },
+  {
+    "id": "ch2-1-p02",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "연속된 메모리 공간을 사용하는 선형 구조는?",
+    "options": [
+      "배열",
+      "단순 연결 리스트",
+      "이진 탐색 트리",
+      "그래프",
+      "트리"
+    ],
+    "answer": "배열",
+    "hints": [
+      "인덱스 O(1) 접근이 가능합니다."
+    ],
+    "explanation": "배열은 연속 메모리에 저장됩니다."
+  },
+  {
+    "id": "ch2-1-p03",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "논리적 순서와 물리적 저장 순서가 다를 수 있는 선형 구조는?",
+    "options": [
+      "정수형",
+      "정적 배열",
+      "불리언",
+      "연결 리스트",
+      "2차원 배열"
+    ],
+    "answer": "연결 리스트",
+    "hints": [
+      "포인터로 다음 노드를 연결합니다."
+    ],
+    "explanation": "연결 리스트는 노드가 분산 저장될 수 있습니다."
+  },
+  {
+    "id": "ch2-1-p04",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "선형 구조에서 첫 번째 원소의 바로 뒤 원소를 무엇이라 하는가?",
+    "options": [
+      "인접 정점",
+      "루트 원소",
+      "단말 원소",
+      "부모 원소",
+      "후행 원소"
+    ],
+    "answer": "후행 원소",
+    "hints": [
+      "앞은 선행, 뒤는 후행입니다."
+    ],
+    "explanation": "선형 구조의 각 원소는 최대 하나의 선행/후행 원소를 가집니다."
+  },
+  {
+    "id": "ch2-1-p05",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "선형 순차 목록을 거꾸로 순회하는 빈칸 (A) 함수는?",
+    "codeTemplate": "for x in (A)([1, 2, 3]):\n    print(x)",
+    "options": [
+      "sorted",
+      "set",
+      "reversed",
+      "dict",
+      "len"
+    ],
+    "answer": "reversed",
+    "hints": [
+      "역순 이터레이터입니다."
+    ],
+    "explanation": "reversed()는 시퀀스를 역순으로 순회합니다."
+  },
+  {
+    "id": "ch2-1-p06",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "인덱스와 값을 함께 순회하는 빈칸 (A) 함수는?",
+    "codeTemplate": "for i, v in (A)(['a', 'b']):\n    print(i, v)",
+    "options": [
+      "range",
+      "zip",
+      "enumerate",
+      "map",
+      "filter"
+    ],
+    "answer": "enumerate",
+    "hints": [
+      "번호를 매겨 순회하는 함수입니다."
+    ],
+    "explanation": "enumerate는 (인덱스, 값) 쌍을 반환합니다."
+  },
+  {
+    "id": "ch2-1-p07",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "두 선형 리스트를 나란히 묶어 순회하는 빈칸 (A) 함수는?",
+    "codeTemplate": "for a, b in (A)([1,2], [3,4]):\n    print(a + b)",
+    "options": [
+      "sum",
+      "enumerate",
+      "len",
+      "zip",
+      "set"
+    ],
+    "answer": "zip",
+    "hints": [
+      "지퍼처럼 묶는 함수입니다."
+    ],
+    "explanation": "zip은 같은 인덱스끼리 묶어 줍니다."
+  },
+  {
+    "id": "ch2-1-p08",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트의 마지막 원소를 확인하는 빈칸 (A) 인덱스는?",
+    "codeTemplate": "last = arr[(A)]",
+    "options": [
+      "len(arr)",
+      "1",
+      "0",
+      "-1",
+      "-2"
+    ],
+    "answer": "-1",
+    "hints": [
+      "파이썬 음수 인덱스를 사용하세요."
+    ],
+    "explanation": "arr[-1]은 마지막 원소입니다."
+  },
+  {
+    "id": "ch2-1-p09",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "a = [10, 20, 30]\nprint(a[-1])",
+    "options": [
+      "30",
+      "10",
+      "20",
+      "-1",
+      "오류"
+    ],
+    "answer": "30",
+    "hints": [
+      "음수 인덱스 -1은 마지막 원소입니다."
+    ],
+    "explanation": "30이 출력됩니다."
+  },
+  {
+    "id": "ch2-1-p10",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print(list(reversed([1, 2, 3])))",
+    "options": [
+      "3",
+      "[2, 1, 3]",
+      "[3, 2, 1]",
+      "[3, 1, 2]",
+      "[1, 2, 3]"
+    ],
+    "answer": "[3, 2, 1]",
+    "hints": [
+      "역순으로 뒤집습니다."
+    ],
+    "explanation": "[3, 2, 1]이 출력됩니다."
+  },
+  {
+    "id": "ch2-1-p11",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print(list(zip([1, 2], ['a', 'b'])))",
+    "options": [
+      "[(1, 'a'), (2, 'b')]",
+      "[1, 2, 'a', 'b']",
+      "['1a', '2b']",
+      "오류",
+      "(1, 2)"
+    ],
+    "answer": "[(1, 'a'), (2, 'b')]",
+    "hints": [
+      "같은 위치 원소를 튜플로 묶습니다."
+    ],
+    "explanation": "[(1, 'a'), (2, 'b')]가 출력됩니다."
+  },
+  {
+    "id": "ch2-1-p12",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print(len([10, 20, 30, 40]))",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "40",
+      "4"
+    ],
+    "answer": "4",
+    "hints": [
+      "원소의 개수입니다."
+    ],
+    "explanation": "4가 출력됩니다."
+  },
+  {
+    "id": "ch2-1-p13",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "선형 리스트 `arr`을 뒤집은 새 리스트를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 3]",
+        "expectedOutput": "[3, 2, 1]"
+      },
+      {
+        "input": "[5]",
+        "expectedOutput": "[5]"
+      }
+    ],
+    "hints": [
+      "arr[::-1]을 반환하세요."
+    ],
+    "explanation": "슬라이싱 [::-1]로 역순 리스트를 반환합니다."
+  },
+  {
+    "id": "ch2-1-p14",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "같은 길이의 두 리스트 `a`, `b`의 같은 위치 원소 합 리스트를 반환하는 `solve(a, b)` 함수를 작성하세요.",
+    "starterCode": "def solve(a, b):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "([1, 2, 3], [4, 5, 6])",
+        "expectedOutput": "[5, 7, 9]"
+      },
+      {
+        "input": "([0], [7])",
+        "expectedOutput": "[7]"
+      }
+    ],
+    "hints": [
+      "zip(a, b)를 활용하세요."
+    ],
+    "explanation": "[x + y for x, y in zip(a, b)]로 계산합니다."
+  },
+  {
+    "id": "ch2-1-p15",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "리스트 `arr`의 첫 번째와 마지막 원소의 합을 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[10, 20, 30]",
+        "expectedOutput": "40"
+      },
+      {
+        "input": "[5]",
+        "expectedOutput": "10"
+      }
+    ],
+    "hints": [
+      "arr[0] + arr[-1]"
+    ],
+    "explanation": "양 끝 원소에 인덱스로 O(1) 접근합니다."
+  },
+  {
+    "id": "ch2-1-p16",
+    "standardId": "ch2-1",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "리스트 `arr`에서 짝수 인덱스(0, 2, 4, ...)의 원소만 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[10, 20, 30, 40, 50]",
+        "expectedOutput": "[10, 30, 50]"
+      },
+      {
+        "input": "[1, 2]",
+        "expectedOutput": "[1]"
+      }
+    ],
+    "hints": [
+      "arr[::2]를 사용하세요."
+    ],
+    "explanation": "스텝 2 슬라이싱으로 짝수 인덱스만 선택합니다."
+  },
+  {
+    "id": "ch2-2-c01",
+    "standardId": "ch2-2",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "파이썬 리스트(배열)의 첫 번째 원소 인덱스는?",
+    "options": [
+      "None",
+      "-1",
+      "0",
+      "2",
+      "1"
+    ],
+    "answer": "0",
+    "hints": [],
+    "explanation": "0-기반 인덱싱을 사용합니다."
+  },
+  {
+    "id": "ch2-2-c02",
+    "standardId": "ch2-2",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "배열에서 인덱스 i로 원소에 접근(`arr[i]`)하는 시간 복잡도는?",
+    "options": [
+      "O(2^n)",
+      "O(log n)",
+      "O(1)",
+      "O(n²)",
+      "O(n)"
+    ],
+    "answer": "O(1)",
+    "hints": [],
+    "explanation": "연속 메모리이므로 주소 계산만으로 즉시 접근합니다."
+  },
+  {
+    "id": "ch2-2-c03",
+    "standardId": "ch2-2",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "배열의 중간에 새 원소를 삽입할 때 발생하는 연산은?",
+    "options": [
+      "배열 정렬",
+      "뒤쪽 원소들의 한 칸 이동",
+      "모든 원소 삭제",
+      "인덱스 음수화",
+      "메모리 해제"
+    ],
+    "answer": "뒤쪽 원소들의 한 칸 이동",
+    "hints": [],
+    "explanation": "공간 확보를 위해 뒤 원소를 밀어야 합니다."
+  },
+  {
+    "id": "ch2-2-c04",
+    "standardId": "ch2-2",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "2차원 배열에서 행이 r, 열이 c인 원소에 접근하는 표현은?",
+    "options": [
+      "arr{r}{c}",
+      "arr[r][c]",
+      "arr.get(r, c)",
+      "arr[c, r]",
+      "arr(r, c)"
+    ],
+    "answer": "arr[r][c]",
+    "hints": [],
+    "explanation": "행 인덱스 다음 열 인덱스를 적습니다."
+  },
+  {
+    "id": "ch2-2-p01",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트 `a = [1, 2, 3]`에 `a.insert(1, 99)`를 실행한 결과는?",
+    "options": [
+      "[1, 99, 3]",
+      "[1, 99, 2, 3]",
+      "[1, 2, 99, 3]",
+      "[1, 2, 3, 99]",
+      "[99, 1, 2, 3]"
+    ],
+    "answer": "[1, 99, 2, 3]",
+    "hints": [
+      "인덱스 1 위치에 99를 넣습니다."
+    ],
+    "explanation": "기존 2, 3이 뒤로 밀리며 [1, 99, 2, 3]이 됩니다."
+  },
+  {
+    "id": "ch2-2-p02",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "슬라이싱 `arr[1:4]`가 선택하는 인덱스 범위는?",
+    "options": [
+      "1, 4",
+      "1, 2, 3, 4",
+      "1, 2, 3",
+      "0, 1, 2, 3",
+      "2, 3, 4"
+    ],
+    "answer": "1, 2, 3",
+    "hints": [
+      "끝 인덱스는 포함되지 않습니다."
+    ],
+    "explanation": "start 이상 stop 미만입니다."
+  },
+  {
+    "id": "ch2-2-p03",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "3x3 0으로 초기화된 2차원 배열을 올바르게 생성하는 코드는?",
+    "options": [
+      "[[0]*3]*3",
+      "[[0]*3 for _ in range(3)]",
+      "{0:3}",
+      "[0]*9",
+      "(0,0,0)"
+    ],
+    "answer": "[[0]*3 for _ in range(3)]",
+    "hints": [
+      "[[0]*3]*3은 같은 행 객체를 참조하는 함정이 있습니다."
+    ],
+    "explanation": "리스트 컴프리헨션으로 독립적인 행을 만들어야 합니다."
+  },
+  {
+    "id": "ch2-2-p04",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트의 모든 원소 합을 구하는 시간 복잡도는?",
+    "options": [
+      "O(n²)",
+      "O(n)",
+      "O(n!)",
+      "O(log n)",
+      "O(1)"
+    ],
+    "answer": "O(n)",
+    "hints": [
+      "n개의 원소를 한 번씩 더합니다."
+    ],
+    "explanation": "순회 합산은 O(n)입니다."
+  },
+  {
+    "id": "ch2-2-p05",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트 끝에 원소 5를 추가하는 빈칸 (A)는?",
+    "codeTemplate": "arr = [1, 2]\narr.(A)(5)",
+    "options": [
+      "append",
+      "remove",
+      "pop",
+      "clear",
+      "insert"
+    ],
+    "answer": "append",
+    "hints": [
+      "끝에 추가하는 메서드입니다."
+    ],
+    "explanation": "append(5)로 끝에 추가합니다."
+  },
+  {
+    "id": "ch2-2-p06",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트의 1번부터 3번 직전까지 자르는 빈칸 (A)는?",
+    "codeTemplate": "sub = arr[(A)]",
+    "options": [
+      "3:1",
+      "0:3",
+      "1:3",
+      "1,3",
+      "1:4"
+    ],
+    "answer": "1:3",
+    "hints": [
+      "start:stop 형식입니다."
+    ],
+    "explanation": "arr[1:3]은 인덱스 1, 2를 선택합니다."
+  },
+  {
+    "id": "ch2-2-p07",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트에서 값 20을 처음 만나는 위치에서 제거하는 빈칸 (A)는?",
+    "codeTemplate": "arr = [10, 20, 30]\narr.(A)(20)",
+    "options": [
+      "pop",
+      "count",
+      "append",
+      "index",
+      "remove"
+    ],
+    "answer": "remove",
+    "hints": [
+      "값으로 삭제하는 메서드입니다."
+    ],
+    "explanation": "remove(20)은 값 20을 찾아 삭제합니다."
+  },
+  {
+    "id": "ch2-2-p08",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트를 오름차순으로 제자리 정렬하는 빈칸 (A)는?",
+    "codeTemplate": "arr.(A)()",
+    "options": [
+      "append",
+      "sort",
+      "reverse",
+      "clear",
+      "copy"
+    ],
+    "answer": "sort",
+    "hints": [
+      "제자리 정렬 메서드입니다."
+    ],
+    "explanation": "arr.sort()는 원본 리스트를 정렬합니다."
+  },
+  {
+    "id": "ch2-2-p09",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "a = [10, 20, 30, 40]\nprint(a[1:3])",
+    "options": [
+      "[20, 30, 40]",
+      "[10, 20]",
+      "[30, 40]",
+      "[20, 30]",
+      "[10, 20, 30]"
+    ],
+    "answer": "[20, 30]",
+    "hints": [
+      "인덱스 1, 2가 선택됩니다."
+    ],
+    "explanation": "[20, 30]이 출력됩니다."
+  },
+  {
+    "id": "ch2-2-p10",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "m = [[1, 2], [3, 4]]\nprint(m[1][0])",
+    "options": [
+      "오류",
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": "3",
+    "hints": [
+      "1번 행, 0번 열입니다."
+    ],
+    "explanation": "두 번째 행 첫 번째 값 3입니다."
+  },
+  {
+    "id": "ch2-2-p11",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "a = [1, 2, 3]\na.append(4)\nprint(len(a))",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4",
+      "1"
+    ],
+    "answer": "4",
+    "hints": [
+      "원소 1개가 추가되었습니다."
+    ],
+    "explanation": "길이는 4입니다."
+  },
+  {
+    "id": "ch2-2-p12",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "a = [1, 2, 3, 4]\nprint(sum(a[1:]))",
+    "options": [
+      "10",
+      "9",
+      "6",
+      "4",
+      "7"
+    ],
+    "answer": "9",
+    "hints": [
+      "a[1:] = [2, 3, 4]"
+    ],
+    "explanation": "2 + 3 + 4 = 9입니다."
+  },
+  {
+    "id": "ch2-2-p13",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "정수 리스트 `arr`에서 짝수만 원래 순서대로 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 3, 4, 5, 6]",
+        "expectedOutput": "[2, 4, 6]"
+      },
+      {
+        "input": "[7, 9]",
+        "expectedOutput": "[]"
+      }
+    ],
+    "hints": [
+      "x % 2 == 0 조건을 사용하세요."
+    ],
+    "explanation": "컴프리헨션으로 짝수만 필터링합니다."
+  },
+  {
+    "id": "ch2-2-p14",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "2차원 리스트 `mat`의 모든 원소 총합을 반환하는 `solve(mat)` 함수를 작성하세요.",
+    "starterCode": "def solve(mat):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[[1, 2], [3, 4]]",
+        "expectedOutput": "10"
+      },
+      {
+        "input": "[[5]]",
+        "expectedOutput": "5"
+      }
+    ],
+    "hints": [
+      "sum(sum(row) for row in mat)"
+    ],
+    "explanation": "각 행의 합을 다시 합산합니다."
+  },
+  {
+    "id": "ch2-2-p15",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "정수 리스트 `arr`의 원소를 왼쪽으로 1칸 회전한 새 리스트를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 3, 4]",
+        "expectedOutput": "[2, 3, 4, 1]"
+      },
+      {
+        "input": "[9]",
+        "expectedOutput": "[9]"
+      }
+    ],
+    "hints": [
+      "arr[1:] + arr[:1]를 활용하세요."
+    ],
+    "explanation": "빈 리스트가 아니면 앞 원소를 뒤로 붙입니다."
+  },
+  {
+    "id": "ch2-2-p16",
+    "standardId": "ch2-2",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "정수 리스트 `arr`의 누적합 리스트를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 3, 4]",
+        "expectedOutput": "[1, 3, 6, 10]"
+      },
+      {
+        "input": "[5, 5]",
+        "expectedOutput": "[5, 10]"
+      }
+    ],
+    "hints": [
+      "total 변수를 0으로 두고 매 원소를 더해 append 하세요."
+    ],
+    "explanation": "매 위치까지의 합을 순서대로 기록합니다."
+  },
+  {
+    "id": "ch2-3-c01",
+    "standardId": "ch2-3",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "스택(Stack)의 입출력 원리를 뜻하는 약어는?",
+    "options": [
+      "FILO",
+      "LIFO",
+      "LILO",
+      "FIFO",
+      "BFS"
+    ],
+    "answer": "LIFO",
+    "hints": [],
+    "explanation": "Last-In, First-Out(후입선출)입니다."
+  },
+  {
+    "id": "ch2-3-c02",
+    "standardId": "ch2-3",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "스택에 자료를 삽입하는 연산 이름은?",
+    "options": [
+      "enqueue",
+      "push",
+      "pop",
+      "peek",
+      "dequeue"
+    ],
+    "answer": "push",
+    "hints": [],
+    "explanation": "top에 자료를 쌓는 연산이 push입니다."
+  },
+  {
+    "id": "ch2-3-c03",
+    "standardId": "ch2-3",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "스택에서 맨 위 자료를 삭제하며 반환하는 연산은?",
+    "options": [
+      "peek",
+      "size",
+      "push",
+      "pop",
+      "top"
+    ],
+    "answer": "pop",
+    "hints": [],
+    "explanation": "top 자료를 꺼내며 제거하는 연산이 pop입니다."
+  },
+  {
+    "id": "ch2-3-c04",
+    "standardId": "ch2-3",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "빈 스택에서 pop 연산을 시도할 때 발생하는 상태는?",
+    "options": [
+      "데드락",
+      "정렬",
+      "오버플로(Overflow)",
+      "언더플로(Underflow)",
+      "해시 충돌"
+    ],
+    "answer": "언더플로(Underflow)",
+    "hints": [],
+    "explanation": "꺼낼 자료가 없을 때 언더플로가 발생합니다."
+  },
+  {
+    "id": "ch2-3-p01",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "1, 2, 3을 순서대로 push한 뒤 pop을 두 번 실행하면 마지막에 나온 값은?",
+    "options": [
+      "2",
+      "오류",
+      "None",
+      "1",
+      "3"
+    ],
+    "answer": "2",
+    "hints": [
+      "첫 번째 pop은 3입니다."
+    ],
+    "explanation": "pop → 3, pop → 2 순서로 나옵니다."
+  },
+  {
+    "id": "ch2-3-p02",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "스택의 맨 위 원소를 삭제하지 않고 확인만 하는 연산은?",
+    "options": [
+      "peek",
+      "push",
+      "clear",
+      "pop",
+      "swap"
+    ],
+    "answer": "peek",
+    "hints": [
+      "살짝 들여다본다는 뜻입니다."
+    ],
+    "explanation": "peek(또는 top)는 제거 없이 조회합니다."
+  },
+  {
+    "id": "ch2-3-p03",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 중 스택이 활용되지 않는 사례는?",
+    "options": [
+      "괄호 짝 검사",
+      "프린터 인쇄 대기열",
+      "브라우저 뒤로 가기",
+      "실행 취소(Undo)",
+      "함수 호출 스택"
+    ],
+    "answer": "프린터 인쇄 대기열",
+    "hints": [
+      "먼저 요청한 것이 먼저 출력됩니다."
+    ],
+    "explanation": "프린터 대기열은 큐(FIFO)의 대표 사례입니다."
+  },
+  {
+    "id": "ch2-3-p04",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "가득 찬 고정 크기 스택에 push할 때 발생하는 오류는?",
+    "options": [
+      "오버플로(Overflow)",
+      "언더플로(Underflow)",
+      "NULL",
+      "재귀",
+      "타임아웃"
+    ],
+    "answer": "오버플로(Overflow)",
+    "hints": [
+      "공간이 넘치는 상황입니다."
+    ],
+    "explanation": "용량을 초과한 삽입이 오버플로입니다."
+  },
+  {
+    "id": "ch2-3-p05",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트로 스택 push 연산을 수행하는 빈칸 (A)는?",
+    "codeTemplate": "stack = []\nstack.(A)(10)",
+    "options": [
+      "remove",
+      "clear",
+      "pop",
+      "append",
+      "insert"
+    ],
+    "answer": "append",
+    "hints": [
+      "맨 뒤에 추가합니다."
+    ],
+    "explanation": "append는 O(1) push 연산입니다."
+  },
+  {
+    "id": "ch2-3-p06",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트로 스택 peek 연산을 수행하는 빈칸 (A)는?",
+    "codeTemplate": "top = stack[(A)]",
+    "options": [
+      "None",
+      "len(stack)",
+      "-1",
+      "0",
+      "1"
+    ],
+    "answer": "-1",
+    "hints": [
+      "마지막 원소 인덱스입니다."
+    ],
+    "explanation": "stack[-1]은 제거 없이 top을 반환합니다."
+  },
+  {
+    "id": "ch2-3-p07",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "스택이 비어 있는지 확인하는 빈칸 (A) 조건은?",
+    "codeTemplate": "if (A):\n    return None\nreturn stack.pop()",
+    "options": [
+      "len(stack) > 0",
+      "len(stack) == 1",
+      "stack == None",
+      "len(stack) == 0",
+      "stack[0] == 0"
+    ],
+    "answer": "len(stack) == 0",
+    "hints": [
+      "길이가 0이면 빈 스택입니다."
+    ],
+    "explanation": "언더플로를 방지합니다."
+  },
+  {
+    "id": "ch2-3-p08",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "스택에서 pop하는 빈칸 (A)는?",
+    "codeTemplate": "value = stack.(A)()",
+    "options": [
+      "append",
+      "peek",
+      "push",
+      "remove",
+      "pop"
+    ],
+    "answer": "pop",
+    "hints": [
+      "마지막 원소를 꺼냅니다."
+    ],
+    "explanation": "stack.pop()은 top을 제거하고 반환합니다."
+  },
+  {
+    "id": "ch2-3-p09",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "s = []\ns.append(1); s.append(2); s.pop(); s.append(3)\nprint(s)",
+    "options": [
+      "[1]",
+      "[3]",
+      "[2, 3]",
+      "[1, 2, 3]",
+      "[1, 3]"
+    ],
+    "answer": "[1, 3]",
+    "hints": [
+      "2가 pop되고 3이 push됩니다."
+    ],
+    "explanation": "[1, 3]이 남습니다."
+  },
+  {
+    "id": "ch2-3-p10",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "s = [10, 20, 30]\nprint(s.pop(), s[-1])",
+    "options": [
+      "10 20",
+      "30 30",
+      "30 20",
+      "오류",
+      "20 10"
+    ],
+    "answer": "30 20",
+    "hints": [
+      "pop 후 남은 top을 확인하세요."
+    ],
+    "explanation": "30이 꺼내지고 top은 20입니다."
+  },
+  {
+    "id": "ch2-3-p11",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "s = []\nfor x in [4, 5, 6]:\n    s.append(x)\nprint(s.pop())",
+    "options": [
+      "4",
+      "5",
+      "오류",
+      "6",
+      "None"
+    ],
+    "answer": "6",
+    "hints": [
+      "후입선출입니다."
+    ],
+    "explanation": "가장 마지막에 넣은 6이 나옵니다."
+  },
+  {
+    "id": "ch2-3-p12",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "s = [1, 2]\ns.pop(); s.pop()\nprint(len(s))",
+    "options": [
+      "-1",
+      "2",
+      "0",
+      "오류",
+      "1"
+    ],
+    "answer": "0",
+    "hints": [
+      "두 번 모두 꺼냈습니다."
+    ],
+    "explanation": "스택이 비어 길이는 0입니다."
+  },
+  {
+    "id": "ch2-3-p13",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "문자열 `s`를 스택을 이용해 뒤집어 반환하는 `solve(s)` 함수를 작성하세요.",
+    "starterCode": "def solve(s):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'hello'",
+        "expectedOutput": "olleh"
+      },
+      {
+        "input": "'abc'",
+        "expectedOutput": "cba"
+      }
+    ],
+    "hints": [
+      "문자를 모두 스택에 push한 뒤 pop으로 꺼내 이어 붙이세요."
+    ],
+    "explanation": "스택의 LIFO 성질로 문자열이 역순이 됩니다."
+  },
+  {
+    "id": "ch2-3-p14",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "정수 리스트 `arr`을 스택에 넣었다가 모두 pop한 결과 리스트를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 3]",
+        "expectedOutput": "[3, 2, 1]"
+      },
+      {
+        "input": "[]",
+        "expectedOutput": "[]"
+      }
+    ],
+    "hints": [
+      "while st: res.append(st.pop())"
+    ],
+    "explanation": "후입선출 순서로 새 리스트가 완성됩니다."
+  },
+  {
+    "id": "ch2-3-p15",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "명령 리스트 `ops`('P x'는 push, 'O'는 pop)를 처리한 뒤 남은 스택 리스트를 반환하는 `solve(ops)` 함수를 작성하세요.",
+    "starterCode": "def solve(ops):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "['P 1', 'P 2', 'O', 'P 3']",
+        "expectedOutput": "[1, 3]"
+      },
+      {
+        "input": "['O', 'P 5']",
+        "expectedOutput": "[5]"
+      }
+    ],
+    "hints": [
+      "명령을 split()해 'P'면 append, 'O'면 스택이 비어 있지 않을 때 pop하세요."
+    ],
+    "explanation": "간단한 스택 명령 시뮬레이터입니다."
+  },
+  {
+    "id": "ch2-3-p16",
+    "standardId": "ch2-3",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "정수 리스트 `arr`에서 0이 나오면 직전 원소를 pop하고, 0이 아니면 push한 뒤 최종 합을 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 3, 5, 4, 0, 0, 7, 0, 0, 6]",
+        "expectedOutput": "7"
+      },
+      {
+        "input": "[3, 0, 4, 0]",
+        "expectedOutput": "0"
+      }
+    ],
+    "hints": [
+      "0일 때 if st: st.pop() 처리하세요."
+    ],
+    "explanation": "실행 취소(Undo)와 같은 스택 응용입니다."
+  },
+  {
+    "id": "ch2-4-c01",
+    "standardId": "ch2-4",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "클래스로 Stack을 정의할 때 초기화 메서드 이름은?",
+    "options": [
+      "__init__",
+      "__len__",
+      "__new__",
+      "__str__",
+      "__push__"
+    ],
+    "answer": "__init__",
+    "hints": [],
+    "explanation": "__init__에서 self.items = []로 초기화합니다."
+  },
+  {
+    "id": "ch2-4-c02",
+    "standardId": "ch2-4",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "스택 클래스에서 `pop()` 구현 시 빈 스택이면 무엇을 반환하는 것이 안전한가?",
+    "options": [
+      "None",
+      "0번 원소",
+      "문자열 'push'",
+      "무한루프",
+      "마지막 인덱스"
+    ],
+    "answer": "None",
+    "hints": [],
+    "explanation": "언더플로 크래시 대신 None 반환이 안전합니다."
+  },
+  {
+    "id": "ch2-4-c03",
+    "standardId": "ch2-4",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "후위 표기식 `3 4 +`를 스택으로 계산한 결과는?",
+    "options": [
+      "오류",
+      "7",
+      "34",
+      "1",
+      "12"
+    ],
+    "answer": "7",
+    "hints": [],
+    "explanation": "3과 4를 push 후 '+'에서 pop 두 번 해 더합니다."
+  },
+  {
+    "id": "ch2-4-c04",
+    "standardId": "ch2-4",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "괄호 검사 알고리즘에서 여는 괄호 `'('`를 만나면 수행할 연산은?",
+    "options": [
+      "peek",
+      "pop",
+      "clear",
+      "push",
+      "return False"
+    ],
+    "answer": "push",
+    "hints": [],
+    "explanation": "닫는 괄호와 짝을 맞추기 위해 스택에 넣습니다."
+  },
+  {
+    "id": "ch2-4-p01",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "후위 표기식 `2 3 * 4 +`의 계산 결과는?",
+    "options": [
+      "9",
+      "10",
+      "14",
+      "12",
+      "24"
+    ],
+    "answer": "10",
+    "hints": [
+      "2*3=6, 6+4=10"
+    ],
+    "explanation": "곱셈 후 덧셈 결과는 10입니다."
+  },
+  {
+    "id": "ch2-4-p02",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 중 올바른 괄호 문자열은?",
+    "options": [
+      "(()",
+      "(())()",
+      "((())",
+      "())(",
+      ")("
+    ],
+    "answer": "(())()",
+    "hints": [
+      "모든 시점에 여는 괄호 수가 닫는 괄호 수 이상이어야 합니다."
+    ],
+    "explanation": "스택이 중간에 비지 않고 끝에 0이어야 합니다."
+  },
+  {
+    "id": "ch2-4-p03",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "웹 브라우저의 '뒤로 가기'와 '앞으로 가기'를 구현하려면 최소 몇 개의 스택이 필요한가?",
+    "options": [
+      "4개",
+      "1개",
+      "0개",
+      "2개",
+      "3개"
+    ],
+    "answer": "2개",
+    "hints": [
+      "뒤로 가기용, 앞으로 가기용"
+    ],
+    "explanation": "2개의 스택으로 양방향 이력을 관리합니다."
+  },
+  {
+    "id": "ch2-4-p04",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "중위 표기식 `(A + B) * C`의 후위 표기식은?",
+    "options": [
+      "AB+C*",
+      "ABC+*",
+      "AB*C+",
+      "+ABC*",
+      "A+BC*"
+    ],
+    "answer": "AB+C*",
+    "hints": [
+      "괄호 안을 먼저 계산합니다."
+    ],
+    "explanation": "A B + 다음 C * 입니다."
+  },
+  {
+    "id": "ch2-4-p05",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "Stack 클래스의 pop 연산 빈칸 (A)에 알맞은 코드는?",
+    "codeTemplate": "def pop(self):\n    if not self.items:\n        return None\n    return self.items.(A)",
+    "options": [
+      "clear()",
+      "append()",
+      "remove()",
+      "pop(0)",
+      "pop()"
+    ],
+    "answer": "pop()",
+    "hints": [
+      "리스트 마지막 요소를 제거·반환합니다."
+    ],
+    "explanation": "LIFO pop은 self.items.pop()입니다."
+  },
+  {
+    "id": "ch2-4-p06",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "괄호 검사 중 닫는 괄호를 만났을 때 빈칸 (A) 조건은?",
+    "codeTemplate": "elif ch == ')':\n    if (A):\n        return False\n    stack.pop()",
+    "options": [
+      "ch == '('",
+      "len(stack) > 0",
+      "True",
+      "not stack",
+      "stack"
+    ],
+    "answer": "not stack",
+    "hints": [
+      "짝이 맞는 여는 괄호가 없으면 실패입니다."
+    ],
+    "explanation": "빈 스택이면 False를 반환합니다."
+  },
+  {
+    "id": "ch2-4-p07",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "후위 표기식에서 '-' 연산 시 순서에 주의할 빈칸 (A)는?",
+    "codeTemplate": "b = stack.pop()\na = stack.pop()\nstack.append((A))",
+    "options": [
+      "a - b",
+      "a * b",
+      "b + a",
+      "a + b",
+      "b - a"
+    ],
+    "answer": "a - b",
+    "hints": [
+      "먼저 push된 값이 a, 나중에 push된 값이 b입니다."
+    ],
+    "explanation": "원래 순서인 a - b를 계산해야 합니다."
+  },
+  {
+    "id": "ch2-4-p08",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "Stack 클래스의 크기 반환 메서드 빈칸 (A)는?",
+    "codeTemplate": "def size(self):\n    return (A)(self.items)",
+    "options": [
+      "min",
+      "len",
+      "sum",
+      "max",
+      "type"
+    ],
+    "answer": "len",
+    "hints": [
+      "원소 개수를 반환합니다."
+    ],
+    "explanation": "len(self.items)입니다."
+  },
+  {
+    "id": "ch2-4-p09",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "s = []\nfor ch in 'AB':\n    s.append(ch)\nprint(s.pop() + s.pop())",
+    "options": [
+      "오류",
+      "BB",
+      "AB",
+      "BA",
+      "AA"
+    ],
+    "answer": "BA",
+    "hints": [
+      "역순으로 꺼내집니다."
+    ],
+    "explanation": "B와 A를 이어 붙여 'BA'입니다."
+  },
+  {
+    "id": "ch2-4-p10",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 후위 표기식 평가 코드의 출력 결과는?",
+    "codeTemplate": "st = [5, 2]\nb, a = st.pop(), st.pop()\nprint(a - b)",
+    "options": [
+      "10",
+      "3",
+      "오류",
+      "-3",
+      "7"
+    ],
+    "answer": "3",
+    "hints": [
+      "a=5, b=2"
+    ],
+    "explanation": "5 - 2 = 3입니다."
+  },
+  {
+    "id": "ch2-4-p11",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "def ok(s):\n    c = 0\n    for ch in s:\n        c += 1 if ch=='(' else -1\n        if c < 0: return False\n    return c == 0\nprint(ok('(()())'))",
+    "options": [
+      "1",
+      "오류",
+      "False",
+      "True",
+      "0"
+    ],
+    "answer": "True",
+    "hints": [
+      "카운터가 음수가 되지 않고 0으로 끝납니다."
+    ],
+    "explanation": "올바른 괄호이므로 True입니다."
+  },
+  {
+    "id": "ch2-4-p12",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "st = []\nfor i in range(1, 5):\n    if i % 2 == 1: st.append(i)\nprint(st)",
+    "options": [
+      "[1, 3]",
+      "[]",
+      "[2, 4]",
+      "[3, 1]",
+      "[1, 2, 3, 4]"
+    ],
+    "answer": "[1, 3]",
+    "hints": [
+      "홀수만 push합니다."
+    ],
+    "explanation": "1과 3이 쌓입니다."
+  },
+  {
+    "id": "ch2-4-p13",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "문자열 `s`의 소괄호 '(', ')' 짝이 올바르면 True, 아니면 False를 반환하는 `solve(s)` 함수를 작성하세요.",
+    "starterCode": "def solve(s):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'(())()'",
+        "expectedOutput": "True"
+      },
+      {
+        "input": "'(()'",
+        "expectedOutput": "False"
+      },
+      {
+        "input": "')('",
+        "expectedOutput": "False"
+      }
+    ],
+    "hints": [
+      "'('면 push, ')'면 빈 스택 검사 후 pop하세요."
+    ],
+    "explanation": "스택의 대표 응용인 괄호 검사입니다."
+  },
+  {
+    "id": "ch2-4-p14",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "공백으로 구분된 후위 표기식 `expr`(+, -, * 포함)을 계산해 정수를 반환하는 `solve(expr)` 함수를 작성하세요.",
+    "starterCode": "def solve(expr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'3 4 + 2 *'",
+        "expectedOutput": "14"
+      },
+      {
+        "input": "'10 3 -'",
+        "expectedOutput": "7"
+      }
+    ],
+    "hints": [
+      "숫자면 push, 연산자면 b, a = pop(), pop() 후 계산 결과를 push하세요."
+    ],
+    "explanation": "스택으로 후위 표기식을 O(n)에 계산합니다."
+  },
+  {
+    "id": "ch2-4-p15",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "문자열 `s`에서 연속된 중복 문자를 스택으로 제거한 결과를 반환하는 `solve(s)` 함수를 작성하세요. (예: 'abbaca' → 'ca')",
+    "starterCode": "def solve(s):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'abbaca'",
+        "expectedOutput": "ca"
+      },
+      {
+        "input": "'aabb'",
+        "expectedOutput": ""
+      }
+    ],
+    "hints": [
+      "top과 현재 문자가 같으면 pop, 다르면 push하세요."
+    ],
+    "explanation": "인접 중복 제거는 스택으로 O(n)에 해결됩니다."
+  },
+  {
+    "id": "ch2-4-p16",
+    "standardId": "ch2-4",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "음이 아닌 정수 `n`을 스택을 이용해 2진수 문자열로 변환해 반환하는 `solve(n)` 함수를 작성하세요.",
+    "starterCode": "def solve(n):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "13",
+        "expectedOutput": "1101"
+      },
+      {
+        "input": "0",
+        "expectedOutput": "0"
+      }
+    ],
+    "hints": [
+      "n을 2로 나눈 나머지를 push하고, pop 순서대로 이어 붙이세요."
+    ],
+    "explanation": "나머지를 역순으로 꺼내면 2진수가 됩니다."
+  },
+  {
+    "id": "ch2-5-c01",
+    "standardId": "ch2-5",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "큐(Queue)의 입출력 원리를 뜻하는 약어는?",
+    "options": [
+      "DFS",
+      "BST",
+      "FIFO",
+      "LIFO",
+      "BFS"
+    ],
+    "answer": "FIFO",
+    "hints": [],
+    "explanation": "First-In, First-Out(선입선출)입니다."
+  },
+  {
+    "id": "ch2-5-c02",
+    "standardId": "ch2-5",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "큐에서 자료가 삽입되는 위치는?",
+    "options": [
+      "rear(뒤)",
+      "top(위)",
+      "front(앞)",
+      "mid(가운데)",
+      "root(루트)"
+    ],
+    "answer": "rear(뒤)",
+    "hints": [],
+    "explanation": "삽입은 rear, 삭제는 front입니다."
+  },
+  {
+    "id": "ch2-5-c03",
+    "standardId": "ch2-5",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "큐에서 자료가 삭제되는 위치는?",
+    "options": [
+      "top(위)",
+      "leaf(리프)",
+      "rear(뒤)",
+      "front(앞)",
+      "bottom(아래)"
+    ],
+    "answer": "front(앞)",
+    "hints": [],
+    "explanation": "먼저 들어온 앞쪽에서 나갑니다."
+  },
+  {
+    "id": "ch2-5-c04",
+    "standardId": "ch2-5",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "선형 큐의 공간 낭비 문제를 해결하기 위해 앞뒤를 연결한 큐는?",
+    "options": [
+      "이진트리",
+      "스택",
+      "해시",
+      "원형 큐",
+      "그래프"
+    ],
+    "answer": "원형 큐",
+    "hints": [],
+    "explanation": "원형 큐는 모듈러(%) 연산으로 공간을 재활용합니다."
+  },
+  {
+    "id": "ch2-5-p01",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "우선순위가 높은 원소가 먼저 나오는 큐의 종류는?",
+    "options": [
+      "단순 스택",
+      "배열",
+      "우선순위 큐",
+      "선형 큐",
+      "단순 연결 리스트"
+    ],
+    "answer": "우선순위 큐",
+    "hints": [
+      "힙으로 주로 구현합니다."
+    ],
+    "explanation": "우선순위 큐는 우선순위에 따라 dequeue됩니다."
+  },
+  {
+    "id": "ch2-5-p02",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "양쪽 끝에서 삽입·삭제가 모두 가능한 큐의 확장형은?",
+    "options": [
+      "선형 큐",
+      "덱(Deque)",
+      "이진트리",
+      "스택",
+      "그래프"
+    ],
+    "answer": "덱(Deque)",
+    "hints": [
+      "Double-Ended Queue"
+    ],
+    "explanation": "collections.deque로 사용합니다."
+  },
+  {
+    "id": "ch2-5-p03",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "1, 2, 3을 enqueue한 뒤 dequeue를 한 번 실행하면 나오는 값은?",
+    "options": [
+      "2",
+      "None",
+      "1",
+      "오류",
+      "3"
+    ],
+    "answer": "1",
+    "hints": [
+      "선입선출입니다."
+    ],
+    "explanation": "가장 먼저 넣은 1이 나옵니다."
+  },
+  {
+    "id": "ch2-5-p04",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "원형 큐에서 배열 크기가 N일 때 rear 포인터를 한 칸 이동하는 수식은?",
+    "options": [
+      "(rear - 1) % N",
+      "rear // N",
+      "rear * N",
+      "rear + 1",
+      "(rear + 1) % N"
+    ],
+    "answer": "(rear + 1) % N",
+    "hints": [
+      "나머지 연산으로 0으로 되돌아갑니다."
+    ],
+    "explanation": "원형 구조 유지의 핵심 공식입니다."
+  },
+  {
+    "id": "ch2-5-p05",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "deque에서 왼쪽 끝 원소를 O(1)에 꺼내는 빈칸 (A)는?",
+    "codeTemplate": "from collections import deque\nq = deque([1, 2, 3])\nprint(q.(A)())",
+    "options": [
+      "append",
+      "clear",
+      "popleft",
+      "appendleft",
+      "pop"
+    ],
+    "answer": "popleft",
+    "hints": [
+      "dequeue 연산입니다."
+    ],
+    "explanation": "popleft()는 O(1)입니다."
+  },
+  {
+    "id": "ch2-5-p06",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "deque에서 오른쪽 끝에 원소를 추가하는 빈칸 (A)는?",
+    "codeTemplate": "q.(A)(4)",
+    "options": [
+      "append",
+      "copy",
+      "clear",
+      "remove",
+      "popleft"
+    ],
+    "answer": "append",
+    "hints": [
+      "enqueue 연산입니다."
+    ],
+    "explanation": "append는 O(1) enqueue입니다."
+  },
+  {
+    "id": "ch2-5-p07",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "큐가 비었는지 확인하는 빈칸 (A)는?",
+    "codeTemplate": "if (A):\n    return None",
+    "options": [
+      "q",
+      "q[0] == 1",
+      "True",
+      "not q",
+      "len(q) > 0"
+    ],
+    "answer": "not q",
+    "hints": [
+      "길이가 0이면 거짓입니다."
+    ],
+    "explanation": "not q는 빈 큐 검사에 관용적입니다."
+  },
+  {
+    "id": "ch2-5-p08",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "우선순위 큐를 다루는 파이썬 표준 모듈 빈칸 (A)는?",
+    "codeTemplate": "import (A)\n# heappush, heappop",
+    "options": [
+      "deque",
+      "stack",
+      "math",
+      "heapq",
+      "json"
+    ],
+    "answer": "heapq",
+    "hints": [
+      "최소 힙 모듈입니다."
+    ],
+    "explanation": "heapq는 우선순위 큐 구현에 쓰입니다."
+  },
+  {
+    "id": "ch2-5-p09",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "from collections import deque\nq = deque([1, 2, 3])\nq.append(4)\nprint(q.popleft())",
+    "options": [
+      "2",
+      "4",
+      "오류",
+      "3",
+      "1"
+    ],
+    "answer": "1",
+    "hints": [
+      "FIFO 순서입니다."
+    ],
+    "explanation": "가장 먼저 들어간 1이 나옵니다."
+  },
+  {
+    "id": "ch2-5-p10",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "from collections import deque\nq = deque(['a', 'b'])\nq.append(q.popleft())\nprint(list(q))",
+    "options": [
+      "['a']",
+      "[]",
+      "['b']",
+      "['a', 'b']",
+      "['b', 'a']"
+    ],
+    "answer": "['b', 'a']",
+    "hints": [
+      "맨 앞 'a'를 꺼내 맨 뒤에 넣었습니다."
+    ],
+    "explanation": "회전 결과 ['b', 'a']입니다."
+  },
+  {
+    "id": "ch2-5-p11",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "from collections import deque\nq = deque([10, 20, 30])\nq.popleft(); q.popleft()\nprint(q[0])",
+    "options": [
+      "10",
+      "0",
+      "20",
+      "30",
+      "오류"
+    ],
+    "answer": "30",
+    "hints": [
+      "두 번 꺼낸 뒤 남은 값입니다."
+    ],
+    "explanation": "30만 남아 있습니다."
+  },
+  {
+    "id": "ch2-5-p12",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "import heapq\nh = []\nfor x in [5, 1, 3]:\n    heapq.heappush(h, x)\nprint(heapq.heappop(h))",
+    "options": [
+      "오류",
+      "0",
+      "1",
+      "5",
+      "3"
+    ],
+    "answer": "1",
+    "hints": [
+      "최소 힙은 가장 작은 값이 먼저 나옵니다."
+    ],
+    "explanation": "1이 반환됩니다."
+  },
+  {
+    "id": "ch2-5-p13",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "리스트 `arr`을 큐로 사용해 앞에서부터 `k`개를 꺼내 뒤로 보낸 결과 리스트를 반환하는 `solve(arr, k)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr, k):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "([1, 2, 3, 4], 1)",
+        "expectedOutput": "[2, 3, 4, 1]"
+      },
+      {
+        "input": "([1, 2, 3, 4], 2)",
+        "expectedOutput": "[3, 4, 1, 2]"
+      }
+    ],
+    "hints": [
+      "deque를 만들어 k번 q.append(q.popleft()) 하세요."
+    ],
+    "explanation": "큐의 회전 연산입니다."
+  },
+  {
+    "id": "ch2-5-p14",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "1부터 `n`까지 번호표 카드가 있을 때 '맨 위 버리기 → 다음 카드 맨 뒤로 보내기'를 1장 남을 때까지 반복한 마지막 카드를 반환하는 `solve(n)` 함수를 작성하세요.",
+    "starterCode": "def solve(n):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "4",
+        "expectedOutput": "4"
+      },
+      {
+        "input": "6",
+        "expectedOutput": "4"
+      }
+    ],
+    "hints": [
+      "deque(range(1, n+1))로 시뮬레이션하세요."
+    ],
+    "explanation": "유명한 큐 카드2 문제입니다."
+  },
+  {
+    "id": "ch2-5-p15",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "정수 리스트 `arr`을 최소 힙(우선순위 큐)으로 정렬해 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[5, 2, 8, 1]",
+        "expectedOutput": "[1, 2, 5, 8]"
+      },
+      {
+        "input": "[3, 3, 1]",
+        "expectedOutput": "[1, 3, 3]"
+      }
+    ],
+    "hints": [
+      "heapq.heapify와 heappop을 사용하세요."
+    ],
+    "explanation": "우선순위 큐를 이용한 힙 정렬입니다."
+  },
+  {
+    "id": "ch2-5-p16",
+    "standardId": "ch2-5",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "대기열 리스트 `q`와 새 손님 목록 `new_customers`를 받아 합친 뒤 앞 `m`명을 제외한 남은 대기열을 반환하는 `solve(q, new_customers, m)` 함수를 작성하세요.",
+    "starterCode": "def solve(q, new_customers, m):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "(['a', 'b'], ['c', 'd'], 2)",
+        "expectedOutput": "['c', 'd']"
+      },
+      {
+        "input": "(['x'], ['y'], 1)",
+        "expectedOutput": "['y']"
+      }
+    ],
+    "hints": [
+      "deque에 extend 후 m번 popleft하세요."
+    ],
+    "explanation": "큐의 연속 enqueue/dequeue 처리입니다."
+  },
+  {
+    "id": "ch2-6-c01",
+    "standardId": "ch2-6",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "파이썬 list의 `pop(0)`으로 dequeue 구현 시 시간 복잡도는?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n²)",
+      "O(2^n)"
+    ],
+    "answer": "O(n)",
+    "hints": [],
+    "explanation": "앞 원소 제거 후 뒤 원소를 모두 한 칸씩 이동해야 합니다."
+  },
+  {
+    "id": "ch2-6-c02",
+    "standardId": "ch2-6",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "deque의 `popleft()` 시간 복잡도는?",
+    "options": [
+      "O(n)",
+      "O(n²)",
+      "O(n!)",
+      "O(log n)",
+      "O(1)"
+    ],
+    "answer": "O(1)",
+    "hints": [],
+    "explanation": "deque는 양 끝 연산이 O(1)입니다."
+  },
+  {
+    "id": "ch2-6-c03",
+    "standardId": "ch2-6",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "원형 큐에서 배열 크기가 N일 때 큐가 비어 있는 일반적인 조건은?",
+    "options": [
+      "rear == N",
+      "rear == -1",
+      "front > rear",
+      "front == rear",
+      "front == 0"
+    ],
+    "answer": "front == rear",
+    "hints": [],
+    "explanation": "일반적인 원형 큐(한 칸 비움)에서 빈 조건입니다."
+  },
+  {
+    "id": "ch2-6-c04",
+    "standardId": "ch2-6",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "Queue 클래스에서 삽입 메서드에 가장 자주 쓰는 이름은?",
+    "options": [
+      "peek",
+      "dequeue",
+      "enqueue",
+      "push",
+      "pop"
+    ],
+    "answer": "enqueue",
+    "hints": [],
+    "explanation": "삽입은 enqueue, 삭제는 dequeue입니다."
+  },
+  {
+    "id": "ch2-6-p01",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "대규모 데이터에서 큐 구현 시 list보다 collections.deque를 권장하는 이유는?",
+    "options": [
+      "네트워크를 써서",
+      "popleft()가 O(1)로 빠르기 때문",
+      "정렬을 자동으로 하기 때문",
+      "메모리를 안 쓰기 때문",
+      "문자열만 저장 가능해서"
+    ],
+    "answer": "popleft()가 O(1)로 빠르기 때문",
+    "hints": [
+      "앞에서 꺼낼 때 원소 이동이 없습니다."
+    ],
+    "explanation": "list.pop(0)은 O(n)이지만 deque.popleft()는 O(1)입니다."
+  },
+  {
+    "id": "ch2-6-p02",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "원형 큐의 크기가 5(0~4)이고 rear=4일 때 다음 enqueue 위치는?",
+    "options": [
+      "0",
+      "-1",
+      "4",
+      "5",
+      "1"
+    ],
+    "answer": "0",
+    "hints": [
+      "(4 + 1) % 5 = 0"
+    ],
+    "explanation": "모듈러 연산으로 다시 0번 칸으로 이동합니다."
+  },
+  {
+    "id": "ch2-6-p03",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "큐를 사용해 BFS(너비 우선 탐색)를 구현하면 보장되는 특성은?",
+    "options": [
+      "항상 알파벳 역순",
+      "랜덤 방문",
+      "무가중치 최단 거리 탐색",
+      "항상 O(1)",
+      "가장 깊은 노드 우선"
+    ],
+    "answer": "무가중치 최단 거리 탐색",
+    "hints": [
+      "거리순으로 방문합니다."
+    ],
+    "explanation": "큐(FIFO)가 레벨 순 방문을 보장합니다."
+  },
+  {
+    "id": "ch2-6-p04",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "FIFO 구조와 정반대 순서로 출력되는 자료 구조는?",
+    "options": [
+      "덱",
+      "리스트",
+      "배열",
+      "원형 큐",
+      "스택(LIFO)"
+    ],
+    "answer": "스택(LIFO)",
+    "hints": [
+      "나중에 들어온 것이 먼저 나옵니다."
+    ],
+    "explanation": "스택은 LIFO입니다."
+  },
+  {
+    "id": "ch2-6-p05",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "Queue 클래스의 dequeue 빈칸 (A)는?",
+    "codeTemplate": "def dequeue(self):\n    if not self.items:\n        return None\n    return self.items.(A)",
+    "options": [
+      "pop(0)",
+      "append(0)",
+      "pop()",
+      "remove(0)",
+      "clear()"
+    ],
+    "answer": "pop(0)",
+    "hints": [
+      "맨 앞(인덱스 0) 원소를 꺼냅니다."
+    ],
+    "explanation": "리스트 기반 큐는 pop(0)을 사용합니다."
+  },
+  {
+    "id": "ch2-6-p06",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "원형 큐에서 rear 증가 빈칸 (A)는?",
+    "codeTemplate": "self.rear = (A)\nself.items[self.rear] = item",
+    "options": [
+      "self.rear + 1",
+      "self.size",
+      "(self.rear + 1) % self.size",
+      "self.rear - 1",
+      "0"
+    ],
+    "answer": "(self.rear + 1) % self.size",
+    "hints": [
+      "모듈러 연산을 사용하세요."
+    ],
+    "explanation": "배열 끝에서 0으로 순환합니다."
+  },
+  {
+    "id": "ch2-6-p07",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "deque의 왼쪽에 원소를 넣는 빈칸 (A)는?",
+    "codeTemplate": "q.(A)(x)",
+    "options": [
+      "extend",
+      "appendleft",
+      "pop",
+      "popleft",
+      "append"
+    ],
+    "answer": "appendleft",
+    "hints": [
+      "양방향 큐에서 왼쪽 삽입입니다."
+    ],
+    "explanation": "appendleft는 O(1)입니다."
+  },
+  {
+    "id": "ch2-6-p08",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "큐의 맨 앞 원소를 제거하지 않고 조회하는 빈칸 (A)는?",
+    "codeTemplate": "def front(self):\n    return self.items[(A)] if self.items else None",
+    "options": [
+      "0",
+      "len(self.items)",
+      "None",
+      "-1",
+      "1"
+    ],
+    "answer": "0",
+    "hints": [
+      "맨 앞은 인덱스 0입니다."
+    ],
+    "explanation": "self.items[0]이 front입니다."
+  },
+  {
+    "id": "ch2-6-p09",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "q = []\nq.append('a'); q.append('b')\nprint(q.pop(0), q[0])",
+    "options": [
+      "a a",
+      "b b",
+      "b a",
+      "a b",
+      "오류"
+    ],
+    "answer": "a b",
+    "hints": [
+      "선입선출입니다."
+    ],
+    "explanation": "'a'가 먼저 나오고 'b'가 남습니다."
+  },
+  {
+    "id": "ch2-6-p10",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print((4 + 1) % 5)",
+    "options": [
+      "1",
+      "0",
+      "4",
+      "-1",
+      "5"
+    ],
+    "answer": "0",
+    "hints": [
+      "원형 큐 인덱스 계산입니다."
+    ],
+    "explanation": "5 % 5 = 0입니다."
+  },
+  {
+    "id": "ch2-6-p11",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "from collections import deque\nq = deque()\nq.append(1); q.appendleft(2)\nprint(list(q))",
+    "options": [
+      "[2, 1]",
+      "[1]",
+      "[]",
+      "[2]",
+      "[1, 2]"
+    ],
+    "answer": "[2, 1]",
+    "hints": [
+      "appendleft는 왼쪽에 넣습니다."
+    ],
+    "explanation": "2가 앞, 1이 뒤입니다."
+  },
+  {
+    "id": "ch2-6-p12",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "q = [10, 20, 30]\nq.pop(0)\nprint(q)",
+    "options": [
+      "[]",
+      "[10, 30]",
+      "[20, 30]",
+      "[30]",
+      "[10, 20]"
+    ],
+    "answer": "[20, 30]",
+    "hints": [
+      "맨 앞 10이 제거됩니다."
+    ],
+    "explanation": "[20, 30]이 남습니다."
+  },
+  {
+    "id": "ch2-6-p13",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "명령 리스트 `ops`('E x'는 enqueue, 'D'는 dequeue)를 처리하고 최종 큐 리스트를 반환하는 `solve(ops)` 함수를 작성하세요.",
+    "starterCode": "def solve(ops):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "['E 1', 'E 2', 'D', 'E 3']",
+        "expectedOutput": "[2, 3]"
+      },
+      {
+        "input": "['D', 'E 9']",
+        "expectedOutput": "[9]"
+      }
+    ],
+    "hints": [
+      "deque를 사용해 E는 append, D는 비어있지 않을 때 popleft하세요."
+    ],
+    "explanation": "큐 명령 시뮬레이터입니다."
+  },
+  {
+    "id": "ch2-6-p14",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "원형 큐 크기 `n`, 현재 위치 `pos`, 이동 횟수 `step`이 주어질 때 새 위치를 반환하는 `solve(n, pos, step)` 함수를 작성하세요.",
+    "starterCode": "def solve(n, pos, step):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "(5, 4, 2)",
+        "expectedOutput": "1"
+      },
+      {
+        "input": "(6, 0, 6)",
+        "expectedOutput": "0"
+      }
+    ],
+    "hints": [
+      "(pos + step) % n을 반환하세요."
+    ],
+    "explanation": "원형 큐 순환 인덱스 계산입니다."
+  },
+  {
+    "id": "ch2-6-p15",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "요세푸스 순열: 1~`n`번 사람이 원으로 앉아 `k`번째마다 제거될 때 제거 순서를 반환하는 `solve(n, k)` 함수를 작성하세요.",
+    "starterCode": "def solve(n, k):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "(7, 3)",
+        "expectedOutput": "[3, 6, 2, 7, 5, 1, 4]"
+      },
+      {
+        "input": "(5, 2)",
+        "expectedOutput": "[2, 4, 1, 5, 3]"
+      }
+    ],
+    "hints": [
+      "q.rotate(-(k-1)) 후 q.popleft()를 반복하세요."
+    ],
+    "explanation": "원형 큐의 대표적인 응용 문제입니다."
+  },
+  {
+    "id": "ch2-6-p16",
+    "standardId": "ch2-6",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "문자열 `s`가 덱으로 판별 시 회문이면 True, 아니면 False를 반환하는 `solve(s)` 함수를 작성하세요.",
+    "starterCode": "def solve(s):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'madam'",
+        "expectedOutput": "True"
+      },
+      {
+        "input": "'hello'",
+        "expectedOutput": "False"
+      }
+    ],
+    "hints": [
+      "양 끝에서 popleft()와 pop()을 비교하세요."
+    ],
+    "explanation": "덱의 양방향 삭제를 활용한 회문 검사입니다."
+  },
+  {
+    "id": "ch2-7-c01",
+    "standardId": "ch2-7",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "연결 리스트의 각 원소(데이터 + 다음 노드 링크)를 부르는 명칭은?",
+    "options": [
+      "루트",
+      "인덱스",
+      "노드(Node)",
+      "간선",
+      "픽셀"
+    ],
+    "answer": "노드(Node)",
+    "hints": [],
+    "explanation": "노드는 데이터 필드와 링크 필드로 구성됩니다."
+  },
+  {
+    "id": "ch2-7-c02",
+    "standardId": "ch2-7",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "각 노드가 다음(next) 노드 한 방향으로만 연결된 리스트는?",
+    "options": [
+      "해시",
+      "배열",
+      "이중 연결 리스트",
+      "단순 연결 리스트",
+      "원형 연결 리스트"
+    ],
+    "answer": "단순 연결 리스트",
+    "hints": [],
+    "explanation": "한 방향 링크만 가집니다."
+  },
+  {
+    "id": "ch2-7-c03",
+    "standardId": "ch2-7",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "각 노드가 이전(prev)과 다음(next) 양방향으로 연결된 리스트는?",
+    "options": [
+      "이중 연결 리스트",
+      "큐",
+      "스택",
+      "단순 연결 리스트",
+      "배열"
+    ],
+    "answer": "이중 연결 리스트",
+    "hints": [],
+    "explanation": "앞뒤 이동이 모두 자유롭습니다."
+  },
+  {
+    "id": "ch2-7-c04",
+    "standardId": "ch2-7",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "마지막 노드의 링크가 첫 번째 노드를 가리키는 리스트는?",
+    "options": [
+      "원형 연결 리스트",
+      "배열",
+      "단순 연결 리스트",
+      "스택",
+      "트리"
+    ],
+    "answer": "원형 연결 리스트",
+    "hints": [],
+    "explanation": "끝없이 순환할 수 있습니다."
+  },
+  {
+    "id": "ch2-7-p01",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "배열 대비 연결 리스트의 장점은?",
+    "options": [
+      "맨 앞 삽입/삭제가 O(1)로 빠름",
+      "인덱스 접근이 O(1)",
+      "항상 정렬됨",
+      "메모리 추가 오버헤드가 없음",
+      "랜덤 액세스 가능"
+    ],
+    "answer": "맨 앞 삽입/삭제가 O(1)로 빠름",
+    "hints": [
+      "원소 이동 없이 링크만 바꿉니다."
+    ],
+    "explanation": "동적 크기 확장과 맨 앞 삽입이 유리합니다."
+  },
+  {
+    "id": "ch2-7-p02",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "단순 연결 리스트에서 n번째 노드를 찾는 시간 복잡도는?",
+    "options": [
+      "O(1)",
+      "O(n²)",
+      "O(log n)",
+      "O(n)",
+      "O(2^n)"
+    ],
+    "answer": "O(n)",
+    "hints": [
+      "head부터 차례로 따라가야 합니다."
+    ],
+    "explanation": "순차 접근이므로 O(n)입니다."
+  },
+  {
+    "id": "ch2-7-p03",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "연결 리스트의 마지막 노드의 `next` 링크가 일반적으로 가리키는 값은?",
+    "options": [
+      "None",
+      "-1",
+      "True",
+      "head",
+      "0"
+    ],
+    "answer": "None",
+    "hints": [
+      "끝을 표시합니다."
+    ],
+    "explanation": "다음 노드가 없음을 None으로 표현합니다."
+  },
+  {
+    "id": "ch2-7-p04",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 중 이중 연결 리스트가 유리한 상황은?",
+    "options": [
+      "인덱스 직접 접근",
+      "비트 연산",
+      "단순 정수 연산",
+      "정적 크기 고정 저장",
+      "앞뒤 양방향 탐색(예: 음악 이전/다음 곡)"
+    ],
+    "answer": "앞뒤 양방향 탐색(예: 음악 이전/다음 곡)",
+    "hints": [
+      "prev와 next를 모두 가집니다."
+    ],
+    "explanation": "이전 노드로 O(1)에 이동할 수 있습니다."
+  },
+  {
+    "id": "ch2-7-p05",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "단순 연결 리스트 노드 클래스의 빈칸 (A)는?",
+    "codeTemplate": "class Node:\n    def __init__(self, data):\n        self.data = data\n        self.(A) = None",
+    "options": [
+      "tail",
+      "head",
+      "next",
+      "prev",
+      "root"
+    ],
+    "answer": "next",
+    "hints": [
+      "다음 노드를 가리키는 링크입니다."
+    ],
+    "explanation": "self.next = None으로 초기화합니다."
+  },
+  {
+    "id": "ch2-7-p06",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "연결 리스트의 첫 노드를 가리키는 대표 변수 빈칸 (A)는?",
+    "codeTemplate": "self.(A) = Node(data)",
+    "options": [
+      "rear",
+      "head",
+      "top",
+      "root",
+      "front"
+    ],
+    "answer": "head",
+    "hints": [
+      "머리(시작)를 뜻합니다."
+    ],
+    "explanation": "head가 시작 노드를 가리킵니다."
+  },
+  {
+    "id": "ch2-7-p07",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "노드를 순회하며 끝까지 이동하는 빈칸 (A) 조건은?",
+    "codeTemplate": "cur = head\nwhile (A):\n    print(cur.data)\n    cur = cur.next",
+    "options": [
+      "False",
+      "cur.data == 0",
+      "cur is not None",
+      "head is None",
+      "cur is None"
+    ],
+    "answer": "cur is not None",
+    "hints": [
+      "현재 노드가 존재하는 동안 반복합니다."
+    ],
+    "explanation": "cur가 None이 되면 종료합니다."
+  },
+  {
+    "id": "ch2-7-p08",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "두 노드 a, b를 연결하는 빈칸 (A)는?",
+    "codeTemplate": "a = Node(1)\nb = Node(2)\n(A)",
+    "options": [
+      "a = b",
+      "b = None",
+      "b.next = a",
+      "a.next = b",
+      "a.data = b"
+    ],
+    "answer": "a.next = b",
+    "hints": [
+      "a 다음이 b입니다."
+    ],
+    "explanation": "a.next가 b 노드를 참조합니다."
+  },
+  {
+    "id": "ch2-7-p09",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "class Node:\n    def __init__(self, d, n=None): self.d, self.n = d, n\na = Node(1, Node(2))\nprint(a.d, a.n.d)",
+    "options": [
+      "1 2",
+      "오류",
+      "2 2",
+      "2 1",
+      "1 1"
+    ],
+    "answer": "1 2",
+    "hints": [
+      "a는 1, a.n은 2입니다."
+    ],
+    "explanation": "1 2가 출력됩니다."
+  },
+  {
+    "id": "ch2-7-p10",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "class Node:\n    def __init__(self, d, n=None): self.d, self.n = d, n\nh = Node(5, Node(10, Node(15)))\ncur = h\nwhile cur.n: cur = cur.n\nprint(cur.d)",
+    "options": [
+      "10",
+      "5",
+      "오류",
+      "None",
+      "15"
+    ],
+    "answer": "15",
+    "hints": [
+      "마지막 노드까지 이동합니다."
+    ],
+    "explanation": "15가 출력됩니다."
+  },
+  {
+    "id": "ch2-7-p11",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "class Node:\n    def __init__(self, d, n=None): self.d, self.n = d, n\nh = Node(1, Node(2, Node(3)))\nc = 0; cur = h\nwhile cur: c += 1; cur = cur.n\nprint(c)",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "4",
+      "1"
+    ],
+    "answer": "3",
+    "hints": [
+      "노드의 개수를 셉니다."
+    ],
+    "explanation": "3이 출력됩니다."
+  },
+  {
+    "id": "ch2-7-p12",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "class Node:\n    def __init__(self, d, n=None): self.d, self.n = d, n\na = Node('X')\nprint(a.n is None)",
+    "options": [
+      "None",
+      "False",
+      "오류",
+      "True",
+      "X"
+    ],
+    "answer": "True",
+    "hints": [
+      "다음 노드가 지정되지 않았습니다."
+    ],
+    "explanation": "True입니다."
+  },
+  {
+    "id": "ch2-7-p13",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "리스트 `arr`의 원소들을 앞에서부터 하나씩 prepend(맨 앞 삽입)한 연결 리스트의 최종 순회 결과를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 3]",
+        "expectedOutput": "[3, 2, 1]"
+      },
+      {
+        "input": "[9]",
+        "expectedOutput": "[9]"
+      }
+    ],
+    "hints": [
+      "맨 앞에 계속 삽입하면 순서가 뒤집힙니다."
+    ],
+    "explanation": "prepend의 LIFO 특성을 확인하는 문제입니다."
+  },
+  {
+    "id": "ch2-7-p14",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "리스트 `arr`의 노드들을 순서대로 연결한 뒤 인덱스 `k` 위치의 값을 반환(범위 밖이면 -1)하는 `solve(arr, k)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr, k):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "([10, 20, 30], 1)",
+        "expectedOutput": "20"
+      },
+      {
+        "input": "([10, 20], 5)",
+        "expectedOutput": "-1"
+      }
+    ],
+    "hints": [
+      "0 <= k < len(arr)이면 arr[k], 아니면 -1"
+    ],
+    "explanation": "단순 연결 리스트의 k번째 탐색 개념입니다."
+  },
+  {
+    "id": "ch2-7-p15",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "리스트 `arr`에서 값 `target`을 가진 첫 번째 노드를 제거한 결과를 반환하는 `solve(arr, target)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr, target):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "([1, 2, 3, 2], 2)",
+        "expectedOutput": "[1, 3, 2]"
+      },
+      {
+        "input": "([1, 2], 9)",
+        "expectedOutput": "[1, 2]"
+      }
+    ],
+    "hints": [
+      "copy 후 target이 있으면 remove하세요."
+    ],
+    "explanation": "노드 삭제 시 첫 일치 노드만 제거합니다."
+  },
+  {
+    "id": "ch2-7-p16",
+    "standardId": "ch2-7",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "오름차순 정렬된 두 리스트 `a`, `b`를 하나의 오름차순 리스트로 병합하는 `solve(a, b)` 함수를 작성하세요.",
+    "starterCode": "def solve(a, b):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "([1, 3, 5], [2, 4, 6])",
+        "expectedOutput": "[1, 2, 3, 4, 5, 6]"
+      },
+      {
+        "input": "([1], [2, 3])",
+        "expectedOutput": "[1, 2, 3]"
+      }
+    ],
+    "hints": [
+      "투 포인터 i, j를 이용해 작은 값을 순서대로 넣으세요."
+    ],
+    "explanation": "정렬된 연결 리스트 병합의 핵심 로직입니다."
+  },
+  {
+    "id": "ch2-8-c01",
+    "standardId": "ch2-8",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "단순 연결 리스트의 맨 앞에 새 노드를 삽입하는 시간 복잡도는?",
+    "options": [
+      "O(2^n)",
+      "O(n)",
+      "O(1)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "answer": "O(1)",
+    "hints": [],
+    "explanation": "head 링크만 갱신하면 됩니다."
+  },
+  {
+    "id": "ch2-8-c02",
+    "standardId": "ch2-8",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "단순 연결 리스트의 중간 노드 삭제를 위해 반드시 알아야 하는 노드는?",
+    "options": [
+      "이전(prev) 노드",
+      "루트 노드",
+      "마지막 노드",
+      "중간 노드",
+      "정렬된 노드"
+    ],
+    "answer": "이전(prev) 노드",
+    "hints": [],
+    "explanation": "prev.next = cur.next로 우회 연결해야 합니다."
+  },
+  {
+    "id": "ch2-8-c03",
+    "standardId": "ch2-8",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "단순 연결 리스트에서 tail 포인터 없이 맨 뒤에 삽입하는 시간 복잡도는?",
+    "options": [
+      "O(n!)",
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "answer": "O(n)",
+    "hints": [],
+    "explanation": "head부터 마지막까지 이동해야 합니다."
+  },
+  {
+    "id": "ch2-8-c04",
+    "standardId": "ch2-8",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "단순 연결 리스트를 역순으로 뒤집을 때 필요한 핵심 포인터 개수는?",
+    "options": [
+      "5개",
+      "3개(prev, cur, next)",
+      "0개",
+      "1개",
+      "10개"
+    ],
+    "answer": "3개(prev, cur, next)",
+    "hints": [],
+    "explanation": "이전/현재/다음 노드를 유지하며 방향을 바꿉니다."
+  },
+  {
+    "id": "ch2-8-p01",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "단순 연결 리스트 `head`에 새 노드 `new_node`를 맨 앞 삽입할 때 올바른 순서는?",
+    "options": [
+      "head = new_node; new_node.next = head",
+      "head = None",
+      "head.next = new_node",
+      "new_node = head",
+      "new_node.next = head; head = new_node"
+    ],
+    "answer": "new_node.next = head; head = new_node",
+    "hints": [
+      "기존 head를 잃지 않게 먼저 연결해야 합니다."
+    ],
+    "explanation": "순서가 바뀌면 기존 리스트 참조를 잃습니다."
+  },
+  {
+    "id": "ch2-8-p02",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "노드 `prev` 바로 뒤 노드 `target`을 삭제하는 코드는?",
+    "options": [
+      "prev.data = None",
+      "prev.next = target.next",
+      "prev = target.next",
+      "target = None",
+      "target.next = prev"
+    ],
+    "answer": "prev.next = target.next",
+    "hints": [
+      "링크를 건너뛰게 만듭니다."
+    ],
+    "explanation": "이전 노드가 다다음 노드를 가리키게 합니다."
+  },
+  {
+    "id": "ch2-8-p03",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "단순 연결 리스트에 사이클(순환)이 있는지 O(1) 공간으로 찾는 알고리즘은?",
+    "options": [
+      "스택 정렬",
+      "해시 함수",
+      "토끼와 거북이(빠른/느린 포인터)",
+      "이진 탐색",
+      "버블 정렬"
+    ],
+    "answer": "토끼와 거북이(빠른/느린 포인터)",
+    "hints": [
+      "Floyd's cycle detection"
+    ],
+    "explanation": "1칸씩, 2칸씩 이동하는 두 포인터가 만나면 사이클입니다."
+  },
+  {
+    "id": "ch2-8-p04",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "단순 연결 리스트의 단점으로 가장 적절한 것은?",
+    "options": [
+      "크기가 고정됨",
+      "정수만 저장 가능",
+      "반복문 사용 불가",
+      "특정 인덱스에 O(1)로 접근 불가",
+      "맨 앞 삽입이 느림"
+    ],
+    "answer": "특정 인덱스에 O(1)로 접근 불가",
+    "hints": [
+      "순차 순회가 필요합니다."
+    ],
+    "explanation": "임의 접근(Random Access)을 지원하지 않습니다."
+  },
+  {
+    "id": "ch2-8-p05",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "맨 앞 삽입 메서드의 빈칸 (A)는?",
+    "codeTemplate": "def prepend(self, data):\n    self.head = Node(data, (A))",
+    "options": [
+      "0",
+      "self.head",
+      "self",
+      "data",
+      "None"
+    ],
+    "answer": "self.head",
+    "hints": [
+      "새 노드의 next가 기존 head여야 합니다."
+    ],
+    "explanation": "Node(data, self.head)로 연결합니다."
+  },
+  {
+    "id": "ch2-8-p06",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "노드 삭제 우회 연결의 빈칸 (A)는?",
+    "codeTemplate": "if prev:\n    prev.next = (A)",
+    "options": [
+      "self.head",
+      "cur.next",
+      "cur",
+      "None",
+      "prev"
+    ],
+    "answer": "cur.next",
+    "hints": [
+      "cur를 건너뛰어야 합니다."
+    ],
+    "explanation": "prev.next = cur.next로 삭제합니다."
+  },
+  {
+    "id": "ch2-8-p07",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "연결 리스트 길이 계산의 빈칸 (A)는?",
+    "codeTemplate": "cnt = 0\ncur = self.head\nwhile cur:\n    cnt += 1\n    cur = (A)",
+    "options": [
+      "cnt",
+      "cur.next",
+      "self.head",
+      "cur.prev",
+      "None"
+    ],
+    "answer": "cur.next",
+    "hints": [
+      "다음 노드로 이동합니다."
+    ],
+    "explanation": "cur = cur.next로 순회합니다."
+  },
+  {
+    "id": "ch2-8-p08",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "두 노드의 값 교환 시 빈칸 (A)는?",
+    "codeTemplate": "a.data, b.data = (A)",
+    "options": [
+      "0, 0",
+      "a.data, a.data",
+      "b.next, a.next",
+      "b.data, a.data",
+      "None, None"
+    ],
+    "answer": "b.data, a.data",
+    "hints": [
+      "튜플 언패킹으로 값을 바꿉니다."
+    ],
+    "explanation": "링크를 바꾸지 않고 데이터만 교환합니다."
+  },
+  {
+    "id": "ch2-8-p09",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "class N:\n    def __init__(self, d, n=None): self.d, self.n = d, n\nh = N(3)\nh = N(2, h)\nh = N(1, h)\nprint(h.d, h.n.d, h.n.n.d)",
+    "options": [
+      "1 2 3",
+      "3 2 1",
+      "2 1 3",
+      "1 3 2",
+      "오류"
+    ],
+    "answer": "1 2 3",
+    "hints": [
+      "앞으로 계속 prepend했습니다."
+    ],
+    "explanation": "1 → 2 → 3 순서입니다."
+  },
+  {
+    "id": "ch2-8-p10",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "class N:\n    def __init__(self, d, n=None): self.d, self.n = d, n\nh = N(1, N(2, N(3)))\nh.n = h.n.n\nprint(h.d, h.n.d)",
+    "options": [
+      "1 3",
+      "1 2",
+      "1 1",
+      "2 3",
+      "오류"
+    ],
+    "answer": "1 3",
+    "hints": [
+      "중간 노드 2를 건너뛰었습니다."
+    ],
+    "explanation": "2가 삭제되어 1 → 3입니다."
+  },
+  {
+    "id": "ch2-8-p11",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "class N:\n    def __init__(self, d, n=None): self.d, self.n = d, n\nh = N(10, N(20))\ns = 0; c = h\nwhile c: s += c.d; c = c.n\nprint(s)",
+    "options": [
+      "20",
+      "10",
+      "30",
+      "오류",
+      "0"
+    ],
+    "answer": "30",
+    "hints": [
+      "모든 노드 값의 합입니다."
+    ],
+    "explanation": "10 + 20 = 30입니다."
+  },
+  {
+    "id": "ch2-8-p12",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "class N:\n    def __init__(self, d, n=None): self.d, self.n = d, n\nh = N(4, N(8, N(12)))\nprint(h.n.d)",
+    "options": [
+      "8",
+      "오류",
+      "4",
+      "12",
+      "None"
+    ],
+    "answer": "8",
+    "hints": [
+      "두 번째 노드의 값입니다."
+    ],
+    "explanation": "8입니다."
+  },
+  {
+    "id": "ch2-8-p13",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "단순 연결 리스트의 값 리스트 `arr`을 실제 노드로 구성해 연결 리스트를 뒤집은 결과 리스트를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 3, 4]",
+        "expectedOutput": "[4, 3, 2, 1]"
+      },
+      {
+        "input": "[5]",
+        "expectedOutput": "[5]"
+      }
+    ],
+    "hints": [
+      "prev, cur, nxt 세 포인터로 방향을 뒤집어 보세요."
+    ],
+    "explanation": "연결 리스트 역순 변환의 표준 패턴입니다."
+  },
+  {
+    "id": "ch2-8-p14",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "리스트 `arr`로 표현된 연결 리스트에서 중복된 값을 제거하되 첫 등장 순서를 유지해 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 1, 3, 2, 4]",
+        "expectedOutput": "[1, 2, 3, 4]"
+      },
+      {
+        "input": "[5, 5, 5]",
+        "expectedOutput": "[5]"
+      }
+    ],
+    "hints": [
+      "seen 집합을 두고 처음 본 값만 추가하세요."
+    ],
+    "explanation": "O(n) 시간에 중복 노드를 제거합니다."
+  },
+  {
+    "id": "ch2-8-p15",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "리스트 `arr`에서 가운데 값(짝수 길이면 뒤쪽 가운데)을 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 3, 4, 5]",
+        "expectedOutput": "3"
+      },
+      {
+        "input": "[1, 2, 3, 4]",
+        "expectedOutput": "3"
+      }
+    ],
+    "hints": [
+      "arr[len(arr)//2]"
+    ],
+    "explanation": "느린/빠른 포인터로 찾는 중간 노드와 동일한 결과입니다."
+  },
+  {
+    "id": "ch2-8-p16",
+    "standardId": "ch2-8",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "리스트 `arr`의 맨 앞 원소를 맨 뒤로 한 칸 이동하는 대신 `val`을 인덱스 `pos`에 삽입한 결과를 반환하는 `solve(arr, pos, val)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr, pos, val):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "([1, 3, 4], 1, 2)",
+        "expectedOutput": "[1, 2, 3, 4]"
+      },
+      {
+        "input": "([2, 3], 0, 1)",
+        "expectedOutput": "[1, 2, 3]"
+      }
+    ],
+    "hints": [
+      "res = arr[:]; res.insert(pos, val)"
+    ],
+    "explanation": "지정 위치 노드 삽입 시뮬레이션입니다."
+  },
+  {
+    "id": "ch2-sum01",
+    "standardId": "ch2-1",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 1] 성취기준 ch2-1 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "무한 루프 구조",
+      "잘못된 자료형 변환",
+      "선형 구조 핵심 원리 적용 (1)",
+      "무관한 정렬 방법",
+      "오류 처리 생략"
+    ],
+    "answer": "선형 구조 핵심 원리 적용 (1)",
+    "hints": [
+      "ch2-1의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "선형 구조 단원의 핵심 원리(ch2-1)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch2-sum02",
+    "standardId": "ch2-2",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 2] 성취기준 ch2-2 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "오류 처리 생략",
+      "선형 구조 핵심 원리 적용 (2)",
+      "무관한 정렬 방법",
+      "잘못된 자료형 변환",
+      "무한 루프 구조"
+    ],
+    "answer": "선형 구조 핵심 원리 적용 (2)",
+    "hints": [
+      "ch2-2의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "선형 구조 단원의 핵심 원리(ch2-2)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch2-sum03",
+    "standardId": "ch2-3",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 3] 성취기준 ch2-3 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "무한 루프 구조",
+      "오류 처리 생략",
+      "잘못된 자료형 변환",
+      "무관한 정렬 방법",
+      "선형 구조 핵심 원리 적용 (3)"
+    ],
+    "answer": "선형 구조 핵심 원리 적용 (3)",
+    "hints": [
+      "ch2-3의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "선형 구조 단원의 핵심 원리(ch2-3)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch2-sum04",
+    "standardId": "ch2-4",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 4] 성취기준 ch2-4 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "오류 처리 생략",
+      "선형 구조 핵심 원리 적용 (4)",
+      "무한 루프 구조",
+      "무관한 정렬 방법",
+      "잘못된 자료형 변환"
+    ],
+    "answer": "선형 구조 핵심 원리 적용 (4)",
+    "hints": [
+      "ch2-4의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "선형 구조 단원의 핵심 원리(ch2-4)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch2-sum05",
+    "standardId": "ch2-5",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 5] 성취기준 ch2-5 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "무한 루프 구조",
+      "선형 구조 핵심 원리 적용 (5)",
+      "오류 처리 생략",
+      "잘못된 자료형 변환",
+      "무관한 정렬 방법"
+    ],
+    "answer": "선형 구조 핵심 원리 적용 (5)",
+    "hints": [
+      "ch2-5의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "선형 구조 단원의 핵심 원리(ch2-5)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch2-sum06",
+    "standardId": "ch2-6",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 6] 성취기준 ch2-6 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "선형 구조 핵심 원리 적용 (6)",
+      "무관한 정렬 방법",
+      "오류 처리 생략",
+      "잘못된 자료형 변환",
+      "무한 루프 구조"
+    ],
+    "answer": "선형 구조 핵심 원리 적용 (6)",
+    "hints": [
+      "ch2-6의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "선형 구조 단원의 핵심 원리(ch2-6)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch2-sum07",
+    "standardId": "ch2-7",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 7] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [1, 1, 6, 10]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "10",
+      "11",
+      "14",
+      "1",
+      "18"
+    ],
+    "answer": "11",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 10 + 최솟값 1 = 11입니다."
+  },
+  {
+    "id": "ch2-sum08",
+    "standardId": "ch2-8",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 8] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [10, 1, 14, 7]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "18",
+      "14",
+      "1",
+      "15",
+      "32"
+    ],
+    "answer": "15",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 14 + 최솟값 1 = 15입니다."
+  },
+  {
+    "id": "ch2-sum09",
+    "standardId": "ch2-1",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 9] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [12, 3, 6, 11]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "18",
+      "32",
+      "3",
+      "12",
+      "15"
+    ],
+    "answer": "15",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 12 + 최솟값 3 = 15입니다."
+  },
+  {
+    "id": "ch2-sum10",
+    "standardId": "ch2-2",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 10] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [4, 6, 4, 9]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "13",
+      "4",
+      "16",
+      "23",
+      "9"
+    ],
+    "answer": "13",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 9 + 최솟값 4 = 13입니다."
+  },
+  {
+    "id": "ch2-sum11",
+    "standardId": "ch2-3",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 11] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [4, 14, 8, 17]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "24",
+      "4",
+      "17",
+      "43",
+      "21"
+    ],
+    "answer": "21",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 17 + 최솟값 4 = 21입니다."
+  },
+  {
+    "id": "ch2-sum12",
+    "standardId": "ch2-4",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 12] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [12, 5, 6, 9]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "20",
+      "17",
+      "5",
+      "12",
+      "32"
+    ],
+    "answer": "17",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 12 + 최솟값 5 = 17입니다."
+  },
+  {
+    "id": "ch2-sum13",
+    "standardId": "ch2-5",
+    "stage": "summary",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 13] 입력 리스트의 복사본을 오름차순으로 정렬해 반환하도록 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "def process(items):\n    return (A)(items)\nprint(process([3, 1, 2]))",
+    "options": [
+      "min",
+      "len",
+      "sum",
+      "max",
+      "sorted"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "원본을 유지하며 정렬된 새 리스트를 반환하는 내장 함수입니다."
+    ],
+    "explanation": "sorted()는 정렬된 새 리스트를 반환합니다."
+  },
+  {
+    "id": "ch2-sum14",
+    "standardId": "ch2-6",
+    "stage": "summary",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 14] 입력 리스트의 복사본을 오름차순으로 정렬해 반환하도록 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "def process(items):\n    return (A)(items)\nprint(process([3, 1, 2]))",
+    "options": [
+      "sum",
+      "len",
+      "sorted",
+      "max",
+      "min"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "원본을 유지하며 정렬된 새 리스트를 반환하는 내장 함수입니다."
+    ],
+    "explanation": "sorted()는 정렬된 새 리스트를 반환합니다."
+  },
+  {
+    "id": "ch2-sum15",
+    "standardId": "ch2-7",
+    "stage": "summary",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 15] 입력 리스트의 복사본을 오름차순으로 정렬해 반환하도록 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "def process(items):\n    return (A)(items)\nprint(process([3, 1, 2]))",
+    "options": [
+      "max",
+      "sorted",
+      "sum",
+      "len",
+      "min"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "원본을 유지하며 정렬된 새 리스트를 반환하는 내장 함수입니다."
+    ],
+    "explanation": "sorted()는 정렬된 새 리스트를 반환합니다."
+  },
+  {
+    "id": "ch2-sum16",
+    "standardId": "ch2-8",
+    "stage": "summary",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[선형 구조 종합 16] 입력 리스트의 복사본을 오름차순으로 정렬해 반환하도록 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "def process(items):\n    return (A)(items)\nprint(process([3, 1, 2]))",
+    "options": [
+      "min",
+      "sum",
+      "sorted",
+      "max",
+      "len"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "원본을 유지하며 정렬된 새 리스트를 반환하는 내장 함수입니다."
+    ],
+    "explanation": "sorted()는 정렬된 새 리스트를 반환합니다."
+  },
+  {
+    "id": "ch2-sum17",
+    "standardId": "ch2-1",
+    "stage": "summary",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 20,
+    "question": "[선형 구조 종합 프로젝트 1] 정수 리스트 `arr`을 받아 (최솟값, 최댓값) 튜플을 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[4, 1, 9, 2]",
+        "expectedOutput": "(1, 9)"
+      },
+      {
+        "input": "[-5, 0, 5]",
+        "expectedOutput": "(-5, 5)"
+      }
+    ],
+    "hints": [
+      "min(arr)와 max(arr)를 튜플로 묶어 반환하세요."
+    ],
+    "explanation": "데이터 요약의 기본인 (최솟값, 최댓값) 반환 과제입니다."
+  },
+  {
+    "id": "ch2-sum18",
+    "standardId": "ch2-2",
+    "stage": "summary",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 20,
+    "question": "[선형 구조 종합 프로젝트 2] 정수 리스트 `arr`의 중복을 제거하고 오름차순 정렬된 리스트를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[5, 2, 5, 1, 2]",
+        "expectedOutput": "[1, 2, 5]"
+      },
+      {
+        "input": "[7, 7]",
+        "expectedOutput": "[7]"
+      }
+    ],
+    "hints": [
+      "set()과 sorted()를 조합하세요."
+    ],
+    "explanation": "중복 제거와 정렬을 결합한 종합 문제입니다."
+  },
+  {
+    "id": "ch2-sum19",
+    "standardId": "ch2-3",
+    "stage": "summary",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 20,
+    "question": "[선형 구조 종합 프로젝트 3] 정수 리스트 `arr`에서 홀수만 골라 제곱한 리스트를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 3, 4, 5]",
+        "expectedOutput": "[1, 9, 25]"
+      },
+      {
+        "input": "[2, 4]",
+        "expectedOutput": "[]"
+      }
+    ],
+    "hints": [
+      "[x * x for x in arr if x % 2 == 1]"
+    ],
+    "explanation": "필터링과 매핑을 결합한 종합 문제입니다."
+  },
+  {
+    "id": "ch2-sum20",
+    "standardId": "ch2-4",
+    "stage": "summary",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 20,
+    "question": "[선형 구조 종합 프로젝트 4] 문자열 `s`에서 가장 많이 등장한 문자의 개수를 반환하는 `solve(s)` 함수를 작성하세요.",
+    "starterCode": "def solve(s):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'mississippi'",
+        "expectedOutput": "4"
+      },
+      {
+        "input": "'abc'",
+        "expectedOutput": "1"
+      }
+    ],
+    "hints": [
+      "딕셔너리로 각 문자 빈도를 센 뒤 max(counts.values())를 반환하세요."
+    ],
+    "explanation": "빈도 집계와 최댓값 탐색을 결합한 종합 과제입니다."
+  }
+]

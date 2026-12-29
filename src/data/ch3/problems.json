@@ -1,0 +1,3064 @@
+[
+  {
+    "id": "ch3-1-c01",
+    "standardId": "ch3-1",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[비선형 구조 개념] 다음 중 비선형 자료 구조로 올바르게 묶인 것은?",
+    "options": [
+      "배열, 연결 리스트",
+      "트리, 그래프",
+      "스택, 큐",
+      "큐, 연결 리스트",
+      "배열, 스택"
+    ],
+    "answer": "트리, 그래프",
+    "hints": [],
+    "explanation": "트리(Tree)는 계층적 1:N, 그래프(Graph)는 망형 N:M 구조입니다."
+  },
+  {
+    "id": "ch3-1-c02",
+    "standardId": "ch3-1",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[비선형 구조 개념] 트리에서 부모가 없는 최상위 노드는?",
+    "options": [
+      "리프 노드",
+      "단말 노드",
+      "형제 노드",
+      "인접 정점",
+      "루트 노드"
+    ],
+    "answer": "루트 노드",
+    "hints": [],
+    "explanation": "루트 노드는 트리의 시작점입니다."
+  },
+  {
+    "id": "ch3-1-c03",
+    "standardId": "ch3-1",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[비선형 구조 개념] 이진트리에서 각 노드가 가질 수 있는 최대 자식 수는?",
+    "options": [
+      "2개",
+      "4개",
+      "3개",
+      "제한 없음",
+      "1개"
+    ],
+    "answer": "2개",
+    "hints": [],
+    "explanation": "이진(Binary)트리는 자식이 최대 2개입니다."
+  },
+  {
+    "id": "ch3-1-c04",
+    "standardId": "ch3-1",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[비선형 구조 개념] 가중치 없는 그래프에서 최단 거리를 구할 때 적합한 탐색은?",
+    "options": [
+      "선택 정렬",
+      "버블 정렬",
+      "BFS",
+      "후위 순회",
+      "DFS"
+    ],
+    "answer": "BFS",
+    "hints": [],
+    "explanation": "BFS는 큐를 이용해 거리순으로 방문합니다."
+  },
+  {
+    "id": "ch3-1-p01",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-1] 이진트리 중위 순회(Inorder)의 방문 순서는?",
+    "options": [
+      "오른쪽→왼쪽→루트",
+      "오른쪽→루트→왼쪽",
+      "왼쪽→루트→오른쪽",
+      "왼쪽→오른쪽→루트",
+      "루트→왼쪽→오른쪽"
+    ],
+    "answer": "왼쪽→루트→오른쪽",
+    "hints": [
+      "중위=루트가 중간"
+    ],
+    "explanation": "L-V-R 순서입니다."
+  },
+  {
+    "id": "ch3-1-p02",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-1] 정점이 V개일 때 인접 행렬이 차지하는 공간 복잡도는?",
+    "options": [
+      "O(V²)",
+      "O(V)",
+      "O(log V)",
+      "O(1)",
+      "O(V³)"
+    ],
+    "answer": "O(V²)",
+    "hints": [
+      "V x V 2차원 배열입니다."
+    ],
+    "explanation": "인접 행렬은 V² 크기가 필요합니다."
+  },
+  {
+    "id": "ch3-1-p03",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-1] 깊이 우선 탐색(DFS)의 핵심 보조 자료 구조는?",
+    "options": [
+      "큐",
+      "원형 큐",
+      "해시",
+      "배열",
+      "스택(또는 재귀)"
+    ],
+    "answer": "스택(또는 재귀)",
+    "hints": [
+      "LIFO 특성입니다."
+    ],
+    "explanation": "DFS는 깊게 내려갔다 되돌아옵니다."
+  },
+  {
+    "id": "ch3-1-p04",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-1] 정점 n개인 트리의 간선 개수는 항상 몇 개인가?",
+    "options": [
+      "n - 1",
+      "2n",
+      "n²",
+      "n + 1",
+      "n"
+    ],
+    "answer": "n - 1",
+    "hints": [
+      "루트 제외 모든 노드가 부모 간선 1개를 가집니다."
+    ],
+    "explanation": "트리의 간선 수는 n-1개입니다."
+  },
+  {
+    "id": "ch3-1-p05",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-1] BFS 큐 탐색의 빈칸 (A)에 알맞은 코드는?",
+    "codeTemplate": "while q:\n    v = q.(A)()\n    for nxt in graph[v]:\n        ...",
+    "options": [
+      "pop",
+      "popleft",
+      "remove",
+      "append",
+      "clear"
+    ],
+    "answer": "popleft",
+    "hints": [
+      "FIFO로 꺼내야 합니다."
+    ],
+    "explanation": "BFS는 popleft()를 사용합니다."
+  },
+  {
+    "id": "ch3-1-p06",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-1] 이진트리 전위 순회의 빈칸 (A)는?",
+    "codeTemplate": "def pre(node):\n    if node is None: return\n    (A)\n    pre(tree[node][0])\n    pre(tree[node][1])",
+    "options": [
+      "pre(node)",
+      "pass",
+      "print(None)",
+      "return node",
+      "print(node)"
+    ],
+    "answer": "print(node)",
+    "hints": [
+      "전위는 루트를 먼저 방문합니다."
+    ],
+    "explanation": "방문 후 왼쪽·오른쪽으로 재귀합니다."
+  },
+  {
+    "id": "ch3-1-p07",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-1] 무방향 그래프 간선 (u, v) 추가 시 빈칸 (A)는?",
+    "codeTemplate": "graph.setdefault(u, []).append(v)\n(A)",
+    "options": [
+      "del graph[u]",
+      "graph[u] = v",
+      "graph.pop(v)",
+      "pass",
+      "graph.setdefault(v, []).append(u)"
+    ],
+    "answer": "graph.setdefault(v, []).append(u)",
+    "hints": [
+      "양방향으로 추가해야 합니다."
+    ],
+    "explanation": "무방향 그래프는 대칭입니다."
+  },
+  {
+    "id": "ch3-1-p08",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-1] 방문 여부 중복 방지를 위한 빈칸 (A) 조건은?",
+    "codeTemplate": "if nxt (A) visited:\n    visited.add(nxt)\n    q.append(nxt)",
+    "options": [
+      "in",
+      "==",
+      "not in",
+      "is",
+      "!="
+    ],
+    "answer": "not in",
+    "hints": [
+      "아직 방문하지 않은 정점만 추가합니다."
+    ],
+    "explanation": "무한 순환을 막아 줍니다."
+  },
+  {
+    "id": "ch3-1-p09",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-1] 다음 코드의 출력 결과는?",
+    "codeTemplate": "g = {1: [2, 3], 2: [1], 3: [1]}\nprint(len(g[1]))",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "오류",
+      "3"
+    ],
+    "answer": "2",
+    "hints": [
+      "정점 1의 인접 정점 개수(차수)입니다."
+    ],
+    "explanation": "[2, 3]이므로 2입니다."
+  },
+  {
+    "id": "ch3-1-p10",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-1] 다음 코드의 출력 결과는?",
+    "codeTemplate": "tree = [None, 'A', 'B', 'C']\nprint(tree[2], tree[3])",
+    "options": [
+      "A B",
+      "A C",
+      "오류",
+      "B C",
+      "C B"
+    ],
+    "answer": "B C",
+    "hints": [
+      "루트(1)의 왼쪽(2), 오른쪽(3) 자식입니다."
+    ],
+    "explanation": "B C가 출력됩니다."
+  },
+  {
+    "id": "ch3-1-p11",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-1] 다음 코드의 출력 결과는?",
+    "codeTemplate": "visited = {1, 2}\nvisited.add(2); visited.add(3)\nprint(len(visited))",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2",
+      "4"
+    ],
+    "answer": "3",
+    "hints": [
+      "집합은 중복을 허용하지 않습니다."
+    ],
+    "explanation": "{1, 2, 3}이므로 3입니다."
+  },
+  {
+    "id": "ch3-1-p12",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-1] 다음 코드의 출력 결과는?",
+    "codeTemplate": "edges = [(1, 2), (2, 3), (3, 4)]\nprint(len(edges))",
+    "options": [
+      "2",
+      "6",
+      "3",
+      "5",
+      "4"
+    ],
+    "answer": "3",
+    "hints": [
+      "간선의 개수입니다."
+    ],
+    "explanation": "정점 4개인 트리의 간선은 3개입니다."
+  },
+  {
+    "id": "ch3-1-p13",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "[ch3-1] 간선 리스트 `edges`를 무방향 인접 리스트 딕셔너리(오름차순)로 변환하는 `solve(edges)` 함수를 작성하세요.",
+    "starterCode": "def solve(edges):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[(1, 2), (1, 3)]",
+        "expectedOutput": "{1: [2, 3], 2: [1], 3: [1]}"
+      },
+      {
+        "input": "[('A', 'B')]",
+        "expectedOutput": "{'A': ['B'], 'B': ['A']}"
+      }
+    ],
+    "hints": [
+      "setdefault로 양방향 추가 후 정렬하세요."
+    ],
+    "explanation": "인접 리스트 생성 패턴입니다."
+  },
+  {
+    "id": "ch3-1-p14",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-1] 정점 수 `n`과 간선 리스트 `edges`(0-기반)로 무방향 인접 행렬을 반환하는 `solve(n, edges)` 함수를 작성하세요.",
+    "starterCode": "def solve(n, edges):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "(3, [(0, 1), (1, 2)])",
+        "expectedOutput": "[[0, 1, 0], [1, 0, 1], [0, 1, 0]]"
+      },
+      {
+        "input": "(2, [(0, 1)])",
+        "expectedOutput": "[[0, 1], [1, 0]]"
+      }
+    ],
+    "hints": [
+      "[[0]*n for _ in range(n)] 생성 후 m[u][v]=m[v][u]=1"
+    ],
+    "explanation": "인접 행렬 표현입니다."
+  },
+  {
+    "id": "ch3-1-p15",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-1] 인접 리스트 `graph`와 시작 정점 `start`에서 BFS 방문 순서 리스트를 반환하는 `solve(graph, start)` 함수를 작성하세요.",
+    "starterCode": "def solve(graph, start):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "({1:[2,3],2:[4],3:[],4:[]}, 1)",
+        "expectedOutput": "[1, 2, 3, 4]"
+      },
+      {
+        "input": "({1:[2],2:[3],3:[]}, 1)",
+        "expectedOutput": "[1, 2, 3]"
+      }
+    ],
+    "hints": [
+      "deque와 visited 집합을 사용하세요."
+    ],
+    "explanation": "표준 BFS 구현입니다."
+  },
+  {
+    "id": "ch3-1-p16",
+    "standardId": "ch3-1",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-1] 인접 리스트 `graph`와 시작 정점 `start`에서 DFS 방문 순서 리스트를 반환하는 `solve(graph, start)` 함수를 작성하세요.",
+    "starterCode": "def solve(graph, start):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "({1:[2,3],2:[4],3:[],4:[]}, 1)",
+        "expectedOutput": "[1, 2, 4, 3]"
+      },
+      {
+        "input": "({1:[2],2:[]}, 1)",
+        "expectedOutput": "[1, 2]"
+      }
+    ],
+    "hints": [
+      "재귀 또는 스택을 사용하세요."
+    ],
+    "explanation": "표준 DFS 구현입니다."
+  },
+  {
+    "id": "ch3-2-c01",
+    "standardId": "ch3-2",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[트리 개념과 종류] 다음 중 비선형 자료 구조로 올바르게 묶인 것은?",
+    "options": [
+      "스택, 큐",
+      "배열, 연결 리스트",
+      "큐, 연결 리스트",
+      "트리, 그래프",
+      "배열, 스택"
+    ],
+    "answer": "트리, 그래프",
+    "hints": [],
+    "explanation": "트리의 용어(루트, 리프, 차수, 깊이, 높이)와 이진트리 특성을 다룹니다."
+  },
+  {
+    "id": "ch3-2-c02",
+    "standardId": "ch3-2",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[트리 개념과 종류] 트리에서 부모가 없는 최상위 노드는?",
+    "options": [
+      "인접 정점",
+      "루트 노드",
+      "리프 노드",
+      "형제 노드",
+      "단말 노드"
+    ],
+    "answer": "루트 노드",
+    "hints": [],
+    "explanation": "루트 노드는 트리의 시작점입니다."
+  },
+  {
+    "id": "ch3-2-c03",
+    "standardId": "ch3-2",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[트리 개념과 종류] 이진트리에서 각 노드가 가질 수 있는 최대 자식 수는?",
+    "options": [
+      "2개",
+      "1개",
+      "4개",
+      "제한 없음",
+      "3개"
+    ],
+    "answer": "2개",
+    "hints": [],
+    "explanation": "이진(Binary)트리는 자식이 최대 2개입니다."
+  },
+  {
+    "id": "ch3-2-c04",
+    "standardId": "ch3-2",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[트리 개념과 종류] 가중치 없는 그래프에서 최단 거리를 구할 때 적합한 탐색은?",
+    "options": [
+      "후위 순회",
+      "BFS",
+      "DFS",
+      "선택 정렬",
+      "버블 정렬"
+    ],
+    "answer": "BFS",
+    "hints": [],
+    "explanation": "BFS는 큐를 이용해 거리순으로 방문합니다."
+  },
+  {
+    "id": "ch3-2-p01",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-2] 이진트리 중위 순회(Inorder)의 방문 순서는?",
+    "options": [
+      "오른쪽→루트→왼쪽",
+      "오른쪽→왼쪽→루트",
+      "루트→왼쪽→오른쪽",
+      "왼쪽→루트→오른쪽",
+      "왼쪽→오른쪽→루트"
+    ],
+    "answer": "왼쪽→루트→오른쪽",
+    "hints": [
+      "중위=루트가 중간"
+    ],
+    "explanation": "L-V-R 순서입니다."
+  },
+  {
+    "id": "ch3-2-p02",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-2] 정점이 V개일 때 인접 행렬이 차지하는 공간 복잡도는?",
+    "options": [
+      "O(V²)",
+      "O(V)",
+      "O(log V)",
+      "O(1)",
+      "O(V³)"
+    ],
+    "answer": "O(V²)",
+    "hints": [
+      "V x V 2차원 배열입니다."
+    ],
+    "explanation": "인접 행렬은 V² 크기가 필요합니다."
+  },
+  {
+    "id": "ch3-2-p03",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-2] 깊이 우선 탐색(DFS)의 핵심 보조 자료 구조는?",
+    "options": [
+      "스택(또는 재귀)",
+      "배열",
+      "해시",
+      "큐",
+      "원형 큐"
+    ],
+    "answer": "스택(또는 재귀)",
+    "hints": [
+      "LIFO 특성입니다."
+    ],
+    "explanation": "DFS는 깊게 내려갔다 되돌아옵니다."
+  },
+  {
+    "id": "ch3-2-p04",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-2] 정점 n개인 트리의 간선 개수는 항상 몇 개인가?",
+    "options": [
+      "n²",
+      "2n",
+      "n + 1",
+      "n",
+      "n - 1"
+    ],
+    "answer": "n - 1",
+    "hints": [
+      "루트 제외 모든 노드가 부모 간선 1개를 가집니다."
+    ],
+    "explanation": "트리의 간선 수는 n-1개입니다."
+  },
+  {
+    "id": "ch3-2-p05",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-2] BFS 큐 탐색의 빈칸 (A)에 알맞은 코드는?",
+    "codeTemplate": "while q:\n    v = q.(A)()\n    for nxt in graph[v]:\n        ...",
+    "options": [
+      "clear",
+      "append",
+      "remove",
+      "pop",
+      "popleft"
+    ],
+    "answer": "popleft",
+    "hints": [
+      "FIFO로 꺼내야 합니다."
+    ],
+    "explanation": "BFS는 popleft()를 사용합니다."
+  },
+  {
+    "id": "ch3-2-p06",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-2] 이진트리 전위 순회의 빈칸 (A)는?",
+    "codeTemplate": "def pre(node):\n    if node is None: return\n    (A)\n    pre(tree[node][0])\n    pre(tree[node][1])",
+    "options": [
+      "return node",
+      "pass",
+      "print(node)",
+      "pre(node)",
+      "print(None)"
+    ],
+    "answer": "print(node)",
+    "hints": [
+      "전위는 루트를 먼저 방문합니다."
+    ],
+    "explanation": "방문 후 왼쪽·오른쪽으로 재귀합니다."
+  },
+  {
+    "id": "ch3-2-p07",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-2] 무방향 그래프 간선 (u, v) 추가 시 빈칸 (A)는?",
+    "codeTemplate": "graph.setdefault(u, []).append(v)\n(A)",
+    "options": [
+      "graph.pop(v)",
+      "graph[u] = v",
+      "pass",
+      "graph.setdefault(v, []).append(u)",
+      "del graph[u]"
+    ],
+    "answer": "graph.setdefault(v, []).append(u)",
+    "hints": [
+      "양방향으로 추가해야 합니다."
+    ],
+    "explanation": "무방향 그래프는 대칭입니다."
+  },
+  {
+    "id": "ch3-2-p08",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-2] 방문 여부 중복 방지를 위한 빈칸 (A) 조건은?",
+    "codeTemplate": "if nxt (A) visited:\n    visited.add(nxt)\n    q.append(nxt)",
+    "options": [
+      "not in",
+      "in",
+      "!=",
+      "==",
+      "is"
+    ],
+    "answer": "not in",
+    "hints": [
+      "아직 방문하지 않은 정점만 추가합니다."
+    ],
+    "explanation": "무한 순환을 막아 줍니다."
+  },
+  {
+    "id": "ch3-2-p09",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-2] 다음 코드의 출력 결과는?",
+    "codeTemplate": "g = {1: [2, 3], 2: [1], 3: [1]}\nprint(len(g[1]))",
+    "options": [
+      "오류",
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "answer": "2",
+    "hints": [
+      "정점 1의 인접 정점 개수(차수)입니다."
+    ],
+    "explanation": "[2, 3]이므로 2입니다."
+  },
+  {
+    "id": "ch3-2-p10",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-2] 다음 코드의 출력 결과는?",
+    "codeTemplate": "tree = [None, 'A', 'B', 'C']\nprint(tree[2], tree[3])",
+    "options": [
+      "오류",
+      "A C",
+      "A B",
+      "B C",
+      "C B"
+    ],
+    "answer": "B C",
+    "hints": [
+      "루트(1)의 왼쪽(2), 오른쪽(3) 자식입니다."
+    ],
+    "explanation": "B C가 출력됩니다."
+  },
+  {
+    "id": "ch3-2-p11",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-2] 다음 코드의 출력 결과는?",
+    "codeTemplate": "visited = {1, 2}\nvisited.add(2); visited.add(3)\nprint(len(visited))",
+    "options": [
+      "1",
+      "4",
+      "3",
+      "0",
+      "2"
+    ],
+    "answer": "3",
+    "hints": [
+      "집합은 중복을 허용하지 않습니다."
+    ],
+    "explanation": "{1, 2, 3}이므로 3입니다."
+  },
+  {
+    "id": "ch3-2-p12",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-2] 다음 코드의 출력 결과는?",
+    "codeTemplate": "edges = [(1, 2), (2, 3), (3, 4)]\nprint(len(edges))",
+    "options": [
+      "2",
+      "5",
+      "3",
+      "6",
+      "4"
+    ],
+    "answer": "3",
+    "hints": [
+      "간선의 개수입니다."
+    ],
+    "explanation": "정점 4개인 트리의 간선은 3개입니다."
+  },
+  {
+    "id": "ch3-2-p13",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "[ch3-2] 간선 리스트 `edges`를 무방향 인접 리스트 딕셔너리(오름차순)로 변환하는 `solve(edges)` 함수를 작성하세요.",
+    "starterCode": "def solve(edges):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[(1, 2), (1, 3)]",
+        "expectedOutput": "{1: [2, 3], 2: [1], 3: [1]}"
+      },
+      {
+        "input": "[('A', 'B')]",
+        "expectedOutput": "{'A': ['B'], 'B': ['A']}"
+      }
+    ],
+    "hints": [
+      "setdefault로 양방향 추가 후 정렬하세요."
+    ],
+    "explanation": "인접 리스트 생성 패턴입니다."
+  },
+  {
+    "id": "ch3-2-p14",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-2] 정점 수 `n`과 간선 리스트 `edges`(0-기반)로 무방향 인접 행렬을 반환하는 `solve(n, edges)` 함수를 작성하세요.",
+    "starterCode": "def solve(n, edges):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "(3, [(0, 1), (1, 2)])",
+        "expectedOutput": "[[0, 1, 0], [1, 0, 1], [0, 1, 0]]"
+      },
+      {
+        "input": "(2, [(0, 1)])",
+        "expectedOutput": "[[0, 1], [1, 0]]"
+      }
+    ],
+    "hints": [
+      "[[0]*n for _ in range(n)] 생성 후 m[u][v]=m[v][u]=1"
+    ],
+    "explanation": "인접 행렬 표현입니다."
+  },
+  {
+    "id": "ch3-2-p15",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-2] 인접 리스트 `graph`와 시작 정점 `start`에서 BFS 방문 순서 리스트를 반환하는 `solve(graph, start)` 함수를 작성하세요.",
+    "starterCode": "def solve(graph, start):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "({1:[2,3],2:[4],3:[],4:[]}, 1)",
+        "expectedOutput": "[1, 2, 3, 4]"
+      },
+      {
+        "input": "({1:[2],2:[3],3:[]}, 1)",
+        "expectedOutput": "[1, 2, 3]"
+      }
+    ],
+    "hints": [
+      "deque와 visited 집합을 사용하세요."
+    ],
+    "explanation": "표준 BFS 구현입니다."
+  },
+  {
+    "id": "ch3-2-p16",
+    "standardId": "ch3-2",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-2] 인접 리스트 `graph`와 시작 정점 `start`에서 DFS 방문 순서 리스트를 반환하는 `solve(graph, start)` 함수를 작성하세요.",
+    "starterCode": "def solve(graph, start):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "({1:[2,3],2:[4],3:[],4:[]}, 1)",
+        "expectedOutput": "[1, 2, 4, 3]"
+      },
+      {
+        "input": "({1:[2],2:[]}, 1)",
+        "expectedOutput": "[1, 2]"
+      }
+    ],
+    "hints": [
+      "재귀 또는 스택을 사용하세요."
+    ],
+    "explanation": "표준 DFS 구현입니다."
+  },
+  {
+    "id": "ch3-3-c01",
+    "standardId": "ch3-3",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[이진트리 구현 및 순회] 다음 중 비선형 자료 구조로 올바르게 묶인 것은?",
+    "options": [
+      "트리, 그래프",
+      "배열, 스택",
+      "스택, 큐",
+      "배열, 연결 리스트",
+      "큐, 연결 리스트"
+    ],
+    "answer": "트리, 그래프",
+    "hints": [],
+    "explanation": "전위(VLR), 중위(LVR), 후위(LRV) 순회를 구현합니다."
+  },
+  {
+    "id": "ch3-3-c02",
+    "standardId": "ch3-3",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[이진트리 구현 및 순회] 트리에서 부모가 없는 최상위 노드는?",
+    "options": [
+      "인접 정점",
+      "루트 노드",
+      "단말 노드",
+      "리프 노드",
+      "형제 노드"
+    ],
+    "answer": "루트 노드",
+    "hints": [],
+    "explanation": "루트 노드는 트리의 시작점입니다."
+  },
+  {
+    "id": "ch3-3-c03",
+    "standardId": "ch3-3",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[이진트리 구현 및 순회] 이진트리에서 각 노드가 가질 수 있는 최대 자식 수는?",
+    "options": [
+      "제한 없음",
+      "3개",
+      "2개",
+      "4개",
+      "1개"
+    ],
+    "answer": "2개",
+    "hints": [],
+    "explanation": "이진(Binary)트리는 자식이 최대 2개입니다."
+  },
+  {
+    "id": "ch3-3-c04",
+    "standardId": "ch3-3",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[이진트리 구현 및 순회] 가중치 없는 그래프에서 최단 거리를 구할 때 적합한 탐색은?",
+    "options": [
+      "선택 정렬",
+      "버블 정렬",
+      "BFS",
+      "DFS",
+      "후위 순회"
+    ],
+    "answer": "BFS",
+    "hints": [],
+    "explanation": "BFS는 큐를 이용해 거리순으로 방문합니다."
+  },
+  {
+    "id": "ch3-3-p01",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-3] 이진트리 중위 순회(Inorder)의 방문 순서는?",
+    "options": [
+      "왼쪽→오른쪽→루트",
+      "루트→왼쪽→오른쪽",
+      "오른쪽→왼쪽→루트",
+      "왼쪽→루트→오른쪽",
+      "오른쪽→루트→왼쪽"
+    ],
+    "answer": "왼쪽→루트→오른쪽",
+    "hints": [
+      "중위=루트가 중간"
+    ],
+    "explanation": "L-V-R 순서입니다."
+  },
+  {
+    "id": "ch3-3-p02",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-3] 정점이 V개일 때 인접 행렬이 차지하는 공간 복잡도는?",
+    "options": [
+      "O(log V)",
+      "O(V³)",
+      "O(V²)",
+      "O(V)",
+      "O(1)"
+    ],
+    "answer": "O(V²)",
+    "hints": [
+      "V x V 2차원 배열입니다."
+    ],
+    "explanation": "인접 행렬은 V² 크기가 필요합니다."
+  },
+  {
+    "id": "ch3-3-p03",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-3] 깊이 우선 탐색(DFS)의 핵심 보조 자료 구조는?",
+    "options": [
+      "해시",
+      "원형 큐",
+      "큐",
+      "배열",
+      "스택(또는 재귀)"
+    ],
+    "answer": "스택(또는 재귀)",
+    "hints": [
+      "LIFO 특성입니다."
+    ],
+    "explanation": "DFS는 깊게 내려갔다 되돌아옵니다."
+  },
+  {
+    "id": "ch3-3-p04",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-3] 정점 n개인 트리의 간선 개수는 항상 몇 개인가?",
+    "options": [
+      "n - 1",
+      "n²",
+      "n",
+      "2n",
+      "n + 1"
+    ],
+    "answer": "n - 1",
+    "hints": [
+      "루트 제외 모든 노드가 부모 간선 1개를 가집니다."
+    ],
+    "explanation": "트리의 간선 수는 n-1개입니다."
+  },
+  {
+    "id": "ch3-3-p05",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-3] BFS 큐 탐색의 빈칸 (A)에 알맞은 코드는?",
+    "codeTemplate": "while q:\n    v = q.(A)()\n    for nxt in graph[v]:\n        ...",
+    "options": [
+      "clear",
+      "pop",
+      "append",
+      "popleft",
+      "remove"
+    ],
+    "answer": "popleft",
+    "hints": [
+      "FIFO로 꺼내야 합니다."
+    ],
+    "explanation": "BFS는 popleft()를 사용합니다."
+  },
+  {
+    "id": "ch3-3-p06",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-3] 이진트리 전위 순회의 빈칸 (A)는?",
+    "codeTemplate": "def pre(node):\n    if node is None: return\n    (A)\n    pre(tree[node][0])\n    pre(tree[node][1])",
+    "options": [
+      "return node",
+      "print(None)",
+      "pre(node)",
+      "pass",
+      "print(node)"
+    ],
+    "answer": "print(node)",
+    "hints": [
+      "전위는 루트를 먼저 방문합니다."
+    ],
+    "explanation": "방문 후 왼쪽·오른쪽으로 재귀합니다."
+  },
+  {
+    "id": "ch3-3-p07",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-3] 무방향 그래프 간선 (u, v) 추가 시 빈칸 (A)는?",
+    "codeTemplate": "graph.setdefault(u, []).append(v)\n(A)",
+    "options": [
+      "pass",
+      "graph.setdefault(v, []).append(u)",
+      "graph[u] = v",
+      "del graph[u]",
+      "graph.pop(v)"
+    ],
+    "answer": "graph.setdefault(v, []).append(u)",
+    "hints": [
+      "양방향으로 추가해야 합니다."
+    ],
+    "explanation": "무방향 그래프는 대칭입니다."
+  },
+  {
+    "id": "ch3-3-p08",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-3] 방문 여부 중복 방지를 위한 빈칸 (A) 조건은?",
+    "codeTemplate": "if nxt (A) visited:\n    visited.add(nxt)\n    q.append(nxt)",
+    "options": [
+      "!=",
+      "in",
+      "not in",
+      "==",
+      "is"
+    ],
+    "answer": "not in",
+    "hints": [
+      "아직 방문하지 않은 정점만 추가합니다."
+    ],
+    "explanation": "무한 순환을 막아 줍니다."
+  },
+  {
+    "id": "ch3-3-p09",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-3] 다음 코드의 출력 결과는?",
+    "codeTemplate": "g = {1: [2, 3], 2: [1], 3: [1]}\nprint(len(g[1]))",
+    "options": [
+      "오류",
+      "3",
+      "2",
+      "0",
+      "1"
+    ],
+    "answer": "2",
+    "hints": [
+      "정점 1의 인접 정점 개수(차수)입니다."
+    ],
+    "explanation": "[2, 3]이므로 2입니다."
+  },
+  {
+    "id": "ch3-3-p10",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-3] 다음 코드의 출력 결과는?",
+    "codeTemplate": "tree = [None, 'A', 'B', 'C']\nprint(tree[2], tree[3])",
+    "options": [
+      "C B",
+      "오류",
+      "B C",
+      "A C",
+      "A B"
+    ],
+    "answer": "B C",
+    "hints": [
+      "루트(1)의 왼쪽(2), 오른쪽(3) 자식입니다."
+    ],
+    "explanation": "B C가 출력됩니다."
+  },
+  {
+    "id": "ch3-3-p11",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-3] 다음 코드의 출력 결과는?",
+    "codeTemplate": "visited = {1, 2}\nvisited.add(2); visited.add(3)\nprint(len(visited))",
+    "options": [
+      "0",
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": "3",
+    "hints": [
+      "집합은 중복을 허용하지 않습니다."
+    ],
+    "explanation": "{1, 2, 3}이므로 3입니다."
+  },
+  {
+    "id": "ch3-3-p12",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-3] 다음 코드의 출력 결과는?",
+    "codeTemplate": "edges = [(1, 2), (2, 3), (3, 4)]\nprint(len(edges))",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "6",
+      "4"
+    ],
+    "answer": "3",
+    "hints": [
+      "간선의 개수입니다."
+    ],
+    "explanation": "정점 4개인 트리의 간선은 3개입니다."
+  },
+  {
+    "id": "ch3-3-p13",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "[ch3-3] 간선 리스트 `edges`를 무방향 인접 리스트 딕셔너리(오름차순)로 변환하는 `solve(edges)` 함수를 작성하세요.",
+    "starterCode": "def solve(edges):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[(1, 2), (1, 3)]",
+        "expectedOutput": "{1: [2, 3], 2: [1], 3: [1]}"
+      },
+      {
+        "input": "[('A', 'B')]",
+        "expectedOutput": "{'A': ['B'], 'B': ['A']}"
+      }
+    ],
+    "hints": [
+      "setdefault로 양방향 추가 후 정렬하세요."
+    ],
+    "explanation": "인접 리스트 생성 패턴입니다."
+  },
+  {
+    "id": "ch3-3-p14",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-3] 정점 수 `n`과 간선 리스트 `edges`(0-기반)로 무방향 인접 행렬을 반환하는 `solve(n, edges)` 함수를 작성하세요.",
+    "starterCode": "def solve(n, edges):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "(3, [(0, 1), (1, 2)])",
+        "expectedOutput": "[[0, 1, 0], [1, 0, 1], [0, 1, 0]]"
+      },
+      {
+        "input": "(2, [(0, 1)])",
+        "expectedOutput": "[[0, 1], [1, 0]]"
+      }
+    ],
+    "hints": [
+      "[[0]*n for _ in range(n)] 생성 후 m[u][v]=m[v][u]=1"
+    ],
+    "explanation": "인접 행렬 표현입니다."
+  },
+  {
+    "id": "ch3-3-p15",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-3] 인접 리스트 `graph`와 시작 정점 `start`에서 BFS 방문 순서 리스트를 반환하는 `solve(graph, start)` 함수를 작성하세요.",
+    "starterCode": "def solve(graph, start):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "({1:[2,3],2:[4],3:[],4:[]}, 1)",
+        "expectedOutput": "[1, 2, 3, 4]"
+      },
+      {
+        "input": "({1:[2],2:[3],3:[]}, 1)",
+        "expectedOutput": "[1, 2, 3]"
+      }
+    ],
+    "hints": [
+      "deque와 visited 집합을 사용하세요."
+    ],
+    "explanation": "표준 BFS 구현입니다."
+  },
+  {
+    "id": "ch3-3-p16",
+    "standardId": "ch3-3",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-3] 인접 리스트 `graph`와 시작 정점 `start`에서 DFS 방문 순서 리스트를 반환하는 `solve(graph, start)` 함수를 작성하세요.",
+    "starterCode": "def solve(graph, start):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "({1:[2,3],2:[4],3:[],4:[]}, 1)",
+        "expectedOutput": "[1, 2, 4, 3]"
+      },
+      {
+        "input": "({1:[2],2:[]}, 1)",
+        "expectedOutput": "[1, 2]"
+      }
+    ],
+    "hints": [
+      "재귀 또는 스택을 사용하세요."
+    ],
+    "explanation": "표준 DFS 구현입니다."
+  },
+  {
+    "id": "ch3-4-c01",
+    "standardId": "ch3-4",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[그래프 개념과 종류] 다음 중 비선형 자료 구조로 올바르게 묶인 것은?",
+    "options": [
+      "큐, 연결 리스트",
+      "배열, 연결 리스트",
+      "트리, 그래프",
+      "스택, 큐",
+      "배열, 스택"
+    ],
+    "answer": "트리, 그래프",
+    "hints": [],
+    "explanation": "방향/무방향, 가중치, 완전 그래프의 개념을 학습합니다."
+  },
+  {
+    "id": "ch3-4-c02",
+    "standardId": "ch3-4",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[그래프 개념과 종류] 트리에서 부모가 없는 최상위 노드는?",
+    "options": [
+      "형제 노드",
+      "인접 정점",
+      "단말 노드",
+      "리프 노드",
+      "루트 노드"
+    ],
+    "answer": "루트 노드",
+    "hints": [],
+    "explanation": "루트 노드는 트리의 시작점입니다."
+  },
+  {
+    "id": "ch3-4-c03",
+    "standardId": "ch3-4",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[그래프 개념과 종류] 이진트리에서 각 노드가 가질 수 있는 최대 자식 수는?",
+    "options": [
+      "3개",
+      "2개",
+      "1개",
+      "제한 없음",
+      "4개"
+    ],
+    "answer": "2개",
+    "hints": [],
+    "explanation": "이진(Binary)트리는 자식이 최대 2개입니다."
+  },
+  {
+    "id": "ch3-4-c04",
+    "standardId": "ch3-4",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[그래프 개념과 종류] 가중치 없는 그래프에서 최단 거리를 구할 때 적합한 탐색은?",
+    "options": [
+      "DFS",
+      "선택 정렬",
+      "BFS",
+      "후위 순회",
+      "버블 정렬"
+    ],
+    "answer": "BFS",
+    "hints": [],
+    "explanation": "BFS는 큐를 이용해 거리순으로 방문합니다."
+  },
+  {
+    "id": "ch3-4-p01",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-4] 이진트리 중위 순회(Inorder)의 방문 순서는?",
+    "options": [
+      "오른쪽→루트→왼쪽",
+      "왼쪽→루트→오른쪽",
+      "오른쪽→왼쪽→루트",
+      "왼쪽→오른쪽→루트",
+      "루트→왼쪽→오른쪽"
+    ],
+    "answer": "왼쪽→루트→오른쪽",
+    "hints": [
+      "중위=루트가 중간"
+    ],
+    "explanation": "L-V-R 순서입니다."
+  },
+  {
+    "id": "ch3-4-p02",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-4] 정점이 V개일 때 인접 행렬이 차지하는 공간 복잡도는?",
+    "options": [
+      "O(1)",
+      "O(V³)",
+      "O(V)",
+      "O(log V)",
+      "O(V²)"
+    ],
+    "answer": "O(V²)",
+    "hints": [
+      "V x V 2차원 배열입니다."
+    ],
+    "explanation": "인접 행렬은 V² 크기가 필요합니다."
+  },
+  {
+    "id": "ch3-4-p03",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-4] 깊이 우선 탐색(DFS)의 핵심 보조 자료 구조는?",
+    "options": [
+      "스택(또는 재귀)",
+      "큐",
+      "원형 큐",
+      "해시",
+      "배열"
+    ],
+    "answer": "스택(또는 재귀)",
+    "hints": [
+      "LIFO 특성입니다."
+    ],
+    "explanation": "DFS는 깊게 내려갔다 되돌아옵니다."
+  },
+  {
+    "id": "ch3-4-p04",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-4] 정점 n개인 트리의 간선 개수는 항상 몇 개인가?",
+    "options": [
+      "n + 1",
+      "2n",
+      "n - 1",
+      "n²",
+      "n"
+    ],
+    "answer": "n - 1",
+    "hints": [
+      "루트 제외 모든 노드가 부모 간선 1개를 가집니다."
+    ],
+    "explanation": "트리의 간선 수는 n-1개입니다."
+  },
+  {
+    "id": "ch3-4-p05",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-4] BFS 큐 탐색의 빈칸 (A)에 알맞은 코드는?",
+    "codeTemplate": "while q:\n    v = q.(A)()\n    for nxt in graph[v]:\n        ...",
+    "options": [
+      "popleft",
+      "clear",
+      "append",
+      "pop",
+      "remove"
+    ],
+    "answer": "popleft",
+    "hints": [
+      "FIFO로 꺼내야 합니다."
+    ],
+    "explanation": "BFS는 popleft()를 사용합니다."
+  },
+  {
+    "id": "ch3-4-p06",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-4] 이진트리 전위 순회의 빈칸 (A)는?",
+    "codeTemplate": "def pre(node):\n    if node is None: return\n    (A)\n    pre(tree[node][0])\n    pre(tree[node][1])",
+    "options": [
+      "print(None)",
+      "pre(node)",
+      "return node",
+      "print(node)",
+      "pass"
+    ],
+    "answer": "print(node)",
+    "hints": [
+      "전위는 루트를 먼저 방문합니다."
+    ],
+    "explanation": "방문 후 왼쪽·오른쪽으로 재귀합니다."
+  },
+  {
+    "id": "ch3-4-p07",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-4] 무방향 그래프 간선 (u, v) 추가 시 빈칸 (A)는?",
+    "codeTemplate": "graph.setdefault(u, []).append(v)\n(A)",
+    "options": [
+      "pass",
+      "del graph[u]",
+      "graph[u] = v",
+      "graph.setdefault(v, []).append(u)",
+      "graph.pop(v)"
+    ],
+    "answer": "graph.setdefault(v, []).append(u)",
+    "hints": [
+      "양방향으로 추가해야 합니다."
+    ],
+    "explanation": "무방향 그래프는 대칭입니다."
+  },
+  {
+    "id": "ch3-4-p08",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-4] 방문 여부 중복 방지를 위한 빈칸 (A) 조건은?",
+    "codeTemplate": "if nxt (A) visited:\n    visited.add(nxt)\n    q.append(nxt)",
+    "options": [
+      "in",
+      "is",
+      "not in",
+      "==",
+      "!="
+    ],
+    "answer": "not in",
+    "hints": [
+      "아직 방문하지 않은 정점만 추가합니다."
+    ],
+    "explanation": "무한 순환을 막아 줍니다."
+  },
+  {
+    "id": "ch3-4-p09",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-4] 다음 코드의 출력 결과는?",
+    "codeTemplate": "g = {1: [2, 3], 2: [1], 3: [1]}\nprint(len(g[1]))",
+    "options": [
+      "오류",
+      "3",
+      "2",
+      "0",
+      "1"
+    ],
+    "answer": "2",
+    "hints": [
+      "정점 1의 인접 정점 개수(차수)입니다."
+    ],
+    "explanation": "[2, 3]이므로 2입니다."
+  },
+  {
+    "id": "ch3-4-p10",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-4] 다음 코드의 출력 결과는?",
+    "codeTemplate": "tree = [None, 'A', 'B', 'C']\nprint(tree[2], tree[3])",
+    "options": [
+      "A C",
+      "오류",
+      "A B",
+      "B C",
+      "C B"
+    ],
+    "answer": "B C",
+    "hints": [
+      "루트(1)의 왼쪽(2), 오른쪽(3) 자식입니다."
+    ],
+    "explanation": "B C가 출력됩니다."
+  },
+  {
+    "id": "ch3-4-p11",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-4] 다음 코드의 출력 결과는?",
+    "codeTemplate": "visited = {1, 2}\nvisited.add(2); visited.add(3)\nprint(len(visited))",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "2",
+      "0"
+    ],
+    "answer": "3",
+    "hints": [
+      "집합은 중복을 허용하지 않습니다."
+    ],
+    "explanation": "{1, 2, 3}이므로 3입니다."
+  },
+  {
+    "id": "ch3-4-p12",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-4] 다음 코드의 출력 결과는?",
+    "codeTemplate": "edges = [(1, 2), (2, 3), (3, 4)]\nprint(len(edges))",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "6",
+      "4"
+    ],
+    "answer": "3",
+    "hints": [
+      "간선의 개수입니다."
+    ],
+    "explanation": "정점 4개인 트리의 간선은 3개입니다."
+  },
+  {
+    "id": "ch3-4-p13",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "[ch3-4] 간선 리스트 `edges`를 무방향 인접 리스트 딕셔너리(오름차순)로 변환하는 `solve(edges)` 함수를 작성하세요.",
+    "starterCode": "def solve(edges):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[(1, 2), (1, 3)]",
+        "expectedOutput": "{1: [2, 3], 2: [1], 3: [1]}"
+      },
+      {
+        "input": "[('A', 'B')]",
+        "expectedOutput": "{'A': ['B'], 'B': ['A']}"
+      }
+    ],
+    "hints": [
+      "setdefault로 양방향 추가 후 정렬하세요."
+    ],
+    "explanation": "인접 리스트 생성 패턴입니다."
+  },
+  {
+    "id": "ch3-4-p14",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-4] 정점 수 `n`과 간선 리스트 `edges`(0-기반)로 무방향 인접 행렬을 반환하는 `solve(n, edges)` 함수를 작성하세요.",
+    "starterCode": "def solve(n, edges):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "(3, [(0, 1), (1, 2)])",
+        "expectedOutput": "[[0, 1, 0], [1, 0, 1], [0, 1, 0]]"
+      },
+      {
+        "input": "(2, [(0, 1)])",
+        "expectedOutput": "[[0, 1], [1, 0]]"
+      }
+    ],
+    "hints": [
+      "[[0]*n for _ in range(n)] 생성 후 m[u][v]=m[v][u]=1"
+    ],
+    "explanation": "인접 행렬 표현입니다."
+  },
+  {
+    "id": "ch3-4-p15",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-4] 인접 리스트 `graph`와 시작 정점 `start`에서 BFS 방문 순서 리스트를 반환하는 `solve(graph, start)` 함수를 작성하세요.",
+    "starterCode": "def solve(graph, start):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "({1:[2,3],2:[4],3:[],4:[]}, 1)",
+        "expectedOutput": "[1, 2, 3, 4]"
+      },
+      {
+        "input": "({1:[2],2:[3],3:[]}, 1)",
+        "expectedOutput": "[1, 2, 3]"
+      }
+    ],
+    "hints": [
+      "deque와 visited 집합을 사용하세요."
+    ],
+    "explanation": "표준 BFS 구현입니다."
+  },
+  {
+    "id": "ch3-4-p16",
+    "standardId": "ch3-4",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-4] 인접 리스트 `graph`와 시작 정점 `start`에서 DFS 방문 순서 리스트를 반환하는 `solve(graph, start)` 함수를 작성하세요.",
+    "starterCode": "def solve(graph, start):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "({1:[2,3],2:[4],3:[],4:[]}, 1)",
+        "expectedOutput": "[1, 2, 4, 3]"
+      },
+      {
+        "input": "({1:[2],2:[]}, 1)",
+        "expectedOutput": "[1, 2]"
+      }
+    ],
+    "hints": [
+      "재귀 또는 스택을 사용하세요."
+    ],
+    "explanation": "표준 DFS 구현입니다."
+  },
+  {
+    "id": "ch3-5-c01",
+    "standardId": "ch3-5",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[인접 행렬과 인접 리스트] 다음 중 비선형 자료 구조로 올바르게 묶인 것은?",
+    "options": [
+      "배열, 스택",
+      "배열, 연결 리스트",
+      "트리, 그래프",
+      "큐, 연결 리스트",
+      "스택, 큐"
+    ],
+    "answer": "트리, 그래프",
+    "hints": [],
+    "explanation": "배열과 리스트(딕셔너리)로 그래프를 표현합니다."
+  },
+  {
+    "id": "ch3-5-c02",
+    "standardId": "ch3-5",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[인접 행렬과 인접 리스트] 트리에서 부모가 없는 최상위 노드는?",
+    "options": [
+      "단말 노드",
+      "루트 노드",
+      "인접 정점",
+      "형제 노드",
+      "리프 노드"
+    ],
+    "answer": "루트 노드",
+    "hints": [],
+    "explanation": "루트 노드는 트리의 시작점입니다."
+  },
+  {
+    "id": "ch3-5-c03",
+    "standardId": "ch3-5",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[인접 행렬과 인접 리스트] 이진트리에서 각 노드가 가질 수 있는 최대 자식 수는?",
+    "options": [
+      "제한 없음",
+      "1개",
+      "3개",
+      "4개",
+      "2개"
+    ],
+    "answer": "2개",
+    "hints": [],
+    "explanation": "이진(Binary)트리는 자식이 최대 2개입니다."
+  },
+  {
+    "id": "ch3-5-c04",
+    "standardId": "ch3-5",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[인접 행렬과 인접 리스트] 가중치 없는 그래프에서 최단 거리를 구할 때 적합한 탐색은?",
+    "options": [
+      "선택 정렬",
+      "DFS",
+      "BFS",
+      "후위 순회",
+      "버블 정렬"
+    ],
+    "answer": "BFS",
+    "hints": [],
+    "explanation": "BFS는 큐를 이용해 거리순으로 방문합니다."
+  },
+  {
+    "id": "ch3-5-p01",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-5] 이진트리 중위 순회(Inorder)의 방문 순서는?",
+    "options": [
+      "오른쪽→왼쪽→루트",
+      "루트→왼쪽→오른쪽",
+      "오른쪽→루트→왼쪽",
+      "왼쪽→오른쪽→루트",
+      "왼쪽→루트→오른쪽"
+    ],
+    "answer": "왼쪽→루트→오른쪽",
+    "hints": [
+      "중위=루트가 중간"
+    ],
+    "explanation": "L-V-R 순서입니다."
+  },
+  {
+    "id": "ch3-5-p02",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-5] 정점이 V개일 때 인접 행렬이 차지하는 공간 복잡도는?",
+    "options": [
+      "O(V³)",
+      "O(1)",
+      "O(V²)",
+      "O(V)",
+      "O(log V)"
+    ],
+    "answer": "O(V²)",
+    "hints": [
+      "V x V 2차원 배열입니다."
+    ],
+    "explanation": "인접 행렬은 V² 크기가 필요합니다."
+  },
+  {
+    "id": "ch3-5-p03",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-5] 깊이 우선 탐색(DFS)의 핵심 보조 자료 구조는?",
+    "options": [
+      "해시",
+      "배열",
+      "스택(또는 재귀)",
+      "큐",
+      "원형 큐"
+    ],
+    "answer": "스택(또는 재귀)",
+    "hints": [
+      "LIFO 특성입니다."
+    ],
+    "explanation": "DFS는 깊게 내려갔다 되돌아옵니다."
+  },
+  {
+    "id": "ch3-5-p04",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-5] 정점 n개인 트리의 간선 개수는 항상 몇 개인가?",
+    "options": [
+      "n - 1",
+      "n²",
+      "n",
+      "n + 1",
+      "2n"
+    ],
+    "answer": "n - 1",
+    "hints": [
+      "루트 제외 모든 노드가 부모 간선 1개를 가집니다."
+    ],
+    "explanation": "트리의 간선 수는 n-1개입니다."
+  },
+  {
+    "id": "ch3-5-p05",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-5] BFS 큐 탐색의 빈칸 (A)에 알맞은 코드는?",
+    "codeTemplate": "while q:\n    v = q.(A)()\n    for nxt in graph[v]:\n        ...",
+    "options": [
+      "popleft",
+      "append",
+      "pop",
+      "remove",
+      "clear"
+    ],
+    "answer": "popleft",
+    "hints": [
+      "FIFO로 꺼내야 합니다."
+    ],
+    "explanation": "BFS는 popleft()를 사용합니다."
+  },
+  {
+    "id": "ch3-5-p06",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-5] 이진트리 전위 순회의 빈칸 (A)는?",
+    "codeTemplate": "def pre(node):\n    if node is None: return\n    (A)\n    pre(tree[node][0])\n    pre(tree[node][1])",
+    "options": [
+      "print(None)",
+      "return node",
+      "pass",
+      "pre(node)",
+      "print(node)"
+    ],
+    "answer": "print(node)",
+    "hints": [
+      "전위는 루트를 먼저 방문합니다."
+    ],
+    "explanation": "방문 후 왼쪽·오른쪽으로 재귀합니다."
+  },
+  {
+    "id": "ch3-5-p07",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-5] 무방향 그래프 간선 (u, v) 추가 시 빈칸 (A)는?",
+    "codeTemplate": "graph.setdefault(u, []).append(v)\n(A)",
+    "options": [
+      "del graph[u]",
+      "graph[u] = v",
+      "graph.pop(v)",
+      "pass",
+      "graph.setdefault(v, []).append(u)"
+    ],
+    "answer": "graph.setdefault(v, []).append(u)",
+    "hints": [
+      "양방향으로 추가해야 합니다."
+    ],
+    "explanation": "무방향 그래프는 대칭입니다."
+  },
+  {
+    "id": "ch3-5-p08",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-5] 방문 여부 중복 방지를 위한 빈칸 (A) 조건은?",
+    "codeTemplate": "if nxt (A) visited:\n    visited.add(nxt)\n    q.append(nxt)",
+    "options": [
+      "is",
+      "in",
+      "not in",
+      "!=",
+      "=="
+    ],
+    "answer": "not in",
+    "hints": [
+      "아직 방문하지 않은 정점만 추가합니다."
+    ],
+    "explanation": "무한 순환을 막아 줍니다."
+  },
+  {
+    "id": "ch3-5-p09",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-5] 다음 코드의 출력 결과는?",
+    "codeTemplate": "g = {1: [2, 3], 2: [1], 3: [1]}\nprint(len(g[1]))",
+    "options": [
+      "2",
+      "오류",
+      "1",
+      "3",
+      "0"
+    ],
+    "answer": "2",
+    "hints": [
+      "정점 1의 인접 정점 개수(차수)입니다."
+    ],
+    "explanation": "[2, 3]이므로 2입니다."
+  },
+  {
+    "id": "ch3-5-p10",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-5] 다음 코드의 출력 결과는?",
+    "codeTemplate": "tree = [None, 'A', 'B', 'C']\nprint(tree[2], tree[3])",
+    "options": [
+      "C B",
+      "B C",
+      "A B",
+      "오류",
+      "A C"
+    ],
+    "answer": "B C",
+    "hints": [
+      "루트(1)의 왼쪽(2), 오른쪽(3) 자식입니다."
+    ],
+    "explanation": "B C가 출력됩니다."
+  },
+  {
+    "id": "ch3-5-p11",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-5] 다음 코드의 출력 결과는?",
+    "codeTemplate": "visited = {1, 2}\nvisited.add(2); visited.add(3)\nprint(len(visited))",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "4",
+      "2"
+    ],
+    "answer": "3",
+    "hints": [
+      "집합은 중복을 허용하지 않습니다."
+    ],
+    "explanation": "{1, 2, 3}이므로 3입니다."
+  },
+  {
+    "id": "ch3-5-p12",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-5] 다음 코드의 출력 결과는?",
+    "codeTemplate": "edges = [(1, 2), (2, 3), (3, 4)]\nprint(len(edges))",
+    "options": [
+      "5",
+      "2",
+      "4",
+      "3",
+      "6"
+    ],
+    "answer": "3",
+    "hints": [
+      "간선의 개수입니다."
+    ],
+    "explanation": "정점 4개인 트리의 간선은 3개입니다."
+  },
+  {
+    "id": "ch3-5-p13",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "[ch3-5] 간선 리스트 `edges`를 무방향 인접 리스트 딕셔너리(오름차순)로 변환하는 `solve(edges)` 함수를 작성하세요.",
+    "starterCode": "def solve(edges):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[(1, 2), (1, 3)]",
+        "expectedOutput": "{1: [2, 3], 2: [1], 3: [1]}"
+      },
+      {
+        "input": "[('A', 'B')]",
+        "expectedOutput": "{'A': ['B'], 'B': ['A']}"
+      }
+    ],
+    "hints": [
+      "setdefault로 양방향 추가 후 정렬하세요."
+    ],
+    "explanation": "인접 리스트 생성 패턴입니다."
+  },
+  {
+    "id": "ch3-5-p14",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-5] 정점 수 `n`과 간선 리스트 `edges`(0-기반)로 무방향 인접 행렬을 반환하는 `solve(n, edges)` 함수를 작성하세요.",
+    "starterCode": "def solve(n, edges):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "(3, [(0, 1), (1, 2)])",
+        "expectedOutput": "[[0, 1, 0], [1, 0, 1], [0, 1, 0]]"
+      },
+      {
+        "input": "(2, [(0, 1)])",
+        "expectedOutput": "[[0, 1], [1, 0]]"
+      }
+    ],
+    "hints": [
+      "[[0]*n for _ in range(n)] 생성 후 m[u][v]=m[v][u]=1"
+    ],
+    "explanation": "인접 행렬 표현입니다."
+  },
+  {
+    "id": "ch3-5-p15",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-5] 인접 리스트 `graph`와 시작 정점 `start`에서 BFS 방문 순서 리스트를 반환하는 `solve(graph, start)` 함수를 작성하세요.",
+    "starterCode": "def solve(graph, start):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "({1:[2,3],2:[4],3:[],4:[]}, 1)",
+        "expectedOutput": "[1, 2, 3, 4]"
+      },
+      {
+        "input": "({1:[2],2:[3],3:[]}, 1)",
+        "expectedOutput": "[1, 2, 3]"
+      }
+    ],
+    "hints": [
+      "deque와 visited 집합을 사용하세요."
+    ],
+    "explanation": "표준 BFS 구현입니다."
+  },
+  {
+    "id": "ch3-5-p16",
+    "standardId": "ch3-5",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-5] 인접 리스트 `graph`와 시작 정점 `start`에서 DFS 방문 순서 리스트를 반환하는 `solve(graph, start)` 함수를 작성하세요.",
+    "starterCode": "def solve(graph, start):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "({1:[2,3],2:[4],3:[],4:[]}, 1)",
+        "expectedOutput": "[1, 2, 4, 3]"
+      },
+      {
+        "input": "({1:[2],2:[]}, 1)",
+        "expectedOutput": "[1, 2]"
+      }
+    ],
+    "hints": [
+      "재귀 또는 스택을 사용하세요."
+    ],
+    "explanation": "표준 DFS 구현입니다."
+  },
+  {
+    "id": "ch3-6-c01",
+    "standardId": "ch3-6",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[DFS와 BFS 구현] 다음 중 비선형 자료 구조로 올바르게 묶인 것은?",
+    "options": [
+      "배열, 연결 리스트",
+      "스택, 큐",
+      "배열, 스택",
+      "트리, 그래프",
+      "큐, 연결 리스트"
+    ],
+    "answer": "트리, 그래프",
+    "hints": [],
+    "explanation": "스택/재귀 기반 DFS와 큐 기반 BFS를 구현합니다."
+  },
+  {
+    "id": "ch3-6-c02",
+    "standardId": "ch3-6",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[DFS와 BFS 구현] 트리에서 부모가 없는 최상위 노드는?",
+    "options": [
+      "인접 정점",
+      "루트 노드",
+      "형제 노드",
+      "단말 노드",
+      "리프 노드"
+    ],
+    "answer": "루트 노드",
+    "hints": [],
+    "explanation": "루트 노드는 트리의 시작점입니다."
+  },
+  {
+    "id": "ch3-6-c03",
+    "standardId": "ch3-6",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[DFS와 BFS 구현] 이진트리에서 각 노드가 가질 수 있는 최대 자식 수는?",
+    "options": [
+      "3개",
+      "제한 없음",
+      "1개",
+      "4개",
+      "2개"
+    ],
+    "answer": "2개",
+    "hints": [],
+    "explanation": "이진(Binary)트리는 자식이 최대 2개입니다."
+  },
+  {
+    "id": "ch3-6-c04",
+    "standardId": "ch3-6",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "[DFS와 BFS 구현] 가중치 없는 그래프에서 최단 거리를 구할 때 적합한 탐색은?",
+    "options": [
+      "후위 순회",
+      "선택 정렬",
+      "버블 정렬",
+      "DFS",
+      "BFS"
+    ],
+    "answer": "BFS",
+    "hints": [],
+    "explanation": "BFS는 큐를 이용해 거리순으로 방문합니다."
+  },
+  {
+    "id": "ch3-6-p01",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-6] 이진트리 중위 순회(Inorder)의 방문 순서는?",
+    "options": [
+      "오른쪽→왼쪽→루트",
+      "왼쪽→오른쪽→루트",
+      "루트→왼쪽→오른쪽",
+      "왼쪽→루트→오른쪽",
+      "오른쪽→루트→왼쪽"
+    ],
+    "answer": "왼쪽→루트→오른쪽",
+    "hints": [
+      "중위=루트가 중간"
+    ],
+    "explanation": "L-V-R 순서입니다."
+  },
+  {
+    "id": "ch3-6-p02",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-6] 정점이 V개일 때 인접 행렬이 차지하는 공간 복잡도는?",
+    "options": [
+      "O(log V)",
+      "O(V)",
+      "O(V³)",
+      "O(1)",
+      "O(V²)"
+    ],
+    "answer": "O(V²)",
+    "hints": [
+      "V x V 2차원 배열입니다."
+    ],
+    "explanation": "인접 행렬은 V² 크기가 필요합니다."
+  },
+  {
+    "id": "ch3-6-p03",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-6] 깊이 우선 탐색(DFS)의 핵심 보조 자료 구조는?",
+    "options": [
+      "배열",
+      "원형 큐",
+      "스택(또는 재귀)",
+      "큐",
+      "해시"
+    ],
+    "answer": "스택(또는 재귀)",
+    "hints": [
+      "LIFO 특성입니다."
+    ],
+    "explanation": "DFS는 깊게 내려갔다 되돌아옵니다."
+  },
+  {
+    "id": "ch3-6-p04",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-6] 정점 n개인 트리의 간선 개수는 항상 몇 개인가?",
+    "options": [
+      "n²",
+      "n - 1",
+      "n + 1",
+      "n",
+      "2n"
+    ],
+    "answer": "n - 1",
+    "hints": [
+      "루트 제외 모든 노드가 부모 간선 1개를 가집니다."
+    ],
+    "explanation": "트리의 간선 수는 n-1개입니다."
+  },
+  {
+    "id": "ch3-6-p05",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-6] BFS 큐 탐색의 빈칸 (A)에 알맞은 코드는?",
+    "codeTemplate": "while q:\n    v = q.(A)()\n    for nxt in graph[v]:\n        ...",
+    "options": [
+      "clear",
+      "pop",
+      "remove",
+      "popleft",
+      "append"
+    ],
+    "answer": "popleft",
+    "hints": [
+      "FIFO로 꺼내야 합니다."
+    ],
+    "explanation": "BFS는 popleft()를 사용합니다."
+  },
+  {
+    "id": "ch3-6-p06",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-6] 이진트리 전위 순회의 빈칸 (A)는?",
+    "codeTemplate": "def pre(node):\n    if node is None: return\n    (A)\n    pre(tree[node][0])\n    pre(tree[node][1])",
+    "options": [
+      "print(node)",
+      "pass",
+      "return node",
+      "pre(node)",
+      "print(None)"
+    ],
+    "answer": "print(node)",
+    "hints": [
+      "전위는 루트를 먼저 방문합니다."
+    ],
+    "explanation": "방문 후 왼쪽·오른쪽으로 재귀합니다."
+  },
+  {
+    "id": "ch3-6-p07",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-6] 무방향 그래프 간선 (u, v) 추가 시 빈칸 (A)는?",
+    "codeTemplate": "graph.setdefault(u, []).append(v)\n(A)",
+    "options": [
+      "del graph[u]",
+      "graph.setdefault(v, []).append(u)",
+      "graph[u] = v",
+      "pass",
+      "graph.pop(v)"
+    ],
+    "answer": "graph.setdefault(v, []).append(u)",
+    "hints": [
+      "양방향으로 추가해야 합니다."
+    ],
+    "explanation": "무방향 그래프는 대칭입니다."
+  },
+  {
+    "id": "ch3-6-p08",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-6] 방문 여부 중복 방지를 위한 빈칸 (A) 조건은?",
+    "codeTemplate": "if nxt (A) visited:\n    visited.add(nxt)\n    q.append(nxt)",
+    "options": [
+      "is",
+      "not in",
+      "!=",
+      "in",
+      "=="
+    ],
+    "answer": "not in",
+    "hints": [
+      "아직 방문하지 않은 정점만 추가합니다."
+    ],
+    "explanation": "무한 순환을 막아 줍니다."
+  },
+  {
+    "id": "ch3-6-p09",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-6] 다음 코드의 출력 결과는?",
+    "codeTemplate": "g = {1: [2, 3], 2: [1], 3: [1]}\nprint(len(g[1]))",
+    "options": [
+      "오류",
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "answer": "2",
+    "hints": [
+      "정점 1의 인접 정점 개수(차수)입니다."
+    ],
+    "explanation": "[2, 3]이므로 2입니다."
+  },
+  {
+    "id": "ch3-6-p10",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-6] 다음 코드의 출력 결과는?",
+    "codeTemplate": "tree = [None, 'A', 'B', 'C']\nprint(tree[2], tree[3])",
+    "options": [
+      "B C",
+      "A B",
+      "A C",
+      "오류",
+      "C B"
+    ],
+    "answer": "B C",
+    "hints": [
+      "루트(1)의 왼쪽(2), 오른쪽(3) 자식입니다."
+    ],
+    "explanation": "B C가 출력됩니다."
+  },
+  {
+    "id": "ch3-6-p11",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-6] 다음 코드의 출력 결과는?",
+    "codeTemplate": "visited = {1, 2}\nvisited.add(2); visited.add(3)\nprint(len(visited))",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "4",
+      "3"
+    ],
+    "answer": "3",
+    "hints": [
+      "집합은 중복을 허용하지 않습니다."
+    ],
+    "explanation": "{1, 2, 3}이므로 3입니다."
+  },
+  {
+    "id": "ch3-6-p12",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[ch3-6] 다음 코드의 출력 결과는?",
+    "codeTemplate": "edges = [(1, 2), (2, 3), (3, 4)]\nprint(len(edges))",
+    "options": [
+      "4",
+      "6",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": "3",
+    "hints": [
+      "간선의 개수입니다."
+    ],
+    "explanation": "정점 4개인 트리의 간선은 3개입니다."
+  },
+  {
+    "id": "ch3-6-p13",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "[ch3-6] 간선 리스트 `edges`를 무방향 인접 리스트 딕셔너리(오름차순)로 변환하는 `solve(edges)` 함수를 작성하세요.",
+    "starterCode": "def solve(edges):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[(1, 2), (1, 3)]",
+        "expectedOutput": "{1: [2, 3], 2: [1], 3: [1]}"
+      },
+      {
+        "input": "[('A', 'B')]",
+        "expectedOutput": "{'A': ['B'], 'B': ['A']}"
+      }
+    ],
+    "hints": [
+      "setdefault로 양방향 추가 후 정렬하세요."
+    ],
+    "explanation": "인접 리스트 생성 패턴입니다."
+  },
+  {
+    "id": "ch3-6-p14",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-6] 정점 수 `n`과 간선 리스트 `edges`(0-기반)로 무방향 인접 행렬을 반환하는 `solve(n, edges)` 함수를 작성하세요.",
+    "starterCode": "def solve(n, edges):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "(3, [(0, 1), (1, 2)])",
+        "expectedOutput": "[[0, 1, 0], [1, 0, 1], [0, 1, 0]]"
+      },
+      {
+        "input": "(2, [(0, 1)])",
+        "expectedOutput": "[[0, 1], [1, 0]]"
+      }
+    ],
+    "hints": [
+      "[[0]*n for _ in range(n)] 생성 후 m[u][v]=m[v][u]=1"
+    ],
+    "explanation": "인접 행렬 표현입니다."
+  },
+  {
+    "id": "ch3-6-p15",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-6] 인접 리스트 `graph`와 시작 정점 `start`에서 BFS 방문 순서 리스트를 반환하는 `solve(graph, start)` 함수를 작성하세요.",
+    "starterCode": "def solve(graph, start):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "({1:[2,3],2:[4],3:[],4:[]}, 1)",
+        "expectedOutput": "[1, 2, 3, 4]"
+      },
+      {
+        "input": "({1:[2],2:[3],3:[]}, 1)",
+        "expectedOutput": "[1, 2, 3]"
+      }
+    ],
+    "hints": [
+      "deque와 visited 집합을 사용하세요."
+    ],
+    "explanation": "표준 BFS 구현입니다."
+  },
+  {
+    "id": "ch3-6-p16",
+    "standardId": "ch3-6",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "[ch3-6] 인접 리스트 `graph`와 시작 정점 `start`에서 DFS 방문 순서 리스트를 반환하는 `solve(graph, start)` 함수를 작성하세요.",
+    "starterCode": "def solve(graph, start):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "({1:[2,3],2:[4],3:[],4:[]}, 1)",
+        "expectedOutput": "[1, 2, 4, 3]"
+      },
+      {
+        "input": "({1:[2],2:[]}, 1)",
+        "expectedOutput": "[1, 2]"
+      }
+    ],
+    "hints": [
+      "재귀 또는 스택을 사용하세요."
+    ],
+    "explanation": "표준 DFS 구현입니다."
+  },
+  {
+    "id": "ch3-sum01",
+    "standardId": "ch3-1",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 1] 성취기준 ch3-1 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "무관한 정렬 방법",
+      "잘못된 자료형 변환",
+      "비선형 구조 핵심 원리 적용 (1)",
+      "오류 처리 생략",
+      "무한 루프 구조"
+    ],
+    "answer": "비선형 구조 핵심 원리 적용 (1)",
+    "hints": [
+      "ch3-1의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "비선형 구조 단원의 핵심 원리(ch3-1)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch3-sum02",
+    "standardId": "ch3-2",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 2] 성취기준 ch3-2 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "무한 루프 구조",
+      "잘못된 자료형 변환",
+      "오류 처리 생략",
+      "비선형 구조 핵심 원리 적용 (2)",
+      "무관한 정렬 방법"
+    ],
+    "answer": "비선형 구조 핵심 원리 적용 (2)",
+    "hints": [
+      "ch3-2의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "비선형 구조 단원의 핵심 원리(ch3-2)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch3-sum03",
+    "standardId": "ch3-3",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 3] 성취기준 ch3-3 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "잘못된 자료형 변환",
+      "비선형 구조 핵심 원리 적용 (3)",
+      "오류 처리 생략",
+      "무한 루프 구조",
+      "무관한 정렬 방법"
+    ],
+    "answer": "비선형 구조 핵심 원리 적용 (3)",
+    "hints": [
+      "ch3-3의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "비선형 구조 단원의 핵심 원리(ch3-3)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch3-sum04",
+    "standardId": "ch3-4",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 4] 성취기준 ch3-4 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "무관한 정렬 방법",
+      "잘못된 자료형 변환",
+      "무한 루프 구조",
+      "비선형 구조 핵심 원리 적용 (4)",
+      "오류 처리 생략"
+    ],
+    "answer": "비선형 구조 핵심 원리 적용 (4)",
+    "hints": [
+      "ch3-4의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "비선형 구조 단원의 핵심 원리(ch3-4)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch3-sum05",
+    "standardId": "ch3-5",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 5] 성취기준 ch3-5 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "오류 처리 생략",
+      "무한 루프 구조",
+      "무관한 정렬 방법",
+      "비선형 구조 핵심 원리 적용 (5)",
+      "잘못된 자료형 변환"
+    ],
+    "answer": "비선형 구조 핵심 원리 적용 (5)",
+    "hints": [
+      "ch3-5의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "비선형 구조 단원의 핵심 원리(ch3-5)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch3-sum06",
+    "standardId": "ch3-6",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 6] 성취기준 ch3-6 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "무관한 정렬 방법",
+      "오류 처리 생략",
+      "잘못된 자료형 변환",
+      "비선형 구조 핵심 원리 적용 (6)",
+      "무한 루프 구조"
+    ],
+    "answer": "비선형 구조 핵심 원리 적용 (6)",
+    "hints": [
+      "ch3-6의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "비선형 구조 단원의 핵심 원리(ch3-6)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch3-sum07",
+    "standardId": "ch3-1",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 7] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [14, 10, 2, 11]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "2",
+      "19",
+      "37",
+      "16",
+      "14"
+    ],
+    "answer": "16",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 14 + 최솟값 2 = 16입니다."
+  },
+  {
+    "id": "ch3-sum08",
+    "standardId": "ch3-2",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 8] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [11, 11, 9, 10]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "9",
+      "41",
+      "23",
+      "20",
+      "11"
+    ],
+    "answer": "20",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 11 + 최솟값 9 = 20입니다."
+  },
+  {
+    "id": "ch3-sum09",
+    "standardId": "ch3-3",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 9] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [1, 9, 3, 12]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "25",
+      "13",
+      "16",
+      "12",
+      "1"
+    ],
+    "answer": "13",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 12 + 최솟값 1 = 13입니다."
+  },
+  {
+    "id": "ch3-sum10",
+    "standardId": "ch3-4",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 10] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [9, 13, 18, 9]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "30",
+      "9",
+      "27",
+      "18",
+      "49"
+    ],
+    "answer": "27",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 18 + 최솟값 9 = 27입니다."
+  },
+  {
+    "id": "ch3-sum11",
+    "standardId": "ch3-5",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 11] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [6, 4, 5, 4]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "19",
+      "10",
+      "6",
+      "13",
+      "4"
+    ],
+    "answer": "10",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 6 + 최솟값 4 = 10입니다."
+  },
+  {
+    "id": "ch3-sum12",
+    "standardId": "ch3-6",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 12] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [10, 3, 1, 13]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "14",
+      "1",
+      "13",
+      "27",
+      "17"
+    ],
+    "answer": "14",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 13 + 최솟값 1 = 14입니다."
+  },
+  {
+    "id": "ch3-sum13",
+    "standardId": "ch3-1",
+    "stage": "summary",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 13] 입력 리스트의 복사본을 오름차순으로 정렬해 반환하도록 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "def process(items):\n    return (A)(items)\nprint(process([3, 1, 2]))",
+    "options": [
+      "max",
+      "min",
+      "len",
+      "sum",
+      "sorted"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "원본을 유지하며 정렬된 새 리스트를 반환하는 내장 함수입니다."
+    ],
+    "explanation": "sorted()는 정렬된 새 리스트를 반환합니다."
+  },
+  {
+    "id": "ch3-sum14",
+    "standardId": "ch3-2",
+    "stage": "summary",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 14] 입력 리스트의 복사본을 오름차순으로 정렬해 반환하도록 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "def process(items):\n    return (A)(items)\nprint(process([3, 1, 2]))",
+    "options": [
+      "sum",
+      "max",
+      "sorted",
+      "len",
+      "min"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "원본을 유지하며 정렬된 새 리스트를 반환하는 내장 함수입니다."
+    ],
+    "explanation": "sorted()는 정렬된 새 리스트를 반환합니다."
+  },
+  {
+    "id": "ch3-sum15",
+    "standardId": "ch3-3",
+    "stage": "summary",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 15] 입력 리스트의 복사본을 오름차순으로 정렬해 반환하도록 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "def process(items):\n    return (A)(items)\nprint(process([3, 1, 2]))",
+    "options": [
+      "sorted",
+      "min",
+      "max",
+      "sum",
+      "len"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "원본을 유지하며 정렬된 새 리스트를 반환하는 내장 함수입니다."
+    ],
+    "explanation": "sorted()는 정렬된 새 리스트를 반환합니다."
+  },
+  {
+    "id": "ch3-sum16",
+    "standardId": "ch3-4",
+    "stage": "summary",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[비선형 구조 종합 16] 입력 리스트의 복사본을 오름차순으로 정렬해 반환하도록 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "def process(items):\n    return (A)(items)\nprint(process([3, 1, 2]))",
+    "options": [
+      "len",
+      "min",
+      "sum",
+      "max",
+      "sorted"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "원본을 유지하며 정렬된 새 리스트를 반환하는 내장 함수입니다."
+    ],
+    "explanation": "sorted()는 정렬된 새 리스트를 반환합니다."
+  },
+  {
+    "id": "ch3-sum17",
+    "standardId": "ch3-5",
+    "stage": "summary",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 20,
+    "question": "[비선형 구조 종합 프로젝트 1] 정수 리스트 `arr`을 받아 (최솟값, 최댓값) 튜플을 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[4, 1, 9, 2]",
+        "expectedOutput": "(1, 9)"
+      },
+      {
+        "input": "[-5, 0, 5]",
+        "expectedOutput": "(-5, 5)"
+      }
+    ],
+    "hints": [
+      "min(arr)와 max(arr)를 튜플로 묶어 반환하세요."
+    ],
+    "explanation": "데이터 요약의 기본인 (최솟값, 최댓값) 반환 과제입니다."
+  },
+  {
+    "id": "ch3-sum18",
+    "standardId": "ch3-6",
+    "stage": "summary",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 20,
+    "question": "[비선형 구조 종합 프로젝트 2] 정수 리스트 `arr`의 중복을 제거하고 오름차순 정렬된 리스트를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[5, 2, 5, 1, 2]",
+        "expectedOutput": "[1, 2, 5]"
+      },
+      {
+        "input": "[7, 7]",
+        "expectedOutput": "[7]"
+      }
+    ],
+    "hints": [
+      "set()과 sorted()를 조합하세요."
+    ],
+    "explanation": "중복 제거와 정렬을 결합한 종합 문제입니다."
+  },
+  {
+    "id": "ch3-sum19",
+    "standardId": "ch3-1",
+    "stage": "summary",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 20,
+    "question": "[비선형 구조 종합 프로젝트 3] 정수 리스트 `arr`에서 홀수만 골라 제곱한 리스트를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 3, 4, 5]",
+        "expectedOutput": "[1, 9, 25]"
+      },
+      {
+        "input": "[2, 4]",
+        "expectedOutput": "[]"
+      }
+    ],
+    "hints": [
+      "[x * x for x in arr if x % 2 == 1]"
+    ],
+    "explanation": "필터링과 매핑을 결합한 종합 문제입니다."
+  },
+  {
+    "id": "ch3-sum20",
+    "standardId": "ch3-2",
+    "stage": "summary",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 20,
+    "question": "[비선형 구조 종합 프로젝트 4] 문자열 `s`에서 가장 많이 등장한 문자의 개수를 반환하는 `solve(s)` 함수를 작성하세요.",
+    "starterCode": "def solve(s):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'mississippi'",
+        "expectedOutput": "4"
+      },
+      {
+        "input": "'abc'",
+        "expectedOutput": "1"
+      }
+    ],
+    "hints": [
+      "딕셔너리로 각 문자 빈도를 센 뒤 max(counts.values())를 반환하세요."
+    ],
+    "explanation": "빈도 집계와 최댓값 탐색을 결합한 종합 과제입니다."
+  }
+]

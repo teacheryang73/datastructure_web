@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ch2-c1",
+    "standardId": "ch2-1",
+    "title": "선형 구조의 개념과 종류",
+    "summary": "선형 구조는 자료를 순서대로 일렬로 나열하여 앞뒤 원소가 1:1 관계를 이루는 자료 구조입니다. 배열, 스택, 큐, 리스트(연결 리스트)가 대표적입니다.",
+    "keyPoints": [
+      "각 원소는 하나의 선행 원소와 하나의 후행 원소를 가집니다(양 끝 제외).",
+      "자료의 삽입·삭제 규칙에 따라 배열, 스택, 큐, 덱, 연결 리스트로 구분됩니다."
+    ],
+    "exampleTitle": "순차 자료 구조와 인덱스",
+    "exampleCode": "items = ['월', '화', '수', '목', '금']\nfor i, day in enumerate(items):\n    print(f'인덱스 {i}: {day}')"
+  },
+  {
+    "id": "ch2-c2",
+    "standardId": "ch2-2",
+    "title": "배열(파이썬 리스트)의 활용",
+    "summary": "배열은 연속된 메모리 공간에 자료를 저장하고 인덱스(0부터 시작)로 O(1) 시간에 직접 접근할 수 있는 자료 구조입니다. 파이썬에서는 리스트(list)로 손쉽게 활용합니다.",
+    "keyPoints": [
+      "인덱스 접근: arr[i] → 매우 빠름 O(1)",
+      "중간 삽입·삭제: 뒤쪽 원소를 이동해야 하므로 O(n)",
+      "슬라이싱과 리스트 컴프리헨션으로 간결하게 처리 가능"
+    ],
+    "exampleTitle": "리스트 인덱싱과 슬라이싱",
+    "exampleCode": "nums = [10, 20, 30, 40, 50]\nprint('첫 번째:', nums[0], '마지막:', nums[-1])\nprint('가운데 3개:', nums[1:4])\nnums.insert(2, 25)\nprint('삽입 후:', nums)"
+  },
+  {
+    "id": "ch2-c3",
+    "standardId": "ch2-3",
+    "title": "스택(Stack)의 개념과 LIFO 연산",
+    "summary": "스택은 한쪽 끝(top)에서만 삽입과 삭제가 일어나는 후입선출(LIFO: Last-In, First-Out) 자료 구조입니다.",
+    "keyPoints": [
+      "push: top에 원소 추가 / pop: top 원소 제거 및 반환 / peek: top 원소 확인",
+      "활용: 웹 뒤로 가기, 실행 취소(Undo), 함수 호출 스택, 괄호 짝 검사"
+    ],
+    "exampleTitle": "리스트로 스택 동작 체험",
+    "exampleCode": "stack = []\nfor x in [1, 2, 3]:\n    stack.append(x)\n    print('push:', x, '->', stack)\nwhile stack:\n    print('pop:', stack.pop(), '->', stack)"
+  },
+  {
+    "id": "ch2-c4",
+    "standardId": "ch2-4",
+    "title": "배열을 이용한 스택 클래스 정의 및 활용",
+    "summary": "파이썬 클래스와 리스트를 결합해 Stack 자료 구조를 직접 추상화하여 정의할 수 있습니다.",
+    "keyPoints": [
+      "self.items = []로 내부 저장소 구성",
+      "빈 스택에서 pop() 호출 시 언더플로 방지를 위해 None 반환 또는 예외 처리"
+    ],
+    "exampleTitle": "Stack 클래스 구현",
+    "exampleCode": "class Stack:\n    def __init__(self):\n        self.items = []\n    def push(self, item):\n        self.items.append(item)\n    def pop(self):\n        return self.items.pop() if self.items else None\n    def is_empty(self):\n        return len(self.items) == 0\n\ns = Stack()\ns.push('A'); s.push('B')\nprint(s.pop(), s.pop(), s.pop())"
+  },
+  {
+    "id": "ch2-c5",
+    "standardId": "ch2-5",
+    "title": "큐(Queue)의 개념과 선입선출(FIFO)",
+    "summary": "큐는 뒤(rear)에서 삽입하고 앞(front)에서 삭제하는 선입선출(FIFO: First-In, First-Out) 자료 구조입니다.",
+    "keyPoints": [
+      "enqueue: rear에 원소 추가 / dequeue: front에서 원소 제거",
+      "종류: 선형 큐, 원형 큐(공간 재활용), 우선순위 큐, 덱(Deque)",
+      "활용: 프린터 대기열, 고객 상담 대기, BFS 탐색"
+    ],
+    "exampleTitle": "collections.deque로 큐 구현하기",
+    "exampleCode": "from collections import deque\nq = deque()\nq.append('손님1')\nq.append('손님2')\nq.append('손님3')\nprint('입장 순서:', q.popleft())\nprint('남은 대기열:', list(q))"
+  },
+  {
+    "id": "ch2-c6",
+    "standardId": "ch2-6",
+    "title": "배열을 이용한 큐 정의 및 활용",
+    "summary": "리스트의 append()와 pop(0) 또는 deque의 popleft()를 이용해 큐를 정의할 수 있습니다.",
+    "keyPoints": [
+      "list.pop(0)은 앞 원소를 지운 뒤 나머지를 한 칸씩 당기므로 O(n)",
+      "deque.popleft()는 O(1)이므로 데이터가 많을 때 훨씬 효율적"
+    ],
+    "exampleTitle": "Queue 클래스 구현",
+    "exampleCode": "class Queue:\n    def __init__(self):\n        self.items = []\n    def enqueue(self, item):\n        self.items.append(item)\n    def dequeue(self):\n        return self.items.pop(0) if self.items else None\n\nq = Queue()\nq.enqueue(10); q.enqueue(20)\nprint(q.dequeue(), q.dequeue())"
+  },
+  {
+    "id": "ch2-c7",
+    "standardId": "ch2-7",
+    "title": "리스트의 개념과 종류",
+    "summary": "연결 리스트는 각 원소(노드)가 데이터와 다음 노드의 주소를 함께 저장하여 논리적 순서를 유지하는 동적 자료 구조입니다.",
+    "keyPoints": [
+      "단순 연결 리스트: 한 방향(next)으로만 연결",
+      "이중 연결 리스트: 양 방향(prev, next)으로 연결",
+      "원형 연결 리스트: 마지막 노드가 첫 노드를 가리킴"
+    ],
+    "exampleTitle": "노드 연결 구조 개념",
+    "exampleCode": "class Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\na = Node(10)\nb = Node(20)\na.next = b\nprint(a.data, '->', a.next.data)"
+  },
+  {
+    "id": "ch2-c8",
+    "standardId": "ch2-8",
+    "title": "단순 연결 리스트 정의 및 활용",
+    "summary": "head 포인터부터 next를 따라 순회하며 출력·검색·삽입·삭제 연산을 수행하는 단순 연결 리스트를 파이썬으로 구현합니다.",
+    "keyPoints": [
+      "맨 앞 삽입은 O(1)으로 배열보다 빠릅니다.",
+      "특정 위치 접근은 head부터 따라가야 하므로 O(n)입니다."
+    ],
+    "exampleTitle": "단순 연결 리스트 구현",
+    "exampleCode": "class Node:\n    def __init__(self, data, next_node=None):\n        self.data = data\n        self.next = next_node\n\nclass LinkedList:\n    def __init__(self):\n        self.head = None\n    def prepend(self, data):\n        self.head = Node(data, self.head)\n    def to_list(self):\n        res, cur = [], self.head\n        while cur:\n            res.append(cur.data)\n            cur = cur.next\n        return res\n\nll = LinkedList()\nll.prepend(3); ll.prepend(2); ll.prepend(1)\nprint(ll.to_list())"
+  }
+]

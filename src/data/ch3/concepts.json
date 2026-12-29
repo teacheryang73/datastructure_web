@@ -1,0 +1,77 @@
+[
+  {
+    "id": "ch3-c1",
+    "standardId": "ch3-1",
+    "title": "비선형 구조의 개념과 특징",
+    "summary": "비선형 구조는 자료가 일렬로 놓이지 않고 계층적(1:N) 또는 망형(N:M) 관계를 이루는 자료 구조입니다. 트리와 그래프가 대표적입니다.",
+    "keyPoints": [
+      "트리(Tree): 부모-자식 계층 구조, 사이클 없음",
+      "그래프(Graph): 정점과 간선으로 이루어진 네트워크 구조, 사이클 가능"
+    ],
+    "exampleTitle": "딕셔너리로 폴더 계층 구조 표현",
+    "exampleCode": "folders = {\n    'root': ['docs', 'images'],\n    'docs': ['notes.md', 'spec.md'],\n    'images': ['logo.png']\n}\nfor parent, children in folders.items():\n    print(parent, '->', children)"
+  },
+  {
+    "id": "ch3-c2",
+    "standardId": "ch3-2",
+    "title": "트리의 개념, 용어 및 종류",
+    "summary": "트리는 루트(root) 노드에서 시작해 간선으로 연결된 계층적 비선형 자료 구조입니다.",
+    "keyPoints": [
+      "루트 노드: 부모가 없는 최상위 노드 / 단말(리프) 노드: 자식이 없는 노드",
+      "차수(degree): 자식 노드의 수 / 깊이(depth): 루트에서 특정 노드까지의 거리",
+      "이진트리: 모든 노드의 최대 자식이 2개인 트리"
+    ],
+    "exampleTitle": "배열로 완전 이진트리 인덱스 계산",
+    "exampleCode": "tree = [None, 'A', 'B', 'C', 'D', 'E']\nfor i in range(1, len(tree)):\n    left = tree[2*i] if 2*i < len(tree) else None\n    right = tree[2*i+1] if 2*i+1 < len(tree) else None\n    print(f'{tree[i]} -> 왼쪽: {left}, 오른쪽: {right}')"
+  },
+  {
+    "id": "ch3-c3",
+    "standardId": "ch3-3",
+    "title": "이진트리 구현 및 순회(전위·중위·후위)",
+    "summary": "이진트리 순회는 모든 노드를 빠짐없이 한 번씩 방문하는 방법입니다. 루트(Root)를 언제 방문하느냐에 따라 전위(VLR), 중위(LVR), 후위(LRV)로 나뉩니다.",
+    "keyPoints": [
+      "전위 순회(Preorder): 루트 → 왼쪽 → 오른쪽",
+      "중위 순회(Inorder): 왼쪽 → 루트 → 오른쪽",
+      "후위 순회(Postorder): 왼쪽 → 오른쪽 → 루트"
+    ],
+    "exampleTitle": "파이썬 재귀로 이진트리 순회",
+    "exampleCode": "tree = {'A': ('B', 'C'), 'B': ('D', 'E'), 'C': (None, None), 'D': (None, None), 'E': (None, None)}\n\ndef preorder(node):\n    if node is None:\n        return\n    print(node, end=' ')\n    l, r = tree[node]\n    preorder(l)\n    preorder(r)\n\npreorder('A')"
+  },
+  {
+    "id": "ch3-c4",
+    "standardId": "ch3-4",
+    "title": "그래프의 개념과 종류",
+    "summary": "그래프 G=(V, E)는 정점(Vertex)의 집합 V와 간선(Edge)의 집합 E로 구성된 자료 구조입니다.",
+    "keyPoints": [
+      "무방향 그래프: 간선에 방향이 없음 (예: 친구 관계)",
+      "방향 그래프: 간선에 방향이 있음 (예: 일방통행 도로)",
+      "가중치 그래프: 간선에 비용·거리 값이 부여됨 (예: 내비게이션)"
+    ],
+    "exampleTitle": "무방향 그래프 간선 출력",
+    "exampleCode": "edges = [('A', 'B'), ('A', 'C'), ('B', 'D')]\nfor u, v in edges:\n    print(f'{u} -- {v}')"
+  },
+  {
+    "id": "ch3-c5",
+    "standardId": "ch3-5",
+    "title": "인접 행렬과 인접 리스트로 그래프 구현",
+    "summary": "그래프는 2차원 배열(인접 행렬) 또는 각 정점에 연결된 정점을 저장하는 리스트/딕셔너리(인접 리스트)로 구현합니다.",
+    "keyPoints": [
+      "인접 행렬: 두 정점의 연결 여부를 O(1)에 확인, 메모리 O(V²)",
+      "인접 리스트: 간선이 적은 희소 그래프에서 메모리 효율적 O(V + E)"
+    ],
+    "exampleTitle": "인접 리스트로 그래프 표현",
+    "exampleCode": "graph = {\n    'A': ['B', 'C'],\n    'B': ['A', 'D'],\n    'C': ['A'],\n    'D': ['B']\n}\nfor node, neighbors in graph.items():\n    print(node, '->', neighbors)"
+  },
+  {
+    "id": "ch3-c6",
+    "standardId": "ch3-6",
+    "title": "깊이 우선 탐색(DFS)과 너비 우선 탐색(BFS)",
+    "summary": "DFS는 스택(또는 재귀)을 이용해 한 방향으로 깊게 탐색하고, BFS는 큐(deque)를 이용해 가까운 정점부터 넓게 탐색합니다.",
+    "keyPoints": [
+      "DFS: 스택/재귀 사용, 경로 탐색·백트래킹에 유리",
+      "BFS: 큐(deque) 사용, 가중치 없는 그래프의 최단 경로 탐색에 유리"
+    ],
+    "exampleTitle": "파이썬으로 BFS 구현",
+    "exampleCode": "from collections import deque\ngraph = {1: [2, 3], 2: [4], 3: [4], 4: []}\nvisited = {1}\nq = deque([1])\norder = []\nwhile q:\n    v = q.popleft()\n    order.append(v)\n    for nxt in graph[v]:\n        if nxt not in visited:\n            visited.add(nxt)\n            q.append(nxt)\nprint('BFS 방문 순서:', order)"
+  }
+]

@@ -1,0 +1,3084 @@
+[
+  {
+    "id": "ch1-1-c01",
+    "standardId": "ch1-1",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "자료(Data)를 가공하여 얻은 '정보(Information)'에 해당하는 것은?",
+    "options": [
+      "이번 주 평균 기온은 지난주보다 3도 높다",
+      "온도계에서 측정한 24, 26, 22라는 숫자",
+      "바코드 스캐너가 읽은 상품 번호",
+      "엑셀 셀에 입력된 개별 점수 숫자",
+      "출석부에 적힌 학번 목록"
+    ],
+    "answer": "이번 주 평균 기온은 지난주보다 3도 높다",
+    "hints": [],
+    "explanation": "원시 자료를 비교·계산·분석하여 의미 있는 형태로 만든 것이 정보입니다."
+  },
+  {
+    "id": "ch1-1-c02",
+    "standardId": "ch1-1",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "다음 중 의사결정에 활용할 수 있는 '정보'로 가장 적절한 것은?",
+    "options": [
+      "출석부에 적힌 학번 목록",
+      "타이머가 측정한 초 단위 숫자",
+      "CCTV에 저장된 원본 프레임 신호",
+      "매장에 쌓인 영수증의 금액 목록",
+      "이번 달 주말 매출이 평일보다 40% 높았다"
+    ],
+    "answer": "이번 달 주말 매출이 평일보다 40% 높았다",
+    "hints": [],
+    "explanation": "원시 자료를 비교·계산·분석하여 의미 있는 형태로 만든 것이 정보입니다."
+  },
+  {
+    "id": "ch1-1-c03",
+    "standardId": "ch1-1",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "원시 자료를 분석해 의미 있게 가공한 '정보'는?",
+    "options": [
+      "학생 30명의 개별 키 측정값",
+      "우리 반 평균 키는 171.2cm로 작년보다 1.5cm 컸다",
+      "바코드 스캐너가 읽은 상품 번호",
+      "타이머가 측정한 초 단위 숫자",
+      "CCTV에 저장된 원본 프레임 신호"
+    ],
+    "answer": "우리 반 평균 키는 171.2cm로 작년보다 1.5cm 컸다",
+    "hints": [],
+    "explanation": "원시 자료를 비교·계산·분석하여 의미 있는 형태로 만든 것이 정보입니다."
+  },
+  {
+    "id": "ch1-1-c04",
+    "standardId": "ch1-1",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "다음 중 단순한 '자료'가 아닌 '정보'에 해당하는 것은?",
+    "options": [
+      "CCTV에 저장된 원본 프레임 신호",
+      "타이머가 측정한 초 단위 숫자",
+      "바코드 스캐너가 읽은 상품 번호",
+      "센서에 기록된 초당 소음 수치",
+      "오후 3시 교실의 소음 수준이 기준치를 초과했다"
+    ],
+    "answer": "오후 3시 교실의 소음 수준이 기준치를 초과했다",
+    "hints": [],
+    "explanation": "원시 자료를 비교·계산·분석하여 의미 있는 형태로 만든 것이 정보입니다."
+  },
+  {
+    "id": "ch1-1-p01",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "원시 점수 자료를 평균 정보로 가공하는 다음 파이썬 코드의 출력 결과는?",
+    "codeTemplate": "scores = [72, 88, 78, 75]\nprint(round(sum(scores) / len(scores), 1))",
+    "options": [
+      "76.7",
+      "79.2",
+      "78.2",
+      "80.7",
+      "88"
+    ],
+    "answer": "78.2",
+    "hints": [
+      "리스트의 각 원소를 차례로 계산해 최종 print 값을 구해 보세요."
+    ],
+    "explanation": "sum(scores)를 개수로 나눈 뒤 소수 첫째 자리로 반올림한 평균값이 출력됩니다."
+  },
+  {
+    "id": "ch1-1-p02",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "기온 자료의 일교차(최댓값-최솟값) 정보를 구하는 다음 코드의 출력 결과는?",
+    "codeTemplate": "temps = [54, 62, 88, 96]\nprint(max(temps) - min(temps))",
+    "options": [
+      "44",
+      "96",
+      "47",
+      "42",
+      "54"
+    ],
+    "answer": "42",
+    "hints": [
+      "리스트의 각 원소를 차례로 계산해 최종 print 값을 구해 보세요."
+    ],
+    "explanation": "max(temps) - min(temps)는 최댓값과 최솟값의 차이(범위) 정보를 반환합니다."
+  },
+  {
+    "id": "ch1-1-p03",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "기준값 75 이상인 자료의 개수를 세어 정보로 바꾸는 코드의 출력 결과는?",
+    "codeTemplate": "data = [72, 87, 81, 92]\nprint(sum(1 for x in data if x >= 75))",
+    "options": [
+      "2",
+      "0",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "3",
+    "hints": [
+      "리스트의 각 원소를 차례로 계산해 최종 print 값을 구해 보세요."
+    ],
+    "explanation": "75 이상인 원소의 개수를 조건부 합산하여 3가 출력됩니다."
+  },
+  {
+    "id": "ch1-1-p04",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "원시 점수 자료를 평균 정보로 가공하는 다음 파이썬 코드의 출력 결과는?",
+    "codeTemplate": "scores = [75, 63, 66, 99]\nprint(round(sum(scores) / len(scores), 1))",
+    "options": [
+      "76.8",
+      "78.3",
+      "99",
+      "74.3",
+      "75.8"
+    ],
+    "answer": "75.8",
+    "hints": [
+      "리스트의 각 원소를 차례로 계산해 최종 print 값을 구해 보세요."
+    ],
+    "explanation": "sum(scores)를 개수로 나눈 뒤 소수 첫째 자리로 반올림한 평균값이 출력됩니다."
+  },
+  {
+    "id": "ch1-1-p05",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "기온 자료의 일교차(최댓값-최솟값) 정보를 구하는 다음 코드의 출력 결과는?",
+    "codeTemplate": "temps = [87, 97, 57, 50]\nprint(max(temps) - min(temps))",
+    "options": [
+      "52",
+      "47",
+      "50",
+      "49",
+      "97"
+    ],
+    "answer": "47",
+    "hints": [
+      "리스트의 각 원소를 차례로 계산해 최종 print 값을 구해 보세요."
+    ],
+    "explanation": "max(temps) - min(temps)는 최댓값과 최솟값의 차이(범위) 정보를 반환합니다."
+  },
+  {
+    "id": "ch1-1-p06",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "기준값 75 이상인 자료의 개수를 세어 정보로 바꾸는 코드의 출력 결과는?",
+    "codeTemplate": "data = [92, 71, 99, 72]\nprint(sum(1 for x in data if x >= 75))",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2",
+      "0"
+    ],
+    "answer": "2",
+    "hints": [
+      "리스트의 각 원소를 차례로 계산해 최종 print 값을 구해 보세요."
+    ],
+    "explanation": "75 이상인 원소의 개수를 조건부 합산하여 2가 출력됩니다."
+  },
+  {
+    "id": "ch1-1-p07",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "원시 점수 자료를 평균 정보로 가공하는 다음 파이썬 코드의 출력 결과는?",
+    "codeTemplate": "scores = [66, 81, 88, 77]\nprint(round(sum(scores) / len(scores), 1))",
+    "options": [
+      "79.0",
+      "78.0",
+      "88",
+      "80.5",
+      "76.5"
+    ],
+    "answer": "78.0",
+    "hints": [
+      "리스트의 각 원소를 차례로 계산해 최종 print 값을 구해 보세요."
+    ],
+    "explanation": "sum(scores)를 개수로 나눈 뒤 소수 첫째 자리로 반올림한 평균값이 출력됩니다."
+  },
+  {
+    "id": "ch1-1-p08",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "기온 자료의 일교차(최댓값-최솟값) 정보를 구하는 다음 코드의 출력 결과는?",
+    "codeTemplate": "temps = [92, 62, 84, 53]\nprint(max(temps) - min(temps))",
+    "options": [
+      "41",
+      "53",
+      "39",
+      "92",
+      "44"
+    ],
+    "answer": "39",
+    "hints": [
+      "리스트의 각 원소를 차례로 계산해 최종 print 값을 구해 보세요."
+    ],
+    "explanation": "max(temps) - min(temps)는 최댓값과 최솟값의 차이(범위) 정보를 반환합니다."
+  },
+  {
+    "id": "ch1-1-p09",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "평균을 구해 정보로 변환할 때 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "data = [70, 80, 90]\navg = sum(data) / (A)\nprint(avg)",
+    "options": [
+      "max(data)",
+      "min(data)",
+      "size(data)",
+      "count(data)",
+      "len(data)"
+    ],
+    "answer": "len(data)",
+    "hints": [
+      "파이썬 내장 집계 함수(sum, len, max, min)의 역할을 떠올려 보세요."
+    ],
+    "explanation": "빈칸 (A)에는 len(data)가 들어가야 올바른 정보 가공이 됩니다."
+  },
+  {
+    "id": "ch1-1-p10",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트에서 최댓값 정보를 추출할 때 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "sales = [120, 340, 210]\nhighest = (A)(sales)\nprint(highest)",
+    "options": [
+      "len",
+      "abs",
+      "max",
+      "min",
+      "sum"
+    ],
+    "answer": "max",
+    "hints": [
+      "파이썬 내장 집계 함수(sum, len, max, min)의 역할을 떠올려 보세요."
+    ],
+    "explanation": "빈칸 (A)에는 max가 들어가야 올바른 정보 가공이 됩니다."
+  },
+  {
+    "id": "ch1-1-p11",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "총합 정보를 계산할 때 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "points = [10, 20, 30]\ntotal = (A)(points)\nprint(total)",
+    "options": [
+      "sorted",
+      "max",
+      "avg",
+      "len",
+      "sum"
+    ],
+    "answer": "sum",
+    "hints": [
+      "파이썬 내장 집계 함수(sum, len, max, min)의 역할을 떠올려 보세요."
+    ],
+    "explanation": "빈칸 (A)에는 sum가 들어가야 올바른 정보 가공이 됩니다."
+  },
+  {
+    "id": "ch1-1-p12",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "최솟값 정보를 추출할 때 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "times = [12.4, 11.8, 13.1]\nbest = (A)(times)\nprint(best)",
+    "options": [
+      "len",
+      "round",
+      "sum",
+      "max",
+      "min"
+    ],
+    "answer": "min",
+    "hints": [
+      "파이썬 내장 집계 함수(sum, len, max, min)의 역할을 떠올려 보세요."
+    ],
+    "explanation": "빈칸 (A)에는 min가 들어가야 올바른 정보 가공이 됩니다."
+  },
+  {
+    "id": "ch1-1-p13",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "정수 리스트 `arr`의 평균을 소수 첫째 자리까지 반올림하여 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    # 원시 자료를 의미 있는 정보로 가공해 반환하세요.\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[80, 90, 100]",
+        "expectedOutput": "90.0"
+      },
+      {
+        "input": "[75, 82, 91]",
+        "expectedOutput": "82.7"
+      }
+    ],
+    "hints": [
+      "sum(), len(), max(), min() 내장 함수를 활용해 보세요.",
+      "조건부 개수는 sum(1 for x in arr if 조건)으로 간결하게 구할 수 있습니다."
+    ],
+    "explanation": "원시 자료 리스트를 요구된 요약 정보로 변환해 반환합니다."
+  },
+  {
+    "id": "ch1-1-p14",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "정수 리스트 `arr`의 최댓값과 최솟값의 차이(범위)를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    # 원시 자료를 의미 있는 정보로 가공해 반환하세요.\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[10, 3, 25, 7]",
+        "expectedOutput": "22"
+      },
+      {
+        "input": "[5, 5, 5]",
+        "expectedOutput": "0"
+      }
+    ],
+    "hints": [
+      "sum(), len(), max(), min() 내장 함수를 활용해 보세요.",
+      "조건부 개수는 sum(1 for x in arr if 조건)으로 간결하게 구할 수 있습니다."
+    ],
+    "explanation": "원시 자료 리스트를 요구된 요약 정보로 변환해 반환합니다."
+  },
+  {
+    "id": "ch1-1-p15",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "정수 리스트 `arr`에서 60 이상인 합격자 수를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    # 원시 자료를 의미 있는 정보로 가공해 반환하세요.\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[40, 60, 75, 55, 90]",
+        "expectedOutput": "3"
+      },
+      {
+        "input": "[10, 20, 30]",
+        "expectedOutput": "0"
+      }
+    ],
+    "hints": [
+      "sum(), len(), max(), min() 내장 함수를 활용해 보세요.",
+      "조건부 개수는 sum(1 for x in arr if 조건)으로 간결하게 구할 수 있습니다."
+    ],
+    "explanation": "원시 자료 리스트를 요구된 요약 정보로 변환해 반환합니다."
+  },
+  {
+    "id": "ch1-1-p16",
+    "standardId": "ch1-1",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "정수 리스트 `arr`에서 평균 이상인 원소의 개수를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    # 원시 자료를 의미 있는 정보로 가공해 반환하세요.\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[10, 20, 30, 40]",
+        "expectedOutput": "2"
+      },
+      {
+        "input": "[50, 50, 50]",
+        "expectedOutput": "3"
+      }
+    ],
+    "hints": [
+      "sum(), len(), max(), min() 내장 함수를 활용해 보세요.",
+      "조건부 개수는 sum(1 for x in arr if 조건)으로 간결하게 구할 수 있습니다."
+    ],
+    "explanation": "원시 자료 리스트를 요구된 요약 정보로 변환해 반환합니다."
+  },
+  {
+    "id": "ch1-2-c01",
+    "standardId": "ch1-2",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "복잡한 문제에서 불필요한 세부 사항은 감추고 핵심 요소만 추출하는 사고 과정은?",
+    "options": [
+      "컴파일",
+      "암호화",
+      "추상화",
+      "정렬",
+      "양자화"
+    ],
+    "answer": "추상화",
+    "hints": [],
+    "explanation": "추상화(Abstraction)는 핵심 속성·동작만 남기고 불필요한 세부 사항을 단순화하는 과정입니다."
+  },
+  {
+    "id": "ch1-2-c02",
+    "standardId": "ch1-2",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "지하철 노선도가 실제 거리와 지형을 생략하고 역과 환승 관계만 표시하는 것은 어떤 원리인가?",
+    "options": [
+      "직렬화",
+      "부호화",
+      "추상화",
+      "인덱싱",
+      "압축"
+    ],
+    "answer": "추상화",
+    "hints": [],
+    "explanation": "추상화(Abstraction)는 핵심 속성·동작만 남기고 불필요한 세부 사항을 단순화하는 과정입니다."
+  },
+  {
+    "id": "ch1-2-c03",
+    "standardId": "ch1-2",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "추상화를 알고리즘 설계에 적용할 때 얻는 가장 큰 장점은?",
+    "options": [
+      "코드 복잡도가 증가한다",
+      "변수 이름이 길어진다",
+      "문제의 핵심 구조에 집중해 설계가 단순해진다",
+      "메모리를 두 배 더 사용한다",
+      "실행 속도가 항상 2배 느려진다"
+    ],
+    "answer": "문제의 핵심 구조에 집중해 설계가 단순해진다",
+    "hints": [],
+    "explanation": "추상화(Abstraction)는 핵심 속성·동작만 남기고 불필요한 세부 사항을 단순화하는 과정입니다."
+  },
+  {
+    "id": "ch1-2-c04",
+    "standardId": "ch1-2",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "다음 중 추상화의 예시로 가장 거리가 먼 것은?",
+    "options": [
+      "지하철 노선도",
+      "픽셀 하나하나를 모두 나열한 원본 사진",
+      "클래스로 정의한 Student 모델",
+      "지도 앱의 경로 요약",
+      "학교 시간표"
+    ],
+    "answer": "픽셀 하나하나를 모두 나열한 원본 사진",
+    "hints": [],
+    "explanation": "추상화(Abstraction)는 핵심 속성·동작만 남기고 불필요한 세부 사항을 단순화하는 과정입니다."
+  },
+  {
+    "id": "ch1-2-p01",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "학생을 (이름, 점수)로 추상화한 다음 코드의 출력 결과는?",
+    "codeTemplate": "students = [{'name':'민수','score':95}, {'name':'지영','score':98}, {'name':'현우','score':82}]\nprint(max(students, key=lambda s: s['score'])['name'])",
+    "options": [
+      "지영",
+      "None",
+      "현우",
+      "민수",
+      "오류 발생"
+    ],
+    "answer": "지영",
+    "hints": [
+      "핵심 필드(score 또는 x, y 좌표)를 기준으로 계산 결과를 따라가 보세요."
+    ],
+    "explanation": "복잡한 대상을 핵심 데이터만 담은 딕셔너리·튜플로 추상화해 처리합니다."
+  },
+  {
+    "id": "ch1-2-p02",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "좌표를 튜플로 추상화해 맨해튼 거리를 계산하는 코드의 출력 결과는?",
+    "codeTemplate": "point = (3, 5)\ndef manhattan(p):\n    return abs(p[0]) + abs(p[1])\nprint(manhattan(point))",
+    "options": [
+      "11",
+      "7",
+      "15",
+      "9",
+      "8"
+    ],
+    "answer": "8",
+    "hints": [
+      "핵심 필드(score 또는 x, y 좌표)를 기준으로 계산 결과를 따라가 보세요."
+    ],
+    "explanation": "복잡한 대상을 핵심 데이터만 담은 딕셔너리·튜플로 추상화해 처리합니다."
+  },
+  {
+    "id": "ch1-2-p03",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "학생을 (이름, 점수)로 추상화한 다음 코드의 출력 결과는?",
+    "codeTemplate": "students = [{'name':'민수','score':83}, {'name':'지영','score':85}, {'name':'현우','score':99}]\nprint(max(students, key=lambda s: s['score'])['name'])",
+    "options": [
+      "지영",
+      "현우",
+      "오류 발생",
+      "민수",
+      "None"
+    ],
+    "answer": "현우",
+    "hints": [
+      "핵심 필드(score 또는 x, y 좌표)를 기준으로 계산 결과를 따라가 보세요."
+    ],
+    "explanation": "복잡한 대상을 핵심 데이터만 담은 딕셔너리·튜플로 추상화해 처리합니다."
+  },
+  {
+    "id": "ch1-2-p04",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "좌표를 튜플로 추상화해 맨해튼 거리를 계산하는 코드의 출력 결과는?",
+    "codeTemplate": "point = (4, 5)\ndef manhattan(p):\n    return abs(p[0]) + abs(p[1])\nprint(manhattan(point))",
+    "options": [
+      "12",
+      "10",
+      "9",
+      "20",
+      "8"
+    ],
+    "answer": "9",
+    "hints": [
+      "핵심 필드(score 또는 x, y 좌표)를 기준으로 계산 결과를 따라가 보세요."
+    ],
+    "explanation": "복잡한 대상을 핵심 데이터만 담은 딕셔너리·튜플로 추상화해 처리합니다."
+  },
+  {
+    "id": "ch1-2-p05",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "학생을 (이름, 점수)로 추상화한 다음 코드의 출력 결과는?",
+    "codeTemplate": "students = [{'name':'민수','score':79}, {'name':'지영','score':75}, {'name':'현우','score':76}]\nprint(max(students, key=lambda s: s['score'])['name'])",
+    "options": [
+      "지영",
+      "None",
+      "오류 발생",
+      "민수",
+      "현우"
+    ],
+    "answer": "민수",
+    "hints": [
+      "핵심 필드(score 또는 x, y 좌표)를 기준으로 계산 결과를 따라가 보세요."
+    ],
+    "explanation": "복잡한 대상을 핵심 데이터만 담은 딕셔너리·튜플로 추상화해 처리합니다."
+  },
+  {
+    "id": "ch1-2-p06",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "좌표를 튜플로 추상화해 맨해튼 거리를 계산하는 코드의 출력 결과는?",
+    "codeTemplate": "point = (3, 4)\ndef manhattan(p):\n    return abs(p[0]) + abs(p[1])\nprint(manhattan(point))",
+    "options": [
+      "8",
+      "12",
+      "6",
+      "10",
+      "7"
+    ],
+    "answer": "7",
+    "hints": [
+      "핵심 필드(score 또는 x, y 좌표)를 기준으로 계산 결과를 따라가 보세요."
+    ],
+    "explanation": "복잡한 대상을 핵심 데이터만 담은 딕셔너리·튜플로 추상화해 처리합니다."
+  },
+  {
+    "id": "ch1-2-p07",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "학생을 (이름, 점수)로 추상화한 다음 코드의 출력 결과는?",
+    "codeTemplate": "students = [{'name':'민수','score':92}, {'name':'지영','score':72}, {'name':'현우','score':73}]\nprint(max(students, key=lambda s: s['score'])['name'])",
+    "options": [
+      "오류 발생",
+      "민수",
+      "지영",
+      "None",
+      "현우"
+    ],
+    "answer": "민수",
+    "hints": [
+      "핵심 필드(score 또는 x, y 좌표)를 기준으로 계산 결과를 따라가 보세요."
+    ],
+    "explanation": "복잡한 대상을 핵심 데이터만 담은 딕셔너리·튜플로 추상화해 처리합니다."
+  },
+  {
+    "id": "ch1-2-p08",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "좌표를 튜플로 추상화해 맨해튼 거리를 계산하는 코드의 출력 결과는?",
+    "codeTemplate": "point = (5, 1)\ndef manhattan(p):\n    return abs(p[0]) + abs(p[1])\nprint(manhattan(point))",
+    "options": [
+      "8",
+      "5",
+      "7",
+      "6",
+      "9"
+    ],
+    "answer": "6",
+    "hints": [
+      "핵심 필드(score 또는 x, y 좌표)를 기준으로 계산 결과를 따라가 보세요."
+    ],
+    "explanation": "복잡한 대상을 핵심 데이터만 담은 딕셔너리·튜플로 추상화해 처리합니다."
+  },
+  {
+    "id": "ch1-2-p09",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "점수 기준으로 최댓값 학생을 고르려고 합니다. 빈칸 (A)에 알맞은 코드는?",
+    "codeTemplate": "best = max(students, (A)=lambda s: s['score'])",
+    "options": [
+      "filter",
+      "map",
+      "sort",
+      "key",
+      "value"
+    ],
+    "answer": "key",
+    "hints": [
+      "문제 해결에 필요한 핵심 키(key)나 수식을 확인하세요."
+    ],
+    "explanation": "빈칸 (A)에 key를 넣으면 의도한 추상화 연산이 수행됩니다."
+  },
+  {
+    "id": "ch1-2-p10",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "좌표를 x, y로 추상화한 함수의 빈칸 (A)에 알맞은 반환식은?",
+    "codeTemplate": "def distance_sq(p1, p2):\n    return (p1[0]-p2[0])**2 + (A)",
+    "options": [
+      "(p1[0]-p2[0])",
+      "p1[1]*p2[1]",
+      "(p1[1]-p2[1])**2",
+      "abs(p1[1])",
+      "p1[1]+p2[1]"
+    ],
+    "answer": "(p1[1]-p2[1])**2",
+    "hints": [
+      "문제 해결에 필요한 핵심 키(key)나 수식을 확인하세요."
+    ],
+    "explanation": "빈칸 (A)에 (p1[1]-p2[1])**2를 넣으면 의도한 추상화 연산이 수행됩니다."
+  },
+  {
+    "id": "ch1-2-p11",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "불필요한 속성을 제외한 이름 목록만 추출할 때 빈칸 (A)에 알맞은 코드는?",
+    "codeTemplate": "names = [s[(A)] for s in students]",
+    "options": [
+      "'addr'",
+      "0",
+      "'name'",
+      "None",
+      "'age'"
+    ],
+    "answer": "'name'",
+    "hints": [
+      "문제 해결에 필요한 핵심 키(key)나 수식을 확인하세요."
+    ],
+    "explanation": "빈칸 (A)에 'name'를 넣으면 의도한 추상화 연산이 수행됩니다."
+  },
+  {
+    "id": "ch1-2-p12",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "가격과 수량을 묶어 총액을 계산할 때 빈칸 (A)에 알맞은 코드는?",
+    "codeTemplate": "item = {'price': 1000, 'qty': 3}\ntotal = item['price'] * item[(A)]",
+    "options": [
+      "'total'",
+      "'qty'",
+      "0",
+      "'name'",
+      "'price'"
+    ],
+    "answer": "'qty'",
+    "hints": [
+      "문제 해결에 필요한 핵심 키(key)나 수식을 확인하세요."
+    ],
+    "explanation": "빈칸 (A)에 'qty'를 넣으면 의도한 추상화 연산이 수행됩니다."
+  },
+  {
+    "id": "ch1-2-p13",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "상품 `(이름, 가격)` 튜플 리스트 `items`에서 가장 비싼 상품의 이름을 반환하는 `solve(items)` 함수를 작성하세요.",
+    "starterCode": "def solve(items):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[('pen', 500), ('book', 12000), ('bag', 35000)]",
+        "expectedOutput": "bag"
+      },
+      {
+        "input": "[('a', 10), ('b', 5)]",
+        "expectedOutput": "a"
+      }
+    ],
+    "hints": [
+      "튜플/딕셔너리의 핵심 필드만 추출해 계산하세요.",
+      "max(..., key=...) 또는 리스트 컴프리헨션을 활용하세요."
+    ],
+    "explanation": "핵심 속성으로 추상화된 자료 구조를 간결하게 처리합니다."
+  },
+  {
+    "id": "ch1-2-p14",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "원점 (0, 0)에서 좌표 튜플 `p = (x, y)`까지의 맨해튼 거리 `|x| + |y|`를 반환하는 `solve(p)` 함수를 작성하세요.",
+    "starterCode": "def solve(p):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "(3, -4)",
+        "expectedOutput": "7"
+      },
+      {
+        "input": "(-2, -5)",
+        "expectedOutput": "7"
+      }
+    ],
+    "hints": [
+      "튜플/딕셔너리의 핵심 필드만 추출해 계산하세요.",
+      "max(..., key=...) 또는 리스트 컴프리헨션을 활용하세요."
+    ],
+    "explanation": "핵심 속성으로 추상화된 자료 구조를 간결하게 처리합니다."
+  },
+  {
+    "id": "ch1-2-p15",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "학생 딕셔너리 리스트 `students`에서 `score >= 80`인 학생 이름 리스트를 원래 순서대로 반환하는 `solve(students)` 함수를 작성하세요.",
+    "starterCode": "def solve(students):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[{'name':'A','score':90},{'name':'B','score':70},{'name':'C','score':85}]",
+        "expectedOutput": "['A', 'C']"
+      },
+      {
+        "input": "[{'name':'X','score':50}]",
+        "expectedOutput": "[]"
+      }
+    ],
+    "hints": [
+      "튜플/딕셔너리의 핵심 필드만 추출해 계산하세요.",
+      "max(..., key=...) 또는 리스트 컴프리헨션을 활용하세요."
+    ],
+    "explanation": "핵심 속성으로 추상화된 자료 구조를 간결하게 처리합니다."
+  },
+  {
+    "id": "ch1-2-p16",
+    "standardId": "ch1-2",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "`(가격, 수량)` 튜플 리스트 `cart`의 전체 결제 금액을 반환하는 `solve(cart)` 함수를 작성하세요.",
+    "starterCode": "def solve(cart):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[(1000, 2), (500, 3)]",
+        "expectedOutput": "3500"
+      },
+      {
+        "input": "[(2500, 1)]",
+        "expectedOutput": "2500"
+      }
+    ],
+    "hints": [
+      "튜플/딕셔너리의 핵심 필드만 추출해 계산하세요.",
+      "max(..., key=...) 또는 리스트 컴프리헨션을 활용하세요."
+    ],
+    "explanation": "핵심 속성으로 추상화된 자료 구조를 간결하게 처리합니다."
+  },
+  {
+    "id": "ch1-3-c01",
+    "standardId": "ch1-3",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "다음 중 원소들이 1:N 또는 N:M 관계를 이루는 비선형 자료 구조는?",
+    "options": [
+      "스택",
+      "큐",
+      "연결 리스트",
+      "트리",
+      "배열"
+    ],
+    "answer": "트리",
+    "hints": [],
+    "explanation": "트리는 계층적 1:N 비선형 구조입니다."
+  },
+  {
+    "id": "ch1-3-c02",
+    "standardId": "ch1-3",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "다음 중 파이썬의 기본(단순) 자료형이 아닌 것은?",
+    "options": [
+      "graph",
+      "float",
+      "str",
+      "bool",
+      "int"
+    ],
+    "answer": "graph",
+    "hints": [],
+    "explanation": "graph는 기본 내장 자료형이 아닌 비선형 자료 구조입니다."
+  },
+  {
+    "id": "ch1-3-c03",
+    "standardId": "ch1-3",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "자료 구조가 선형 구조인지 비선형 구조인지 구분하는 가장 핵심 기준은?",
+    "options": [
+      "변수 이름",
+      "컴퓨터의 OS",
+      "데이터의 크기",
+      "원소 간의 관계 형태(1:1 vs 1:N/N:M)",
+      "파일 확장자"
+    ],
+    "answer": "원소 간의 관계 형태(1:1 vs 1:N/N:M)",
+    "hints": [],
+    "explanation": "선형은 1:1, 비선형은 1:N 또는 N:M 관계입니다."
+  },
+  {
+    "id": "ch1-3-c04",
+    "standardId": "ch1-3",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "다음 중 선형 자료 구조만으로 올바르게 묶인 것은?",
+    "options": [
+      "큐, 그래프",
+      "트리, 그래프",
+      "배열, 스택, 큐",
+      "스택, 트리",
+      "배열, 힙"
+    ],
+    "answer": "배열, 스택, 큐",
+    "hints": [],
+    "explanation": "배열, 스택, 큐, 연결 리스트는 대표적인 선형 자료 구조입니다."
+  },
+  {
+    "id": "ch1-3-p01",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "파이썬에서 키(Key)와 값(Value)의 쌍으로 자료를 저장하는 내장 자료 구조는?",
+    "options": [
+      "int",
+      "tuple",
+      "set",
+      "list",
+      "dict"
+    ],
+    "answer": "dict",
+    "hints": [
+      "매핑(mapping) 자료형을 떠올려 보세요."
+    ],
+    "explanation": "dict는 해시 기반 키-값 쌍 저장 구조입니다."
+  },
+  {
+    "id": "ch1-3-p02",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "중복을 허용하지 않는 집합 자료를 다루기 위해 가장 적합한 파이썬 자료형은?",
+    "options": [
+      "list",
+      "tuple",
+      "set",
+      "str",
+      "dict"
+    ],
+    "answer": "set",
+    "hints": [
+      "수학의 집합과 같은 이름을 가진 자료형입니다."
+    ],
+    "explanation": "set은 중복 원소를 자동으로 제거합니다."
+  },
+  {
+    "id": "ch1-3-p03",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "생성 후 원소를 변경할 수 없는(immutable) 순차 자료형은?",
+    "options": [
+      "tuple",
+      "dict",
+      "set",
+      "bytearray",
+      "list"
+    ],
+    "answer": "tuple",
+    "hints": [
+      "소괄호 ()로 표현하는 불변 시퀀스입니다."
+    ],
+    "explanation": "tuple은 불변(immutable) 시퀀스 자료형입니다."
+  },
+  {
+    "id": "ch1-3-p04",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "컴퓨터에서 자료 구조를 사용하는 근본적인 목적은?",
+    "options": [
+      "코드를 길게 쓰기 위해",
+      "자료를 효율적으로 저장·탐색·관리하기 위해",
+      "메모리를 최대한 낭비하기 위해",
+      "네트워크를 차단하기 위해",
+      "변수 개수를 늘리기 위해"
+    ],
+    "answer": "자료를 효율적으로 저장·탐색·관리하기 위해",
+    "hints": [
+      "효율성(시간·공간)이 핵심입니다."
+    ],
+    "explanation": "적절한 자료 구조는 연산 시간과 메모리 사용을 최적화합니다."
+  },
+  {
+    "id": "ch1-3-p05",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "파이썬에서 변수의 자료형 이름을 출력하려고 합니다. 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "x = [1, 2, 3]\nprint((A)(x).__name__)",
+    "options": [
+      "str",
+      "len",
+      "dir",
+      "id",
+      "type"
+    ],
+    "answer": "type",
+    "hints": [
+      "자료형을 반환하는 내장 함수를 떠올려 보세요."
+    ],
+    "explanation": "type(x)는 객체의 클래스(자료형)를 반환합니다."
+  },
+  {
+    "id": "ch1-3-p06",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트의 중복 원소를 제거해 집합으로 만들 때 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "nums = [1, 1, 2, 3]\nunique = (A)(nums)",
+    "options": [
+      "list",
+      "tuple",
+      "dict",
+      "set",
+      "int"
+    ],
+    "answer": "set",
+    "hints": [
+      "집합 자료형 생성자입니다."
+    ],
+    "explanation": "set(nums)로 중복을 제거합니다."
+  },
+  {
+    "id": "ch1-3-p07",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "딕셔너리의 모든 키를 조회할 때 빈칸 (A)에 알맞은 메서드는?",
+    "codeTemplate": "d = {'a': 1, 'b': 2}\nprint(list(d.(A)()))",
+    "options": [
+      "keys",
+      "items",
+      "pop",
+      "values",
+      "get"
+    ],
+    "answer": "keys",
+    "hints": [
+      "키만 뽑아내는 메서드입니다."
+    ],
+    "explanation": "d.keys()는 딕셔너리의 키 뷰를 반환합니다."
+  },
+  {
+    "id": "ch1-3-p08",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "딕셔너리의 (키, 값) 쌍을 순회할 때 빈칸 (A)에 알맞은 메서드는?",
+    "codeTemplate": "for k, v in d.(A)():\n    print(k, v)",
+    "options": [
+      "clear",
+      "values",
+      "keys",
+      "items",
+      "pop"
+    ],
+    "answer": "items",
+    "hints": [
+      "키와 값을 동시에 가져오는 메서드입니다."
+    ],
+    "explanation": "d.items()는 (키, 값) 튜플을 반환합니다."
+  },
+  {
+    "id": "ch1-3-p09",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print(type((1, 2)).__name__)",
+    "options": [
+      "list",
+      "set",
+      "int",
+      "dict",
+      "tuple"
+    ],
+    "answer": "tuple",
+    "hints": [
+      "소괄호로 묶인 리터럴의 자료형을 확인하세요."
+    ],
+    "explanation": "(1, 2)는 tuple입니다."
+  },
+  {
+    "id": "ch1-3-p10",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print(len({1, 2, 2, 3, 3, 3}))",
+    "options": [
+      "2",
+      "6",
+      "4",
+      "5",
+      "3"
+    ],
+    "answer": "3",
+    "hints": [
+      "집합(set)은 중복을 허용하지 않습니다."
+    ],
+    "explanation": "{1, 2, 3}이므로 길이는 3입니다."
+  },
+  {
+    "id": "ch1-3-p11",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print(type({'k': 'v'}).__name__)",
+    "options": [
+      "tuple",
+      "dict",
+      "set",
+      "str",
+      "list"
+    ],
+    "answer": "dict",
+    "hints": [
+      "콜론(:)이 있는 중괄호는 딕셔너리입니다."
+    ],
+    "explanation": "{'k': 'v'}는 dict입니다."
+  },
+  {
+    "id": "ch1-3-p12",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print(isinstance([1, 2], list))",
+    "options": [
+      "False",
+      "True",
+      "2",
+      "None",
+      "list"
+    ],
+    "answer": "True",
+    "hints": [
+      "isinstance(값, 자료형)은 일치 여부를 불리언으로 반환합니다."
+    ],
+    "explanation": "[1, 2]는 list의 인스턴스이므로 True입니다."
+  },
+  {
+    "id": "ch1-3-p13",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "리스트 `arr`의 고유 원소 개수를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 1, 2, 3, 3]",
+        "expectedOutput": "3"
+      },
+      {
+        "input": "[5, 5]",
+        "expectedOutput": "1"
+      }
+    ],
+    "hints": [
+      "set()으로 중복을 제거한 뒤 len()을 구하세요."
+    ],
+    "explanation": "len(set(arr))로 고유 원소 개수를 반환합니다."
+  },
+  {
+    "id": "ch1-3-p14",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "리스트 `arr`이 비어 있으면 True, 아니면 False를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[]",
+        "expectedOutput": "True"
+      },
+      {
+        "input": "[1]",
+        "expectedOutput": "False"
+      }
+    ],
+    "hints": [
+      "len(arr) == 0 조건을 사용하세요."
+    ],
+    "explanation": "빈 리스트 여부를 논리값으로 반환합니다."
+  },
+  {
+    "id": "ch1-3-p15",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "튜플 리스트 `pairs`를 딕셔너리로 변환해 반환하는 `solve(pairs)` 함수를 작성하세요.",
+    "starterCode": "def solve(pairs):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[('a', 1), ('b', 2)]",
+        "expectedOutput": "{'a': 1, 'b': 2}"
+      },
+      {
+        "input": "[('x', 9)]",
+        "expectedOutput": "{'x': 9}"
+      }
+    ],
+    "hints": [
+      "dict() 내장 함수를 사용하세요."
+    ],
+    "explanation": "dict(pairs)는 (키, 값) 튜플 목록을 딕셔너리로 바꿉니다."
+  },
+  {
+    "id": "ch1-3-p16",
+    "standardId": "ch1-3",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "문자열 `s`에 포함된 고유 문자들을 오름차순 리스트로 반환하는 `solve(s)` 함수를 작성하세요.",
+    "starterCode": "def solve(s):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'banana'",
+        "expectedOutput": "['a', 'b', 'n']"
+      },
+      {
+        "input": "'cba'",
+        "expectedOutput": "['a', 'b', 'c']"
+      }
+    ],
+    "hints": [
+      "sorted(set(s))를 사용하세요."
+    ],
+    "explanation": "set으로 중복 제거 후 sorted로 정렬합니다."
+  },
+  {
+    "id": "ch1-4-c01",
+    "standardId": "ch1-4",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "컴퓨터가 내부적으로 모든 자료를 표현할 때 사용하는 기본 수 체계는?",
+    "options": [
+      "8진수",
+      "12진수",
+      "60진수",
+      "10진수",
+      "2진수"
+    ],
+    "answer": "2진수",
+    "hints": [],
+    "explanation": "컴퓨터는 0과 1의 2진수(비트)로 모든 자료를 표현합니다."
+  },
+  {
+    "id": "ch1-4-c02",
+    "standardId": "ch1-4",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "아날로그 음성을 디지털로 변환하는 올바른 순서는?",
+    "options": [
+      "표본화→양자화→부호화",
+      "양자화→표본화→부호화",
+      "표본화→부호화→양자화",
+      "부호화→양자화→표본화",
+      "양자화→부호화→표본화"
+    ],
+    "answer": "표본화→양자화→부호화",
+    "hints": [],
+    "explanation": "표본화(Sampling) → 양자화(Quantization) → 부호화(Encoding) 순서입니다."
+  },
+  {
+    "id": "ch1-4-c03",
+    "standardId": "ch1-4",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "전 세계 대부분의 문자(한글 포함)를 표현하기 위한 국제 표준 문자 코드는?",
+    "options": [
+      "바코드",
+      "유니코드",
+      "ASCII",
+      "모스 부호",
+      "BCD"
+    ],
+    "answer": "유니코드",
+    "hints": [],
+    "explanation": "유니코드(UTF-8 등)는 한글을 포함한 전 세계 문자를 표현합니다."
+  },
+  {
+    "id": "ch1-4-c04",
+    "standardId": "ch1-4",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "디지털 영상(이미지)을 구성하는 가장 작은 점 단위는?",
+    "options": [
+      "비트",
+      "프레임",
+      "샘플",
+      "바이트",
+      "픽셀(Pixel)"
+    ],
+    "answer": "픽셀(Pixel)",
+    "hints": [],
+    "explanation": "이미지는 R, G, B 값을 가진 픽셀 격자로 표현됩니다."
+  },
+  {
+    "id": "ch1-4-p01",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "10진수 13을 2진수로 변환한 결과는?",
+    "options": [
+      "1110",
+      "1111",
+      "1011",
+      "1001",
+      "1101"
+    ],
+    "answer": "1101",
+    "hints": [
+      "8 + 4 + 1 = 13입니다."
+    ],
+    "explanation": "1101₂ = 8 + 4 + 0 + 1 = 13입니다."
+  },
+  {
+    "id": "ch1-4-p02",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "10진수 25를 2진수로 변환한 결과는?",
+    "options": [
+      "11010",
+      "11100",
+      "10101",
+      "11001",
+      "10011"
+    ],
+    "answer": "11001",
+    "hints": [
+      "16 + 8 + 1 = 25입니다."
+    ],
+    "explanation": "11001₂ = 16 + 8 + 1 = 25입니다."
+  },
+  {
+    "id": "ch1-4-p03",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "1바이트(1 Byte)는 몇 비트(bit)로 구성되는가?",
+    "options": [
+      "16비트",
+      "8비트",
+      "32비트",
+      "4비트",
+      "2비트"
+    ],
+    "answer": "8비트",
+    "hints": [
+      "1 Byte = 8 bits"
+    ],
+    "explanation": "1바이트는 8비트로 256가지 상태를 표현합니다."
+  },
+  {
+    "id": "ch1-4-p04",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "RGB 24비트 트루 컬러 이미지에서 한 픽셀의 R, G, B 각 채널에 할당되는 비트 수는?",
+    "options": [
+      "6비트",
+      "12비트",
+      "8비트",
+      "16비트",
+      "4비트"
+    ],
+    "answer": "8비트",
+    "hints": [
+      "24 / 3 = ?"
+    ],
+    "explanation": "R, G, B 각각 8비트씩(0~255) 할당됩니다."
+  },
+  {
+    "id": "ch1-4-p05",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "정수를 2진수 문자열로 바꾸려 합니다. 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "n = 10\nprint((A)(n))",
+    "options": [
+      "ord",
+      "bin",
+      "chr",
+      "oct",
+      "hex"
+    ],
+    "answer": "bin",
+    "hints": [
+      "binary의 약자입니다."
+    ],
+    "explanation": "bin(10)은 '0b1010'을 반환합니다."
+  },
+  {
+    "id": "ch1-4-p06",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "문자의 유니코드(ASCII) 정수 값을 구할 때 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "print((A)('A'))",
+    "options": [
+      "ord",
+      "bin",
+      "str",
+      "hex",
+      "chr"
+    ],
+    "answer": "ord",
+    "hints": [
+      "ordinal의 약자입니다."
+    ],
+    "explanation": "ord('A')는 65를 반환합니다."
+  },
+  {
+    "id": "ch1-4-p07",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "유니코드 정수 값에 해당하는 문자를 얻을 때 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "print((A)(65))",
+    "options": [
+      "len",
+      "chr",
+      "bin",
+      "ord",
+      "int"
+    ],
+    "answer": "chr",
+    "hints": [
+      "character의 약자입니다."
+    ],
+    "explanation": "chr(65)는 'A'를 반환합니다."
+  },
+  {
+    "id": "ch1-4-p08",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "정수를 16진수 문자열로 변환할 때 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "print((A)(255))",
+    "options": [
+      "ord",
+      "oct",
+      "hex",
+      "bin",
+      "chr"
+    ],
+    "answer": "hex",
+    "hints": [
+      "hexadecimal의 약자입니다."
+    ],
+    "explanation": "hex(255)는 '0xff'를 반환합니다."
+  },
+  {
+    "id": "ch1-4-p09",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print(chr(ord('A') + 2))",
+    "options": [
+      "오류",
+      "B",
+      "C",
+      "67",
+      "A"
+    ],
+    "answer": "C",
+    "hints": [
+      "ord('A') = 65"
+    ],
+    "explanation": "chr(67)은 'C'입니다."
+  },
+  {
+    "id": "ch1-4-p10",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print(int('1010', 2))",
+    "options": [
+      "11",
+      "10",
+      "12",
+      "9",
+      "8"
+    ],
+    "answer": "10",
+    "hints": [
+      "8 + 2"
+    ],
+    "explanation": "2진수 1010은 10진수 10입니다."
+  },
+  {
+    "id": "ch1-4-p11",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print(bin(5)[2:])",
+    "options": [
+      "110",
+      "0b101",
+      "111",
+      "100",
+      "101"
+    ],
+    "answer": "101",
+    "hints": [
+      "bin(5)는 '0b101'입니다."
+    ],
+    "explanation": "슬라이싱 [2:]로 접두사 '0b'를 제거해 '101'이 출력됩니다."
+  },
+  {
+    "id": "ch1-4-p12",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print(ord('C') - ord('A'))",
+    "options": [
+      "67",
+      "1",
+      "2",
+      "3",
+      "65"
+    ],
+    "answer": "2",
+    "hints": [
+      "A와 C 사이의 간격"
+    ],
+    "explanation": "67 - 65 = 2입니다."
+  },
+  {
+    "id": "ch1-4-p13",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "음이 아닌 정수 `n`을 접두사 '0b' 없는 2진수 문자열로 반환하는 `solve(n)` 함수를 작성하세요.",
+    "starterCode": "def solve(n):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "13",
+        "expectedOutput": "1101"
+      },
+      {
+        "input": "0",
+        "expectedOutput": "0"
+      }
+    ],
+    "hints": [
+      "bin(n)[2:]를 사용하세요."
+    ],
+    "explanation": "bin(n) 결과에서 '0b'를 잘라냅니다."
+  },
+  {
+    "id": "ch1-4-p14",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "2진수 문자열 `b`를 10진수 정수로 변환해 반환하는 `solve(b)` 함수를 작성하세요.",
+    "starterCode": "def solve(b):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'1010'",
+        "expectedOutput": "10"
+      },
+      {
+        "input": "'1111'",
+        "expectedOutput": "15"
+      }
+    ],
+    "hints": [
+      "int(b, 2)를 사용하세요."
+    ],
+    "explanation": "int(b, 2)는 2진수 문자열을 정수로 바꿉니다."
+  },
+  {
+    "id": "ch1-4-p15",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "영문 대문자 `ch`를 받아 다음 알파벳(Z→A)을 반환하는 `solve(ch)` 함수를 작성하세요.",
+    "starterCode": "def solve(ch):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'A'",
+        "expectedOutput": "B"
+      },
+      {
+        "input": "'Z'",
+        "expectedOutput": "A"
+      }
+    ],
+    "hints": [
+      "ord와 chr, 나머지 연산(% 26)을 활용하세요."
+    ],
+    "explanation": "알파벳 코드에서 65를 뺀 뒤 +1 하고 %26 후 다시 65를 더합니다."
+  },
+  {
+    "id": "ch1-4-p16",
+    "standardId": "ch1-4",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "문자열 `s`의 각 문자의 유니코드 값 총합을 반환하는 `solve(s)` 함수를 작성하세요.",
+    "starterCode": "def solve(s):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'AB'",
+        "expectedOutput": "131"
+      },
+      {
+        "input": "'a'",
+        "expectedOutput": "97"
+      }
+    ],
+    "hints": [
+      "sum(ord(c) for c in s)를 사용하세요."
+    ],
+    "explanation": "각 문자를 ord()로 변환해 합산합니다."
+  },
+  {
+    "id": "ch1-5-c01",
+    "standardId": "ch1-5",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "알고리즘의 효율성을 평가하는 두 가지 핵심 척도는?",
+    "options": [
+      "파일 이름과 확장자",
+      "변수 길이와 주석 수",
+      "시간 복잡도와 공간 복잡도",
+      "색상과 폰트",
+      "네트워크 속도와 화면 크기"
+    ],
+    "answer": "시간 복잡도와 공간 복잡도",
+    "hints": [],
+    "explanation": "실행 시간과 메모리 사용량이 성능 평가의 두 기준입니다."
+  },
+  {
+    "id": "ch1-5-c02",
+    "standardId": "ch1-5",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "입력 크기 n에 비례해 실행 시간이 증가하는 시간 복잡도 표기법은?",
+    "options": [
+      "O(n)",
+      "O(2^n)",
+      "O(n²)",
+      "O(log n)",
+      "O(1)"
+    ],
+    "answer": "O(n)",
+    "hints": [],
+    "explanation": "입력 크기에 정비례하는 선형 시간 복잡도입니다."
+  },
+  {
+    "id": "ch1-5-c03",
+    "standardId": "ch1-5",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "다음 시간 복잡도 중 입력 크기 n이 매우 클 때 가장 빠른 것은?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(1)",
+      "O(n²)",
+      "O(n log n)"
+    ],
+    "answer": "O(1)",
+    "hints": [],
+    "explanation": "O(1)은 입력 크기와 무관하게 일정한 상수 시간입니다."
+  },
+  {
+    "id": "ch1-5-c04",
+    "standardId": "ch1-5",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "파이썬에서 원소 포함 여부(`x in data`) 검사 시 평균 O(1)을 제공하는 자료형은?",
+    "options": [
+      "str",
+      "set",
+      "tuple",
+      "range(문자열)",
+      "list"
+    ],
+    "answer": "set",
+    "hints": [],
+    "explanation": "set과 dict는 해시 테이블 기반이므로 평균 O(1)입니다."
+  },
+  {
+    "id": "ch1-5-p01",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트의 맨 뒤(`append`)에 원소를 추가하는 연산의 평균 시간 복잡도는?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(n log n)",
+      "O(n²)",
+      "O(log n)"
+    ],
+    "answer": "O(1)",
+    "hints": [
+      "파이썬 동적 배열은 끝 추가가 평균 상수 시간입니다."
+    ],
+    "explanation": "append()는 평균 O(1)입니다."
+  },
+  {
+    "id": "ch1-5-p02",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트의 맨 앞(`pop(0)`)에서 원소를 삭제하는 연산의 시간 복잡도는?",
+    "options": [
+      "O(log n)",
+      "O(n log n)",
+      "O(1)",
+      "O(2^n)",
+      "O(n)"
+    ],
+    "answer": "O(n)",
+    "hints": [
+      "나머지 원소를 모두 한 칸씩 앞으로 옮겨야 합니다."
+    ],
+    "explanation": "pop(0)은 원소 이동 때문에 O(n)입니다."
+  },
+  {
+    "id": "ch1-5-p03",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "이중 for 루프로 0부터 n-1까지 모든 쌍을 비교할 때의 시간 복잡도는?",
+    "options": [
+      "O(2^n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)",
+      "O(log n)"
+    ],
+    "answer": "O(n²)",
+    "hints": [
+      "n * n 번 반복됩니다."
+    ],
+    "explanation": "중첩 반복문은 일반적으로 O(n²)입니다."
+  },
+  {
+    "id": "ch1-5-p04",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "딕셔너리에서 키로 값을 조회(`d[key]`)하는 연산의 평균 시간 복잡도는?",
+    "options": [
+      "O(n)",
+      "O(n!)",
+      "O(1)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "answer": "O(1)",
+    "hints": [
+      "해시 테이블을 사용합니다."
+    ],
+    "explanation": "dict 조회는 평균 O(1)입니다."
+  },
+  {
+    "id": "ch1-5-p05",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "대량 데이터에서 빠른 포함 여부 검사를 위해 리스트를 집합으로 바꾸는 빈칸 (A) 코드는?",
+    "codeTemplate": "lookup = (A)(big_list)\nfound = target in lookup",
+    "options": [
+      "tuple",
+      "set",
+      "sorted",
+      "str",
+      "reversed"
+    ],
+    "answer": "set",
+    "hints": [
+      "O(1) 조회가 가능한 해시 집합입니다."
+    ],
+    "explanation": "set(big_list)로 변환하면 탐색이 평균 O(1)이 됩니다."
+  },
+  {
+    "id": "ch1-5-p06",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "딕셔너리 키 존재 여부를 빠르게 확인하려면 빈칸 (A)에 알맞은 연산자는?",
+    "codeTemplate": "if user_id (A) user_map:\n    print(user_map[user_id])",
+    "options": [
+      "is",
+      ">",
+      "<",
+      "==",
+      "in"
+    ],
+    "answer": "in",
+    "hints": [
+      "멤버십 검사 연산자입니다."
+    ],
+    "explanation": "key in dict는 평균 O(1)에 검사합니다."
+  },
+  {
+    "id": "ch1-5-p07",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "리스트 맨 앞에 삽입 대신 빠른 끝 삽입을 위해 빈칸 (A)에 알맞은 메서드는?",
+    "codeTemplate": "arr.(A)(value)",
+    "options": [
+      "pop",
+      "append",
+      "insert",
+      "clear",
+      "remove"
+    ],
+    "answer": "append",
+    "hints": [
+      "끝에 추가하는 O(1) 메서드입니다."
+    ],
+    "explanation": "append는 평균 O(1)입니다."
+  },
+  {
+    "id": "ch1-5-p08",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "앞뒤 양쪽에서 O(1) 삽입·삭제를 지원하려면 빈칸 (A)에서 가져오는 자료 구조는?",
+    "codeTemplate": "from collections import (A)",
+    "options": [
+      "Counter",
+      "OrderedDict",
+      "defaultdict",
+      "deque",
+      "namedtuple"
+    ],
+    "answer": "deque",
+    "hints": [
+      "양방향 큐(Double-Ended Queue)입니다."
+    ],
+    "explanation": "deque는 양 끝 삽입/삭제가 O(1)입니다."
+  },
+  {
+    "id": "ch1-5-p09",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 시간 복잡도는?",
+    "codeTemplate": "total = 0\nfor i in range(n):\n    total += i",
+    "options": [
+      "O(2^n)",
+      "O(n²)",
+      "O(n)",
+      "O(1)",
+      "O(log n)"
+    ],
+    "answer": "O(n)",
+    "hints": [
+      "단일 반복문이 n번 돕니다."
+    ],
+    "explanation": "반복 횟수가 n에 비례하므로 O(n)입니다."
+  },
+  {
+    "id": "ch1-5-p10",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 시간 복잡도는?",
+    "codeTemplate": "x = arr[0] + arr[-1]",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n log n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "answer": "O(1)",
+    "hints": [
+      "인덱스 접근 두 번과 덧셈 한 번입니다."
+    ],
+    "explanation": "배열 크기와 무관하게 일정하므로 O(1)입니다."
+  },
+  {
+    "id": "ch1-5-p11",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 시간 복잡도는?",
+    "codeTemplate": "for i in range(n):\n    for j in range(n):\n        cnt += 1",
+    "options": [
+      "O(n²)",
+      "O(n)",
+      "O(1)",
+      "O(n!)",
+      "O(log n)"
+    ],
+    "answer": "O(n²)",
+    "hints": [
+      "n x n 회 실행됩니다."
+    ],
+    "explanation": "이중 반복문으로 O(n²)입니다."
+  },
+  {
+    "id": "ch1-5-p12",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 시간 복잡도는?",
+    "codeTemplate": "i = n\nwhile i > 1:\n    i //= 2",
+    "options": [
+      "O(n log n)",
+      "O(n²)",
+      "O(log n)",
+      "O(n)",
+      "O(1)"
+    ],
+    "answer": "O(log n)",
+    "hints": [
+      "매 단계 n이 절반으로 줄어듭니다."
+    ],
+    "explanation": "절반씩 줄어드는 반복문은 O(log n)입니다."
+  },
+  {
+    "id": "ch1-5-p13",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "두 정수 리스트 `a`, `b`의 공통 원소를 오름차순 리스트로 반환하는 `solve(a, b)` 함수를 작성하세요.",
+    "starterCode": "def solve(a, b):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "([1, 2, 3, 4], [3, 4, 5, 6])",
+        "expectedOutput": "[3, 4]"
+      },
+      {
+        "input": "([1, 2], [3, 4])",
+        "expectedOutput": "[]"
+      }
+    ],
+    "hints": [
+      "set(a) & set(b)로 O(n)에 교집합을 구하세요."
+    ],
+    "explanation": "집합 교집합 후 정렬하면 빠르게 공통 원소를 찾을 수 있습니다."
+  },
+  {
+    "id": "ch1-5-p14",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "정수 리스트 `arr`에 중복 원소가 하나라도 있으면 True, 모두 다르면 False를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 3, 1]",
+        "expectedOutput": "True"
+      },
+      {
+        "input": "[1, 2, 3]",
+        "expectedOutput": "False"
+      }
+    ],
+    "hints": [
+      "len(arr) != len(set(arr))를 비교하세요."
+    ],
+    "explanation": "set을 이용하면 O(n) 시간에 중복 여부를 판별할 수 있습니다."
+  },
+  {
+    "id": "ch1-5-p15",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "정수 `n`이 1이 될 때까지 2로 나눈 횟수(정수 나눗셈 `// 2`)를 반환하는 `solve(n)` 함수를 작성하세요.",
+    "starterCode": "def solve(n):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "8",
+        "expectedOutput": "3"
+      },
+      {
+        "input": "16",
+        "expectedOutput": "4"
+      },
+      {
+        "input": "1",
+        "expectedOutput": "0"
+      }
+    ],
+    "hints": [
+      "while n > 1: n //= 2; cnt += 1"
+    ],
+    "explanation": "매 단계 절반씩 줄이는 횟수는 O(log n)의 직관적인 모델입니다."
+  },
+  {
+    "id": "ch1-5-p16",
+    "standardId": "ch1-5",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "문자열 리스트 `words`에서 중복을 제거하고 길이가 짧은 순(같으면 사전순)으로 정렬한 리스트를 반환하는 `solve(words)` 함수를 작성하세요.",
+    "starterCode": "def solve(words):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "['pear', 'cat', 'apple', 'cat']",
+        "expectedOutput": "['cat', 'pear', 'apple']"
+      },
+      {
+        "input": "['b', 'a', 'aa']",
+        "expectedOutput": "['a', 'b', 'aa']"
+      }
+    ],
+    "hints": [
+      "sorted(set(words), key=lambda w: (len(w), w))"
+    ],
+    "explanation": "set으로 중복을 제거한 뒤 튜플 키로 정렬합니다."
+  },
+  {
+    "id": "ch1-6-c01",
+    "standardId": "ch1-6",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "리스트에서 각 원소의 등장 횟수를 세는 데 가장 효율적인 파이썬 자료 구조는?",
+    "options": [
+      "tuple",
+      "bool",
+      "float",
+      "range",
+      "dict"
+    ],
+    "answer": "dict",
+    "hints": [],
+    "explanation": "키(원소)-값(빈도수) 매핑에 dict가 최적입니다."
+  },
+  {
+    "id": "ch1-6-c02",
+    "standardId": "ch1-6",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "두 집합 A, B의 공통 원소를 구하는 파이썬 연산자는?",
+    "options": [
+      "/",
+      "%",
+      "-",
+      "&",
+      "+"
+    ],
+    "answer": "&",
+    "hints": [],
+    "explanation": "교집합 연산자는 &입니다."
+  },
+  {
+    "id": "ch1-6-c03",
+    "standardId": "ch1-6",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "문제 해결 절차를 명확하고 유한한 단계로 기술한 것을 무엇이라 하는가?",
+    "options": [
+      "알고리즘",
+      "컴파일러",
+      "프로토콜",
+      "변수",
+      "픽셀"
+    ],
+    "answer": "알고리즘",
+    "hints": [],
+    "explanation": "알고리즘은 유한하고 명확한 문제 해결 절차입니다."
+  },
+  {
+    "id": "ch1-6-c04",
+    "standardId": "ch1-6",
+    "stage": "check",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "points": 10,
+    "question": "딕셔너리의 get(k, 0) 메서드가 키 k가 없을 때 반환하는 값은?",
+    "options": [
+      "KeyError",
+      "None",
+      "-1",
+      "0",
+      "False"
+    ],
+    "answer": "0",
+    "hints": [],
+    "explanation": "두 번째 인자가 기본 반환값입니다."
+  },
+  {
+    "id": "ch1-6-p01",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "빈도수 집계를 더 간편하게 해주는 collections 모듈의 클래스는?",
+    "options": [
+      "namedtuple",
+      "deque",
+      "abc",
+      "ChainMap",
+      "Counter"
+    ],
+    "answer": "Counter",
+    "hints": [
+      "셀 수 있는(Count) 이름의 클래스입니다."
+    ],
+    "explanation": "collections.Counter는 원소 빈도수를 자동으로 딕셔너리로 계산합니다."
+  },
+  {
+    "id": "ch1-6-p02",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "문자열이 앞뒤로 읽어도 같은 회문(Palindrome)인지 확인하는 가장 간단한 표현은?",
+    "options": [
+      "s == s[1:]",
+      "s == s[:-1]",
+      "s == s.sort()",
+      "len(s) == 2",
+      "s == s[::-1]"
+    ],
+    "answer": "s == s[::-1]",
+    "hints": [
+      "문자열을 뒤집는 슬라이싱을 떠올려 보세요."
+    ],
+    "explanation": "s[::-1]은 역순 문자열입니다."
+  },
+  {
+    "id": "ch1-6-p03",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "알고리즘 설계 시 '입력 → 처리 → 출력'을 명확히 정하는 이유는?",
+    "options": [
+      "파일 크기를 줄이기 위해",
+      "인터넷 속도를 높이기 위해",
+      "코드를 암호화하기 위해",
+      "문제 범위와 검증 기준을 명확히 하기 위해",
+      "입출력을 없애기 위해"
+    ],
+    "answer": "문제 범위와 검증 기준을 명확히 하기 위해",
+    "hints": [
+      "입출력 명세가 있어야 정확한 알고리즘 설계·검증이 가능합니다."
+    ],
+    "explanation": "명확한 명세는 구현 오류를 줄입니다."
+  },
+  {
+    "id": "ch1-6-p04",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 중 중복 제거와 정렬을 한 번에 수행하는 올바른 파이썬 코드는?",
+    "options": [
+      "list.set(arr)",
+      "sort(arr.unique())",
+      "arr.sort().set()",
+      "sorted(set(arr))",
+      "set(sorted(arr))"
+    ],
+    "answer": "sorted(set(arr))",
+    "hints": [
+      "set은 순서가 없으므로 sorted()를 바깥에 적용합니다."
+    ],
+    "explanation": "sorted(set(arr))는 중복 제거 후 오름차순 리스트를 반환합니다."
+  },
+  {
+    "id": "ch1-6-p05",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "딕셔너리 빈도수 집계 코드의 빈칸 (A)에 알맞은 코드는?",
+    "codeTemplate": "counts = {}\nfor x in arr:\n    counts[x] = counts.(A) + 1",
+    "options": [
+      "pop(x, 0)",
+      "count(x)",
+      "add(x)",
+      "get(x, 0)",
+      "find(x)"
+    ],
+    "answer": "get(x, 0)",
+    "hints": [
+      "키가 없을 때 0을 반환해야 합니다."
+    ],
+    "explanation": "get(x, 0)은 안전한 빈도 누적 패턴입니다."
+  },
+  {
+    "id": "ch1-6-p06",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "두 수의 합이 target이 되는 쌍이 있는지 set으로 찾는 빈칸 (A)는?",
+    "codeTemplate": "seen = set()\nfor x in arr:\n    if (A) in seen:\n        return True\n    seen.add(x)",
+    "options": [
+      "x * 2",
+      "0",
+      "x - target",
+      "target - x",
+      "target + x"
+    ],
+    "answer": "target - x",
+    "hints": [
+      "x + y == target 이면 y = target - x 입니다."
+    ],
+    "explanation": "보수 값 target - x가 seen에 있으면 쌍이 존재합니다."
+  },
+  {
+    "id": "ch1-6-p07",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "회문 판별 함수의 빈칸 (A)는?",
+    "codeTemplate": "def is_pal(s):\n    return s == s[(A)]",
+    "options": [
+      "0",
+      "1:",
+      "::2",
+      ":-1",
+      "::-1"
+    ],
+    "answer": "::-1",
+    "hints": [
+      "역순 슬라이싱 스텝은 -1입니다."
+    ],
+    "explanation": "s[::-1]은 문자열을 뒤집습니다."
+  },
+  {
+    "id": "ch1-6-p08",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "두 문자열이 애너그램(문자 구성 동일)인지 확인하는 빈칸 (A)는?",
+    "codeTemplate": "def is_anagram(a, b):\n    return (A)(a) == (A)(b)",
+    "options": [
+      "set",
+      "len",
+      "repr",
+      "type",
+      "sorted"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "문자를 정렬해 비교합니다."
+    ],
+    "explanation": "sorted(a) == sorted(b)면 애너그램입니다."
+  },
+  {
+    "id": "ch1-6-p09",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "s = 'level'\nprint(s == s[::-1])",
+    "options": [
+      "False",
+      "오류",
+      "level",
+      "l",
+      "True"
+    ],
+    "answer": "True",
+    "hints": [
+      "'level'을 뒤집어 보세요."
+    ],
+    "explanation": "회문이므로 True입니다."
+  },
+  {
+    "id": "ch1-6-p10",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "c = {}\nfor ch in 'aab':\n    c[ch] = c.get(ch, 0) + 1\nprint(c['a'])",
+    "options": [
+      "0",
+      "오류",
+      "3",
+      "1",
+      "2"
+    ],
+    "answer": "2",
+    "hints": [
+      "문자 'a'의 개수를 세고 있습니다."
+    ],
+    "explanation": "'a'가 2번 등장하므로 2입니다."
+  },
+  {
+    "id": "ch1-6-p11",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "print(sorted('cab'))",
+    "options": [
+      "['c', 'a', 'b']",
+      "['a', 'b', 'c']",
+      "오류",
+      "'abc'",
+      "['c', 'b', 'a']"
+    ],
+    "answer": "['a', 'b', 'c']",
+    "hints": [
+      "sorted()는 항상 리스트를 반환합니다."
+    ],
+    "explanation": "정렬된 문자 리스트 ['a', 'b', 'c']가 출력됩니다."
+  },
+  {
+    "id": "ch1-6-p12",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "다음 코드의 출력 결과는?",
+    "codeTemplate": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(len(a & b))",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "5",
+      "4"
+    ],
+    "answer": "2",
+    "hints": [
+      "교집합 {2, 3}의 크기입니다."
+    ],
+    "explanation": "공통 원소는 2, 3으로 2개입니다."
+  },
+  {
+    "id": "ch1-6-p13",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "medium",
+    "points": 15,
+    "question": "리스트 `arr`에서 가장 자주 등장하는 원소(최빈값)를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 2, 3, 2]",
+        "expectedOutput": "2"
+      },
+      {
+        "input": "['a', 'b', 'a']",
+        "expectedOutput": "a"
+      }
+    ],
+    "hints": [
+      "딕셔너리에 빈도를 센 뒤 max(counts, key=counts.get)를 사용하세요."
+    ],
+    "explanation": "딕셔너리 빈도수 집계 후 최대값 키를 반환합니다."
+  },
+  {
+    "id": "ch1-6-p14",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "문자열 `s`가 회문이면 True, 아니면 False를 반환하는 `solve(s)` 함수를 작성하세요.",
+    "starterCode": "def solve(s):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'racecar'",
+        "expectedOutput": "True"
+      },
+      {
+        "input": "'python'",
+        "expectedOutput": "False"
+      }
+    ],
+    "hints": [
+      "s == s[::-1]을 반환하세요."
+    ],
+    "explanation": "문자열 역순 비교로 회문을 판별합니다."
+  },
+  {
+    "id": "ch1-6-p15",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "정수 리스트 `arr`과 목표값 `target`을 받아 합이 `target`이 되는 서로 다른 두 원소가 존재하면 True, 아니면 False를 반환하는 `solve(arr, target)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr, target):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "([2, 7, 11, 15], 9)",
+        "expectedOutput": "True"
+      },
+      {
+        "input": "([1, 2, 3], 10)",
+        "expectedOutput": "False"
+      }
+    ],
+    "hints": [
+      "seen 집합에 이미 본 원소를 저장하며 target - x를 확인하세요."
+    ],
+    "explanation": "집합을 사용하면 O(n) 시간에 두 수의 합 문제를 해결할 수 있습니다."
+  },
+  {
+    "id": "ch1-6-p16",
+    "standardId": "ch1-6",
+    "stage": "practice",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 15,
+    "question": "문자열 리스트 `strs`의 두 문자열 `(a, b)`가 애너그램인지 판별하는 `solve(a, b)` 함수를 작성하세요.",
+    "starterCode": "def solve(a, b):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "('listen', 'silent')",
+        "expectedOutput": "True"
+      },
+      {
+        "input": "('hello', 'world')",
+        "expectedOutput": "False"
+      }
+    ],
+    "hints": [
+      "sorted(a) == sorted(b)를 비교하세요."
+    ],
+    "explanation": "두 문자열의 문자를 정렬해 같으면 애너그램입니다."
+  },
+  {
+    "id": "ch1-sum01",
+    "standardId": "ch1-1",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 1] 성취기준 ch1-1 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "자료와 자료 구조 핵심 원리 적용 (1)",
+      "오류 처리 생략",
+      "무한 루프 구조",
+      "잘못된 자료형 변환",
+      "무관한 정렬 방법"
+    ],
+    "answer": "자료와 자료 구조 핵심 원리 적용 (1)",
+    "hints": [
+      "ch1-1의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "자료와 자료 구조 단원의 핵심 원리(ch1-1)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch1-sum02",
+    "standardId": "ch1-2",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 2] 성취기준 ch1-2 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "잘못된 자료형 변환",
+      "무한 루프 구조",
+      "무관한 정렬 방법",
+      "자료와 자료 구조 핵심 원리 적용 (2)",
+      "오류 처리 생략"
+    ],
+    "answer": "자료와 자료 구조 핵심 원리 적용 (2)",
+    "hints": [
+      "ch1-2의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "자료와 자료 구조 단원의 핵심 원리(ch1-2)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch1-sum03",
+    "standardId": "ch1-3",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 3] 성취기준 ch1-3 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "무관한 정렬 방법",
+      "무한 루프 구조",
+      "오류 처리 생략",
+      "잘못된 자료형 변환",
+      "자료와 자료 구조 핵심 원리 적용 (3)"
+    ],
+    "answer": "자료와 자료 구조 핵심 원리 적용 (3)",
+    "hints": [
+      "ch1-3의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "자료와 자료 구조 단원의 핵심 원리(ch1-3)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch1-sum04",
+    "standardId": "ch1-4",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 4] 성취기준 ch1-4 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "오류 처리 생략",
+      "무한 루프 구조",
+      "무관한 정렬 방법",
+      "잘못된 자료형 변환",
+      "자료와 자료 구조 핵심 원리 적용 (4)"
+    ],
+    "answer": "자료와 자료 구조 핵심 원리 적용 (4)",
+    "hints": [
+      "ch1-4의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "자료와 자료 구조 단원의 핵심 원리(ch1-4)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch1-sum05",
+    "standardId": "ch1-5",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 5] 성취기준 ch1-5 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "자료와 자료 구조 핵심 원리 적용 (5)",
+      "오류 처리 생략",
+      "무한 루프 구조",
+      "무관한 정렬 방법",
+      "잘못된 자료형 변환"
+    ],
+    "answer": "자료와 자료 구조 핵심 원리 적용 (5)",
+    "hints": [
+      "ch1-5의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "자료와 자료 구조 단원의 핵심 원리(ch1-5)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch1-sum06",
+    "standardId": "ch1-6",
+    "stage": "summary",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 6] 성취기준 ch1-6 관점에서 문제 해결에 가장 적절한 접근 방법은?",
+    "options": [
+      "무한 루프 구조",
+      "오류 처리 생략",
+      "무관한 정렬 방법",
+      "잘못된 자료형 변환",
+      "자료와 자료 구조 핵심 원리 적용 (6)"
+    ],
+    "answer": "자료와 자료 구조 핵심 원리 적용 (6)",
+    "hints": [
+      "ch1-6의 핵심 개념과 연산 특징을 다시 떠올려 보세요."
+    ],
+    "explanation": "자료와 자료 구조 단원의 핵심 원리(ch1-6)를 정확히 적용해야 효율적으로 해결할 수 있습니다."
+  },
+  {
+    "id": "ch1-sum07",
+    "standardId": "ch1-1",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 7] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [1, 5, 17, 7]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "21",
+      "17",
+      "1",
+      "18",
+      "30"
+    ],
+    "answer": "18",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 17 + 최솟값 1 = 18입니다."
+  },
+  {
+    "id": "ch1-sum08",
+    "standardId": "ch1-2",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 8] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [15, 20, 14, 2]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "22",
+      "51",
+      "2",
+      "20",
+      "25"
+    ],
+    "answer": "22",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 20 + 최솟값 2 = 22입니다."
+  },
+  {
+    "id": "ch1-sum09",
+    "standardId": "ch1-3",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 9] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [5, 12, 13, 16]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "46",
+      "24",
+      "21",
+      "16",
+      "5"
+    ],
+    "answer": "21",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 16 + 최솟값 5 = 21입니다."
+  },
+  {
+    "id": "ch1-sum10",
+    "standardId": "ch1-4",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 10] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [1, 2, 4, 11]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "11",
+      "12",
+      "15",
+      "18",
+      "1"
+    ],
+    "answer": "12",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 11 + 최솟값 1 = 12입니다."
+  },
+  {
+    "id": "ch1-sum11",
+    "standardId": "ch1-5",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 11] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [9, 10, 20, 3]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "20",
+      "3",
+      "42",
+      "23",
+      "26"
+    ],
+    "answer": "23",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 20 + 최솟값 3 = 23입니다."
+  },
+  {
+    "id": "ch1-sum12",
+    "standardId": "ch1-6",
+    "stage": "summary",
+    "type": "code_meaning",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 12] 다음 파이썬 코드의 실행 결과는?",
+    "codeTemplate": "data = [20, 13, 18, 17]\nresult = sorted(data)\nprint(result[-1] + sum(result[:1]))",
+    "options": [
+      "36",
+      "20",
+      "33",
+      "68",
+      "13"
+    ],
+    "answer": "33",
+    "hints": [
+      "sorted(data)로 정렬한 뒤 최댓값과 최솟값을 확인하세요."
+    ],
+    "explanation": "최댓값 20 + 최솟값 13 = 33입니다."
+  },
+  {
+    "id": "ch1-sum13",
+    "standardId": "ch1-1",
+    "stage": "summary",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 13] 입력 리스트의 복사본을 오름차순으로 정렬해 반환하도록 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "def process(items):\n    return (A)(items)\nprint(process([3, 1, 2]))",
+    "options": [
+      "len",
+      "sorted",
+      "min",
+      "max",
+      "sum"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "원본을 유지하며 정렬된 새 리스트를 반환하는 내장 함수입니다."
+    ],
+    "explanation": "sorted()는 정렬된 새 리스트를 반환합니다."
+  },
+  {
+    "id": "ch1-sum14",
+    "standardId": "ch1-2",
+    "stage": "summary",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 14] 입력 리스트의 복사본을 오름차순으로 정렬해 반환하도록 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "def process(items):\n    return (A)(items)\nprint(process([3, 1, 2]))",
+    "options": [
+      "max",
+      "sum",
+      "len",
+      "sorted",
+      "min"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "원본을 유지하며 정렬된 새 리스트를 반환하는 내장 함수입니다."
+    ],
+    "explanation": "sorted()는 정렬된 새 리스트를 반환합니다."
+  },
+  {
+    "id": "ch1-sum15",
+    "standardId": "ch1-3",
+    "stage": "summary",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 15] 입력 리스트의 복사본을 오름차순으로 정렬해 반환하도록 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "def process(items):\n    return (A)(items)\nprint(process([3, 1, 2]))",
+    "options": [
+      "len",
+      "max",
+      "sum",
+      "sorted",
+      "min"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "원본을 유지하며 정렬된 새 리스트를 반환하는 내장 함수입니다."
+    ],
+    "explanation": "sorted()는 정렬된 새 리스트를 반환합니다."
+  },
+  {
+    "id": "ch1-sum16",
+    "standardId": "ch1-4",
+    "stage": "summary",
+    "type": "code_blank",
+    "difficulty": "medium",
+    "points": 10,
+    "question": "[자료와 자료 구조 종합 16] 입력 리스트의 복사본을 오름차순으로 정렬해 반환하도록 빈칸 (A)에 알맞은 함수는?",
+    "codeTemplate": "def process(items):\n    return (A)(items)\nprint(process([3, 1, 2]))",
+    "options": [
+      "sorted",
+      "len",
+      "sum",
+      "max",
+      "min"
+    ],
+    "answer": "sorted",
+    "hints": [
+      "원본을 유지하며 정렬된 새 리스트를 반환하는 내장 함수입니다."
+    ],
+    "explanation": "sorted()는 정렬된 새 리스트를 반환합니다."
+  },
+  {
+    "id": "ch1-sum17",
+    "standardId": "ch1-5",
+    "stage": "summary",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 20,
+    "question": "[자료와 자료 구조 종합 프로젝트 1] 정수 리스트 `arr`을 받아 (최솟값, 최댓값) 튜플을 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[4, 1, 9, 2]",
+        "expectedOutput": "(1, 9)"
+      },
+      {
+        "input": "[-5, 0, 5]",
+        "expectedOutput": "(-5, 5)"
+      }
+    ],
+    "hints": [
+      "min(arr)와 max(arr)를 튜플로 묶어 반환하세요."
+    ],
+    "explanation": "데이터 요약의 기본인 (최솟값, 최댓값) 반환 과제입니다."
+  },
+  {
+    "id": "ch1-sum18",
+    "standardId": "ch1-6",
+    "stage": "summary",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 20,
+    "question": "[자료와 자료 구조 종합 프로젝트 2] 정수 리스트 `arr`의 중복을 제거하고 오름차순 정렬된 리스트를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[5, 2, 5, 1, 2]",
+        "expectedOutput": "[1, 2, 5]"
+      },
+      {
+        "input": "[7, 7]",
+        "expectedOutput": "[7]"
+      }
+    ],
+    "hints": [
+      "set()과 sorted()를 조합하세요."
+    ],
+    "explanation": "중복 제거와 정렬을 결합한 종합 문제입니다."
+  },
+  {
+    "id": "ch1-sum19",
+    "standardId": "ch1-1",
+    "stage": "summary",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 20,
+    "question": "[자료와 자료 구조 종합 프로젝트 3] 정수 리스트 `arr`에서 홀수만 골라 제곱한 리스트를 반환하는 `solve(arr)` 함수를 작성하세요.",
+    "starterCode": "def solve(arr):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "[1, 2, 3, 4, 5]",
+        "expectedOutput": "[1, 9, 25]"
+      },
+      {
+        "input": "[2, 4]",
+        "expectedOutput": "[]"
+      }
+    ],
+    "hints": [
+      "[x * x for x in arr if x % 2 == 1]"
+    ],
+    "explanation": "필터링과 매핑을 결합한 종합 문제입니다."
+  },
+  {
+    "id": "ch1-sum20",
+    "standardId": "ch1-2",
+    "stage": "summary",
+    "type": "coding_full",
+    "difficulty": "hard",
+    "points": 20,
+    "question": "[자료와 자료 구조 종합 프로젝트 4] 문자열 `s`에서 가장 많이 등장한 문자의 개수를 반환하는 `solve(s)` 함수를 작성하세요.",
+    "starterCode": "def solve(s):\n    pass\n",
+    "functionName": "solve",
+    "testCases": [
+      {
+        "input": "'mississippi'",
+        "expectedOutput": "4"
+      },
+      {
+        "input": "'abc'",
+        "expectedOutput": "1"
+      }
+    ],
+    "hints": [
+      "딕셔너리로 각 문자 빈도를 센 뒤 max(counts.values())를 반환하세요."
+    ],
+    "explanation": "빈도 집계와 최댓값 탐색을 결합한 종합 과제입니다."
+  }
+]

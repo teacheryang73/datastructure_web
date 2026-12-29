@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ch4-c1",
+    "standardId": "ch4-1",
+    "title": "자료 정렬의 필요성",
+    "summary": "정렬(Sorting)은 자료를 일정한 기준(오름차순·내림차순)으로 재배열하는 작업입니다. 정렬된 자료는 이진 탐색 같은 빠른 탐색과 순위·중복 제거에 매우 유리합니다.",
+    "keyPoints": [
+      "탐색 속도 향상: 정렬되지 않은 배열은 O(n), 정렬된 배열은 이진 탐색 O(log n)",
+      "실생활 활용: 성적 석차, 상품 가격순 정렬, 사전순 목록"
+    ],
+    "exampleTitle": "파이썬 기본 정렬 (오름차순/내림차순)",
+    "exampleCode": "scores = [72, 95, 68, 88, 91]\nprint('오름차순:', sorted(scores))\nprint('내림차순:', sorted(scores, reverse=True))"
+  },
+  {
+    "id": "ch4-c2",
+    "standardId": "ch4-2",
+    "title": "선형 구조 기반 주요 정렬 (버블·선택·삽입)",
+    "summary": "배열을 이용한 대표적인 기초 정렬 알고리즘은 버블 정렬, 선택 정렬, 삽입 정렬이며 모두 평균·최악 시간 복잡도가 O(n²)입니다.",
+    "keyPoints": [
+      "버블 정렬: 인접한 두 원소를 비교·교환하며 큰 값을 뒤로 보냄",
+      "선택 정렬: 최솟값을 찾아 앞쪽부터 차례대로 교환",
+      "삽입 정렬: 정렬된 앞부분에 다음 원소를 알맞은 위치에 끼워 넣음 (거의 정렬된 경우 빠름)"
+    ],
+    "exampleTitle": "선택 정렬 동작 과정 확인",
+    "exampleCode": "arr = [29, 10, 14, 37, 13]\nn = len(arr)\nfor i in range(n - 1):\n    min_idx = i\n    for j in range(i + 1, n):\n        if arr[j] < arr[min_idx]:\n            min_idx = j\n    arr[i], arr[min_idx] = arr[min_idx], arr[i]\n    print(f'{i+1}단계:', arr)"
+  },
+  {
+    "id": "ch4-c3",
+    "standardId": "ch4-3",
+    "title": "선형 구조를 이용한 정렬 구현",
+    "summary": "이중 반복문과 두 원소의 위치 교환(swap: `a, b = b, a`)을 활용해 선형 구조 정렬을 직접 구현할 수 있습니다.",
+    "keyPoints": [
+      "파이썬에서는 임시 변수 없이 `arr[i], arr[j] = arr[j], arr[i]`로 간단히 교환합니다."
+    ],
+    "exampleTitle": "삽입 정렬 구현",
+    "exampleCode": "def insertion_sort(arr):\n    a = arr[:]\n    for i in range(1, len(a)):\n        key = a[i]\n        j = i - 1\n        while j >= 0 and a[j] > key:\n            a[j + 1] = a[j]\n            j -= 1\n        a[j + 1] = key\n    return a\n\nprint(insertion_sort([8, 3, 5, 2, 9]))"
+  },
+  {
+    "id": "ch4-c4",
+    "standardId": "ch4-4",
+    "title": "비선형 구조 및 분할 정복 정렬 (힙·병합·퀵)",
+    "summary": "데이터가 많아지면 O(n²) 정렬은 급격히 느려집니다. 트리 구조를 이용한 힙 정렬이나 분할 정복 기반의 병합·퀵 정렬은 평균 O(n log n) 성능을 제공합니다.",
+    "keyPoints": [
+      "힙 정렬: 완전 이진트리(힙)를 활용해 최솟값/최댓값을 O(log n)에 추출",
+      "병합 정렬: 반으로 나누어 정렬 후 병합 (항상 O(n log n), 안정 정렬)",
+      "퀵 정렬: 피벗(pivot) 기준으로 분할 (평균 O(n log n), 매우 빠름)"
+    ],
+    "exampleTitle": "heapq 모듈로 힙 정렬하기",
+    "exampleCode": "import heapq\nnums = [9, 3, 7, 1, 5]\nheapq.heapify(nums)\nsorted_nums = [heapq.heappop(nums) for _ in range(len(nums))]\nprint('힙 정렬 결과:', sorted_nums)"
+  },
+  {
+    "id": "ch4-c5",
+    "standardId": "ch4-5",
+    "title": "비선형 구조(힙/병합)를 이용한 정렬 구현",
+    "summary": "파이썬의 `heapq` 또는 재귀 분할을 이용해 O(n log n) 정렬을 간결하게 작성할 수 있습니다.",
+    "keyPoints": [
+      "heapq는 최소 힙(Min-Heap)으로 동작해 heappop() 시 항상 최솟값이 나옵니다."
+    ],
+    "exampleTitle": "퀵 정렬 파이썬 구현",
+    "exampleCode": "def quick_sort(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[0]\n    left = [x for x in arr[1:] if x <= pivot]\n    right = [x for x in arr[1:] if x > pivot]\n    return quick_sort(left) + [pivot] + quick_sort(right)\n\nprint(quick_sort([3, 6, 8, 10, 1, 2, 1]))"
+  }
+]
